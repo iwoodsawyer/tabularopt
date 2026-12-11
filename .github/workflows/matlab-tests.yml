@@ -1,0 +1,52 @@
+name: MATLAB tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cpu-tests:
+    name: Windows CPU integration and coverage
+    runs-on: windows-2022
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python package manager
+        uses: astral-sh/setup-uv@v6
+
+      - name: Set up MATLAB
+        uses: matlab-actions/setup-matlab@v2
+        with:
+          release: R2025b
+          products: Statistics_and_Machine_Learning_Toolbox MATLAB_Test
+
+      - name: Select C++ compiler
+        run: |
+          matlab -batch "mex('-setup','C++');"
+          if ($LASTEXITCODE -ne 0) { throw 'MEX compiler configuration failed.' }
+
+      - name: Test release installer preflight
+        run: .\tests\TestSetup.ps1
+
+      - name: Export developer models and parity fixtures
+        run: .\tools\export_models.ps1
+
+      - name: Install CPU runtime, build MEX and run tests
+        run: .\tools\setup.ps1 -CPUOnly -RunTests
+
+      - name: Upload coverage reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: matlab-cpu-coverage
+          path: coverage
+          if-no-files-found: warn

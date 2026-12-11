@@ -1,0 +1,220 @@
+{
+  "BatteryEvaluations": 24,
+  "Capacity_kWh": 8.9140953459913543,
+  "ReserveFraction": 0.68148214825395437,
+  "WithoutBatteryDailyCost": 4.352312540584041,
+  "WithBatteryDailyCost": 1.7762658246976755,
+  "DailySaving": 2.5760467158863656,
+  "Benchmark": [
+    {
+      "Method": "EpICL large (auto)",
+      "Device": "gpu",
+      "GroupCount": 10,
+      "mean_BestCVLoss": 0.043304843304843257,
+      "std_BestCVLoss": 0.0029424374899961522,
+      "mean_WallSeconds": 7.5021741,
+      "std_WallSeconds": 0.41742514300084704
+    },
+    {
+      "Method": "EpICL small (auto)",
+      "Device": "gpu",
+      "GroupCount": 10,
+      "mean_BestCVLoss": 0.045014245014244982,
+      "std_BestCVLoss": 0.0039840791953282126,
+      "mean_WallSeconds": 5.5737502400000007,
+      "std_WallSeconds": 0.20594997197561365
+    },
+    {
+      "Method": "Kumo-Epi small (cpu)",
+      "Device": "cpu",
+      "GroupCount": 10,
+      "mean_BestCVLoss": 0.047293447293447248,
+      "std_BestCVLoss": 0.0072573497339193851,
+      "mean_WallSeconds": 4.4995809499999995,
+      "std_WallSeconds": 0.26866068114438518
+    },
+    {
+      "Method": "Random search",
+      "Device": "cpu",
+      "GroupCount": 10,
+      "mean_BestCVLoss": 0.057264957264957207,
+      "std_BestCVLoss": 0.011895510936464758,
+      "mean_WallSeconds": 0.68008906,
+      "std_WallSeconds": 0.031827851704729036
+    },
+    {
+      "Method": "bayesopt",
+      "Device": "cpu",
+      "GroupCount": 10,
+      "mean_BestCVLoss": 0.0461538461538461,
+      "std_BestCVLoss": 0.005166750430668738,
+      "mean_WallSeconds": 1.82753913,
+      "std_WallSeconds": 0.19831346502088307
+    },
+    {
+      "Method": "tabularopt (Student-t, CPU)",
+      "Device": "cpu",
+      "GroupCount": 10,
+      "mean_BestCVLoss": 0.046438746438746389,
+      "std_BestCVLoss": 0.0069850619367268,
+      "mean_WallSeconds": 1.0025744300000001,
+      "std_WallSeconds": 0.049429202668082074
+    }
+  ],
+  "Paired": [
+    {
+      "Method": "EpICL small (auto)",
+      "Pairs": 10,
+      "MeanDifference": -0.00113960113960112,
+      "StdDifference": 0.00674197126279159,
+      "Wins": 4,
+      "Ties": 4,
+      "Losses": 2
+    },
+    {
+      "Method": "EpICL large (auto)",
+      "Pairs": 10,
+      "MeanDifference": -0.00284900284900284,
+      "StdDifference": 0.00600622537543853,
+      "Wins": 4,
+      "Ties": 4,
+      "Losses": 2
+    },
+    {
+      "Method": "tabularopt (Student-t, CPU)",
+      "Pairs": 10,
+      "MeanDifference": 0.00028490028490028992,
+      "StdDifference": 0.0091533377094180461,
+      "Wins": 4,
+      "Ties": 3,
+      "Losses": 3
+    },
+    {
+      "Method": "Random search",
+      "Pairs": 10,
+      "MeanDifference": 0.011111111111111108,
+      "StdDifference": 0.011665846259507652,
+      "Wins": 2,
+      "Ties": 0,
+      "Losses": 8
+    },
+    {
+      "Method": "Kumo-Epi small (cpu)",
+      "Pairs": 10,
+      "MeanDifference": 0.0011396011396011408,
+      "StdDifference": 0.0099782910059363315,
+      "Wins": 4,
+      "Ties": 2,
+      "Losses": 4
+    }
+  ],
+  "Hartmann6": {
+    "Budget": 60,
+    "InitialPoints": 8,
+    "Seeds": 10,
+    "NumCandidates": 64,
+    "Benchmark": [
+      {
+        "Method": "EpICL large (gpu)",
+        "Device": "gpu",
+        "GroupCount": 10,
+        "mean_BestObjective": -3.2758531853134878,
+        "std_BestObjective": 0.080039752676416151,
+        "mean_WallSeconds": 22.68306728,
+        "std_WallSeconds": 0.91106679933220414
+      },
+      {
+        "Method": "EpICL small (gpu)",
+        "Device": "gpu",
+        "GroupCount": 10,
+        "mean_BestObjective": -3.2159125053780904,
+        "std_BestObjective": 0.12286043863482539,
+        "mean_WallSeconds": 17.55887963,
+        "std_WallSeconds": 1.0431769058387184
+      },
+      {
+        "Method": "Kumo-Epi small (cpu)",
+        "Device": "cpu",
+        "GroupCount": 10,
+        "mean_BestObjective": -3.26752575169161,
+        "std_BestObjective": 0.046140085168964041,
+        "mean_WallSeconds": 20.548840829999996,
+        "std_WallSeconds": 0.20550917861751233
+      },
+      {
+        "Method": "Random search",
+        "Device": "cpu",
+        "GroupCount": 10,
+        "mean_BestObjective": -1.8387905178205632,
+        "std_BestObjective": 0.51791063691990724,
+        "mean_WallSeconds": 0.00496816,
+        "std_WallSeconds": 0.00051561900490790875
+      },
+      {
+        "Method": "bayesopt",
+        "Device": "cpu",
+        "GroupCount": 10,
+        "mean_BestObjective": -3.2273301079325032,
+        "std_BestObjective": 0.057074604680389683,
+        "mean_WallSeconds": 6.53860241,
+        "std_WallSeconds": 0.37244140280989613
+      },
+      {
+        "Method": "tabularopt (Student-t, CPU)",
+        "Device": "cpu",
+        "GroupCount": 10,
+        "mean_BestObjective": -3.2345517577050473,
+        "std_BestObjective": 0.11089161612631472,
+        "mean_WallSeconds": 1.27530035,
+        "std_WallSeconds": 0.054341867340471889
+      }
+    ],
+    "Paired": [
+      {
+        "Method": "EpICL small (gpu)",
+        "Pairs": 10,
+        "MeanDifference": 0.01141760255441202,
+        "StdDifference": 0.10705752414017636,
+        "Wins": 5,
+        "Ties": 0,
+        "Losses": 5
+      },
+      {
+        "Method": "EpICL large (gpu)",
+        "Pairs": 10,
+        "MeanDifference": -0.048523077380984866,
+        "StdDifference": 0.074905984872581835,
+        "Wins": 8,
+        "Ties": 0,
+        "Losses": 2
+      },
+      {
+        "Method": "tabularopt (Student-t, CPU)",
+        "Pairs": 10,
+        "MeanDifference": -0.0072216497725439586,
+        "StdDifference": 0.096430196912274738,
+        "Wins": 6,
+        "Ties": 0,
+        "Losses": 4
+      },
+      {
+        "Method": "Random search",
+        "Pairs": 10,
+        "MeanDifference": 1.38853959011194,
+        "StdDifference": 0.51582960567276626,
+        "Wins": 0,
+        "Ties": 0,
+        "Losses": 10
+      },
+      {
+        "Method": "Kumo-Epi small (cpu)",
+        "Pairs": 10,
+        "MeanDifference": -0.040195643759106406,
+        "StdDifference": 0.075586823276481807,
+        "Wins": 8,
+        "Ties": 0,
+        "Losses": 2
+      }
+    ]
+  }
+}

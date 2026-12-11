@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title description">
+  <title id="title">tabularopt: learn from experiments, choose the next one</title>
+  <desc id="description">Measured settings and costs feed the pretrained EpICL surrogate. Predictions and uncertainty guide the next experiment, whose measured cost is added to the context.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#164e63"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#67e8f9"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="280" rx="20" fill="url(#background)"/>
+  <g font-family="Arial, sans-serif">
+    <text x="40" y="48" fill="#ffffff" font-size="26" font-weight="bold">Fewer experiments. Informed decisions.</text>
+    <text x="40" y="77" fill="#cbd5e1" font-size="16">A pretrained model learns from the settings and costs you have already measured.</text>
+    <g fill="#1e293b" stroke="#38bdf8" stroke-width="1.5">
+      <rect x="40" y="107" width="265" height="90" rx="12"/>
+      <rect x="350" y="107" width="265" height="90" rx="12"/>
+      <rect x="660" y="107" width="265" height="90" rx="12"/>
+      <rect x="970" y="107" width="190" height="90" rx="12"/>
+    </g>
+    <g fill="#ffffff" font-size="20" font-weight="bold" text-anchor="middle">
+      <text x="172" y="143">Measured experiments</text>
+      <text x="482" y="143">EpICL surrogate</text>
+      <text x="792" y="143">Choose next settings</text>
+      <text x="1065" y="143">Evaluate</text>
+    </g>
+    <g fill="#cbd5e1" font-size="15" text-anchor="middle">
+      <text x="172" y="174">Settings + observed costs</text>
+      <text x="482" y="174">Prediction + uncertainty</text>
+      <text x="792" y="174">Explore or exploit</text>
+      <text x="1065" y="174">Your objective</text>
+    </g>
+    <g fill="none" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M310 152 H343"/>
+      <path d="M620 152 H653"/>
+      <path d="M930 152 H963"/>
+      <path d="M1065 205 V240 H172 V205"/>
+    </g>
+    <rect x="470" y="223" width="310" height="30" rx="10" fill="#164e63"/>
+    <text x="625" y="244" fill="#e0f2fe" font-size="15" text-anchor="middle">Add the new measurement and repeat</text>
+  </g>
+</svg>

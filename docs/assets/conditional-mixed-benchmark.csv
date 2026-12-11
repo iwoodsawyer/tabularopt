@@ -1,0 +1,16 @@
+Seed,Method,Device,BestObservedFeasible,NoiseFreeAtBest,FirstFeasibleSeconds,ProposalOverheadSeconds,WallSeconds,Evaluations
+1,EpICL small baseline (cpu),cpu,0,NaN,0,1.1408893,1.1456322,8
+1,EpICL small refined (cpu),cpu,0,NaN,0,2.7660356,2.7671048,8
+1,EpICL small baseline (gpu),gpu,0,NaN,0,1.2784285,1.2790467,8
+1,EpICL small refined (gpu),gpu,0,NaN,0,3.1938399,3.1944437,8
+1,bayesopt,cpu,0,NaN,0,0.4619089,0.4677773,8
+2,EpICL small baseline (cpu),cpu,0,NaN,0,1.0789366,1.0810108,8
+2,EpICL small refined (cpu),cpu,0,NaN,0,2.7827682,2.7833757,8
+2,EpICL small baseline (gpu),gpu,0,NaN,0,1.2639714,1.2643236,8
+2,EpICL small refined (gpu),gpu,0,NaN,0,3.1546021,3.1550147,8
+2,bayesopt,cpu,0.0625,NaN,0,0.3696881,0.3721546,8
+3,EpICL small baseline (cpu),cpu,0.100047914381413,NaN,0,1.0843216,1.0860881,8
+3,EpICL small refined (cpu),cpu,0.10016223747306,NaN,0,2.7892624,2.7896986,8
+3,EpICL small baseline (gpu),gpu,0.100047914381413,NaN,0,1.3108522,1.3112703,8
+3,EpICL small refined (gpu),gpu,0.10016223747306,NaN,0,3.1827765,3.1832055,8
+3,bayesopt,cpu,0.103408114370019,NaN,0,0.4454796,0.4479508,8

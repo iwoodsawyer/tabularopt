@@ -1,0 +1,40 @@
+# Local dependencies and pretrained weights
+.venv/
+.dependencies/
+onnxruntime/
+onnxruntime-gpu/
+onnxruntime-1.32.0/
+onnxruntime-gpu-1.32.0/
+cuda-runtime-13.5.1/
+__pycache__/
+*.py[cod]
+models/
+papers/
+runtime/
+*.onnx
+
+# MATLAB autosaves and native build products
+*.asv
+*.m~
+*.mexw64
+*.mexa64
+*.mexmaci64
+*.mexmaca64
+*.dll
+*.obj
+*.pdb
+*.exp
+*.ilk
+
+# Generated validation results
+coverage/
+benchmark_results.csv
+benchmark_history.csv
+gpu_verification.json
+dev/bayesopt_examples/results/
+plan.md
+
+# Local credentials (keep a sanitized template if needed)
+.env
+.env.*
+!.env.example
