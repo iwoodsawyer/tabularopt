@@ -62,7 +62,21 @@ installed `bayesopt` and random search.
 demo_tabularopt       % One noisy setting: search, predictions and uncertainty
 examples_tabularopt   % Solar battery sizing/reserve, then radar classifier tuning
 example_hartmann6     % Six-dimensional landscape: 10 seeds, 60 evaluations each
+example_olympus       % Eight Olympus analytical functions; long-running
 ```
+
+The Olympus example compares `branin`, `rastrigin`, `rosenbrock`, `ackley`,
+`levy`, `zakharov`, `styblinski-tang`, and `schwefel` with paired seeds.
+Their default dimension is 2; for higher-dimensional functions, change the
+example's `settings.Dimension` and remove Branin from its problem list.
+It is a new comparison, not a reproduction of the Olympus paper's results.
+It saves tables and figures after each problem in a timestamped
+`docs/assets/olympus-*` directory. Figure quality axes show the gap to the
+known minimum on a logarithmic scale. Gaps and lower standard-deviation
+whiskers below the positive floor shown in each plot are clipped to that floor.
+The Olympus and Hartmann objectives are local functions in their examples.
+Standalone synthetic calls to `benchmark_tabularopt` require an `ObjectiveFcn`
+handle that accepts a numeric row and returns a scalar.
 
 ### 1. Learn what the model does not know
 
@@ -107,14 +121,8 @@ while taking about 1.39 s on CPU. The objective itself is cheap, so these
 timings mainly measure search overhead—not acceleration of expensive
 experiments or proof of a global optimum.
 
-Run [example_hartmann6.m](example_hartmann6.m) for the example, or reproduce
-this comparison including Student-t with:
-
-```matlab
-[runs,means,paired,history] = benchmark_tabularopt('Problem','hartmann6', ...
-    'Seeds',1:10,'Budget',60,'Devices',{'auto'},'NumCandidates',64, ...
-    'IncludeStudentT',true);
-```
+Run [example_hartmann6.m](example_hartmann6.m) for the example. To include
+Student-t, add `'IncludeStudentT',true` to its benchmark call.
 
 Inspect the [per-seed measurements](docs/assets/hartmann6-results-20261210.csv),
 [convergence histories](docs/assets/hartmann6-history-20261210.csv) and
@@ -193,7 +201,9 @@ with `'Variants',{'kumo-small'}`.
 Lower objective/error is better. SD is the sample standard deviation across
 ten seeds, not a confidence interval; radar SD uses percentage points (pp).
 Wins/ties/losses compare final scores for the **same seed**, with a `1e-12`
-tie tolerance. Curves show mean best-so-far scores.
+tie tolerance. The Hartmann-6 figure shows mean gaps to the known minimum on logarithmic
+quality axes; gaps and lower standard-deviation whiskers below the labeled
+floor are clipped. Other curves show mean best-so-far scores.
 
 Times measure the complete timed search, including objective evaluations and
 MATLAB optimizer calculations. GPU labels refer to **neural inference**;

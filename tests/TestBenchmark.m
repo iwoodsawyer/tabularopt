@@ -3,26 +3,99 @@ classdef TestBenchmark < matlab.unittest.TestCase
     %   Uses a small budget on actual radar data, not synthetic timing stubs.
     %   Larger ten-seed results are produced by EXAMPLES_TABULAROPT.
     methods (Test)
+        function olympusLogGapPlots(test)
+            summary = table(["A";"B"],["cpu";"cpu"],[-9;-9.9],[2;0.2],[1;1], ...
+                'VariableNames',{'Method','Device','mean_BestObjective', ...
+                'std_BestObjective','mean_WallSeconds'});
+            history = table(["A";"A";"B";"B"],repmat("cpu",4,1),[1;2;1;2], ...
+                [-8;-9;-9;-10],'VariableNames',{'Method','Device','Evaluation','BestObjective'});
+            original = get(groot,'defaultFigureVisible');
+            test.addTeardown(@() set(groot,'defaultFigureVisible',original));
+            set(groot,'defaultFigureVisible','off');
+            fig = icl.plotBenchmark(summary,history,'schwefel',-10);
+            test.addTeardown(@() close(fig));
+            axes = findall(fig,'Type','axes');
+            test.verifyEqual(sum(strcmp({axes.YScale},'log')),2);
+            errorBars = findall(fig,'Type','errorbar');
+            test.verifyEqual(errorBars.YData,[1 0.1],'AbsTol',1e-12);
+            test.verifyTrue(all(errorBars.YData-errorBars.YNegativeDelta>0));
+            test.verifyEqual(xlim(ancestor(errorBars,'axes')),[0.5 2.5]);
+            test.verifyError(@() icl.plotBenchmark(summary,history,'schwefel',-9), ...
+                'tabularopt:BenchmarkPlotMinimum');
+        end
+
+        function olympusBenchmarkContract(test)
+            problems = {'branin','rastrigin','rosenbrock','ackley','levy', ...
+                'zakharov','styblinski-tang','schwefel'};
+            objective = @(x) sum(x.^2,2);
+            stream = RandStream('mt19937ar','Seed',3);
+            starts = cummin(objective(rand(stream,4,2)));
+            before = rng;
+            originalPath = path;
+            for k = 1:numel(problems)
+                [b,s,p,h] = benchmark_tabularopt('Problem',problems{k},'Seeds',3, ...
+                    'Budget',5,'NumCandidates',4,'Devices',{'cpu'}, ...
+                    'Variants',{'small'},'IncludeStudentT',true,'ObjectiveFcn',objective);
+                test.verifyEqual(path,originalPath);
+                test.verifyEqual(h.BestObjective(1:4),starts,'AbsTol',1e-12);
+                test.verifyEqual(b.Evaluations,5*ones(4,1));
+                test.verifyEqual(height(s),4);
+                test.verifyEqual(height(p),3);
+                test.verifyEqual(height(h),20);
+                test.verifyTrue(all(isfinite(b.BestObjective)));
+                for j = 1:4
+                    test.verifyEqual(h.BestObjective((j-1)*5+(1:4)),h.BestObjective(1:4));
+                    test.verifyEqual(h.BestObjective(j*5),b.BestObjective(j),'AbsTol',1e-10);
+                end
+            end
+            test.verifyEqual(rng,before);
+            [b,~,~,h] = benchmark_tabularopt('Problem','schwefel','Dimension',3, ...
+                'Seeds',1,'Budget',6,'NumCandidates',2,'Variants',{'small'},'Devices',{'cpu'}, ...
+                'ObjectiveFcn',objective);
+            test.verifyEqual(b.Evaluations,6*ones(3,1));
+            test.verifyEqual(height(h),18);
+            test.verifyEqual(h.BestObjective(1:5),h.BestObjective(7:11));
+            test.verifyEqual(h.BestObjective(1:5),h.BestObjective(13:17));
+            test.verifyError(@() benchmark_tabularopt('Problem','branin','Dimension',3), ...
+                'tabularopt:BenchmarkDimension');
+            test.verifyError(@() benchmark_tabularopt('Problem','radar','Dimension',2), ...
+                'tabularopt:BenchmarkDimension');
+            test.verifyError(@() benchmark_tabularopt('Problem','rastrigin', ...
+                'Dimension',4,'Budget',5),'tabularopt:BenchmarkBudget');
+            test.verifyError(@() benchmark_tabularopt('Problem','branin'), ...
+                'tabularopt:BenchmarkObjective');
+            test.verifyError(@() benchmark_tabularopt('Problem','radar','ObjectiveFcn',objective), ...
+                'tabularopt:BenchmarkObjective');
+            test.verifyEqual(path,originalPath);
+            original = get(groot,'defaultFigureVisible');
+            test.addTeardown(@() set(groot,'defaultFigureVisible',original));
+            set(groot,'defaultFigureVisible','off');
+            [~,s,~,h] = benchmark_tabularopt('Problem','branin','Seeds',1, ...
+                'Budget',4,'NumCandidates',2,'Variants',{'small'},'Devices',{'cpu'}, ...
+                'ObjectiveFcn',objective);
+            fig = icl.plotBenchmark(s,h,'branin');
+            test.addTeardown(@() close(fig));
+            test.verifyEqual(fig.Name,'branin: quality and search time');
+            test.verifyEmpty(findall(fig,'Type','ConstantLine'));
+            gapFig = icl.plotBenchmark(s,h,'branin',0);
+            test.addTeardown(@() close(gapFig));
+            axes = findall(gapFig,'Type','axes');
+            test.verifyEqual(sum(strcmp({axes.YScale},'log')),2);
+        end
+
         function hartmannDefinitionAndComparison(test)
-            %HARTMANNDEFINITIONANDCOMPARISON Verify objective and fair six-D runs.
-            %   Check the standard known minimum, vectorized evaluation, eight
-            %   shared initial values, an additional evaluation for each method,
+            %HARTMANNDEFINITIONANDCOMPARISON Verify fair six-D runs.
+            %   Check eight shared initial values, an additional evaluation for each method,
             %   actual CPU timings, paired counts, histories and plotting.
-            reference = [0.20169 0.150011 0.476874 0.275332 0.311652 0.6573];
-            test.verifyEqual(hartmann6(reference),-3.3223680114,'AbsTol',1e-6);
-            points = [zeros(1,6);reference;ones(1,6)];
-            values = hartmann6(points);
-            test.verifySize(values,[3 1]);
-            test.verifyEqual(values,arrayfun(@(k) hartmann6(points(k,:)),(1:3)'));
-            test.verifyLessThan(values(2),min(values([1 3])));
+            objective = @(x) sum(x.^2,2);
             before = rng;
             [b,s,p,h] = benchmark_tabularopt('Problem','hartmann6','Seeds',3, ...
                 'Budget',9,'NumCandidates',4,'Devices',{'cpu'}, ...
-                'IncludeStudentT',true);
+                'IncludeStudentT',true,'ObjectiveFcn',objective);
             test.verifyEqual(rng,before);
             test.verifySize(b,[6 7]);
             test.verifyEqual(b.Evaluations,9*ones(6,1));
-            test.verifyTrue(all(isfinite(b.BestObjective) & b.BestObjective>=-3.322369));
+            test.verifyTrue(all(isfinite(b.BestObjective) & b.BestObjective>=0));
             test.verifyTrue(all(b.Device=="cpu"));
             test.verifyTrue(all(isfinite(b.WallSeconds) & b.WallSeconds>0));
             test.verifyTrue(any(b.Method=="tabularopt (Student-t, CPU)"));
@@ -41,6 +114,13 @@ classdef TestBenchmark < matlab.unittest.TestCase
             fig = icl.plotBenchmark(s,h);
             test.addTeardown(@() close(fig));
             test.verifyEqual(numel(findall(fig,'Type','axes')),3);
+            minimum = 0;
+            gapFig = icl.plotBenchmark(s,h,'hartmann6',minimum);
+            test.addTeardown(@() close(gapFig));
+            axes = findall(gapFig,'Type','axes');
+            test.verifyEqual(sum(strcmp({axes.YScale},'log')),2);
+            bars = findall(gapFig,'Type','errorbar');
+            test.verifyEqual(bars.YData(:),s.mean_BestObjective-minimum,'AbsTol',1e-12);
             test.verifyError(@() benchmark_tabularopt('Problem','hartmann6','Budget',7), ...
                 'tabularopt:BenchmarkBudget');
         end

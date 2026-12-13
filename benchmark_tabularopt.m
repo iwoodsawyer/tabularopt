@@ -10,10 +10,18 @@ function [benchmark,summary,paired,history] = benchmark_tabularopt(varargin)
 %           pools with BAYESOPT and report feasibility and proposal overhead.
 %           Hartmann-6 is the standard
 %           noise-free function on [0,1]^6, with eight shared initial points.
+%           Also supports Olympus 'branin', 'rastrigin', 'rosenbrock',
+%           'ackley', 'levy', 'zakharov', 'styblinski-tang', and 'schwefel'.
+%           These use [0,1]^D and max(4,D+2) shared initial points.
 %           Radar uses four shared initial points. Lower objectives are better.
+%       Dimension - Olympus input dimension, default 2; Branin requires 2.
+%       ObjectiveFcn - Required for Hartmann-6 and Olympus problems. Function
+%           handle accepting a numeric row on the unit cube and returning a
+%           scalar objective to minimize. See example_hartmann6/example_olympus.
 %       Seeds - Distinct positive integer proposal seeds. Default: 1:10.
 %       Budget - Total objective count, including initial points. Default:
-%           24 for radar, 60 for Hartmann-6; at least the initial-point count.
+%           24 for radar, 60 for Hartmann-6 and Olympus; at least the
+%           initial-point count.
 %       NumCandidates - Integer >= 2 for TABULAROPT search. Default: 64.
 %       Devices - Cell of 'cpu', 'gpu' or 'auto'. Default: {'auto'}.
 %           'gpu' requires working CUDA; auto explicitly reports actual mode.
@@ -33,7 +41,7 @@ function [benchmark,summary,paired,history] = benchmark_tabularopt(varargin)
 %       P - Paired comparisons with BAYESOPT: mean loss difference, standard
 %           deviation and wins/ties/losses. Negative difference favors method.
 %       H - One row per method, seed and evaluation with best-so-far loss.
-%           Hartmann tables use BestObjective rather than BestCVLoss and
+%           Hartmann and Olympus tables use BestObjective rather than BestCVLoss and
 %           summary columns mean/std_BestObjective. P has the same schema.
 %           The constrained/conditional cases use BestObservedFeasible and
 %           report NoiseFreeAtBest (noisy case only), FirstFeasibleSeconds,
@@ -52,6 +60,9 @@ function [benchmark,summary,paired,history] = benchmark_tabularopt(varargin)
 
 p = inputParser;
 addParameter(p,'Problem','radar',@(x) ischar(x) || (isstring(x) && isscalar(x)));
+addParameter(p,'ObjectiveFcn',[],@(x) isempty(x) || isa(x,'function_handle'));
+addParameter(p,'Dimension',2,@(x) isnumeric(x) && isreal(x) && isscalar(x) && ...
+    isfinite(x) && x>=2 && x==fix(x));
 addParameter(p,'Seeds',1:10,@(x) isnumeric(x) && isreal(x) && isvector(x) && ...
     ~isempty(x) && all(isfinite(x) & x>=1 & x==fix(x)) && numel(unique(x))==numel(x));
 addParameter(p,'Budget',24,@(x) isnumeric(x) && isreal(x) && isscalar(x) && ...
@@ -69,24 +80,40 @@ addParameter(p,'ModelSize','large',@(x) ischar(x) || (isstring(x) && isscalar(x)
 addParameter(p,'Latent',false,@(x) islogical(x) && isscalar(x));
 parse(p,varargin{:});
 options = p.Results;
+olympusProblems = {'branin','rastrigin','rosenbrock','ackley','levy', ...
+    'zakharov','styblinski-tang','schwefel'};
 options.Problem = validatestring(options.Problem, ...
-    {'radar','hartmann6','noisy-constrained','conditional-mixed'});
+    [{'radar','hartmann6','noisy-constrained','conditional-mixed'},olympusProblems]);
+isOlympus = ismember(options.Problem,olympusProblems);
+assert(isOlympus || ismember('Dimension',p.UsingDefaults), ...
+    'tabularopt:BenchmarkDimension','Dimension is supported only for Olympus problems.');
+assert(~strcmp(options.Problem,'branin') || options.Dimension==2, ...
+    'tabularopt:BenchmarkDimension','Branin requires Dimension equal to 2.');
+isHartmann = strcmp(options.Problem,'hartmann6');
+isSynthetic = isHartmann || isOlympus;
+assert(isSynthetic || isempty(options.ObjectiveFcn),'tabularopt:BenchmarkObjective', ...
+    'ObjectiveFcn is supported only for Hartmann-6 and Olympus problems.');
 if ismember(options.Problem,{'noisy-constrained','conditional-mixed'})
     assert(~options.IncludeStudentT,'tabularopt:BenchmarkStudentT', ...
-        'IncludeStudentT is supported only for radar and hartmann6 benchmarks.');
+        'IncludeStudentT is not supported for constrained or conditional benchmarks.');
     [benchmark,summary,paired,history] = icl.benchmarkMilestones(options,p.UsingDefaults);
     return
 end
-isHartmann = strcmp(options.Problem,'hartmann6');
 numInitial = 4;
 if isHartmann
     numInitial = 8;
+elseif isOlympus
+    numInitial = max(4,options.Dimension+2);
+end
+if isSynthetic
     if ismember('Budget',p.UsingDefaults)
         options.Budget = 60;
     end
 end
 assert(options.Budget>=numInitial,'tabularopt:BenchmarkBudget', ...
     'Budget must include all %d shared initial observations.',numInitial);
+assert(~isSynthetic || ~isempty(options.ObjectiveFcn),'tabularopt:BenchmarkObjective', ...
+    'Provide ObjectiveFcn for %s; see example_hartmann6 and example_olympus.',options.Problem);
 single = ~ismember('ModelSize',p.UsingDefaults) || ~ismember('Latent',p.UsingDefaults);
 assert(~single || ismember('Variants',p.UsingDefaults),'tabularopt:BenchmarkVariants', ...
     'Variants cannot be combined with ModelSize or Latent.');
@@ -103,10 +130,14 @@ end
 options.Devices = cellstr(options.Devices);
 originalRng = rng;
 restore = onCleanup(@() rng(originalRng));
-if isHartmann
-    hartmannObjective = @hartmann6;
-    objective = @(point) hartmannObjective(table2array(point));
-    vars = arrayfun(@(k) optimizableVariable(sprintf('x%d',k),[0 1]),1:6);
+if isSynthetic
+    objectiveFunction = options.ObjectiveFcn;
+    objective = @(point) objectiveFunction(table2array(point));
+    dimension = options.Dimension;
+    if isHartmann
+        dimension = 6;
+    end
+    vars = arrayfun(@(k) optimizableVariable(sprintf('x%d',k),[0 1]),1:dimension);
 else
     data = load('ionosphere');
     rng(2026);
@@ -127,7 +158,7 @@ history = table('Size',[height(benchmark)*options.Budget 5], ...
     'VariableNames',{'Seed','Method','Device','Evaluation','BestCVLoss'});
 for seed = options.Seeds(:)'
     stream = RandStream('mt19937ar','Seed',seed);
-    initial = randomPoints(stream,numInitial,vars,isHartmann);
+    initial = randomPoints(stream,numInitial,vars,isSynthetic);
     labels = zeros(numInitial,1);
     for k = 1:numInitial
         labels(k) = objective(initial(k,:));
@@ -206,7 +237,7 @@ for seed = options.Seeds(:)'
     benchmark(row,:) = table(seed,"bayesopt","cpu",gp.Min,toc(timer), ...
         gp.ObjectiveSeconds,gp.Count);
     history = recordHistory(history,row,options.Budget,seed,"bayesopt","cpu",gp.BestTrace);
-    random = randomPoints(stream,options.Budget-numInitial,vars,isHartmann);
+    random = randomPoints(stream,options.Budget-numInitial,vars,isSynthetic);
     randomLoss = labels;
     timer = tic;
     for k = 1:height(random)
@@ -223,7 +254,7 @@ assert(all(benchmark.Evaluations==options.Budget),'tabularopt:BenchmarkBudget', 
 summary = groupsummary(benchmark,{'Method','Device'},{'mean','std'}, ...
     {'BestCVLoss','WallSeconds'});
 paired = icl.benchmarkComparison(benchmark);
-if isHartmann
+if isSynthetic
     benchmark = renamevars(benchmark,'BestCVLoss','BestObjective');
     history = renamevars(history,'BestCVLoss','BestObjective');
     summary = renamevars(summary,{'mean_BestCVLoss','std_BestCVLoss'}, ...
@@ -231,11 +262,11 @@ if isHartmann
 end
 end
 
-function points = randomPoints(stream,count,vars,isHartmann)
-%RANDOMPOINTS Generate uniform Hartmann or log-uniform radar settings.
+function points = randomPoints(stream,count,vars,isSynthetic)
+%RANDOMPOINTS Generate uniform synthetic or log-uniform radar settings.
 %   Uses the isolated stream for both shared starts and random search.
 values = rand(stream,count,numel(vars));
-if ~isHartmann
+if ~isSynthetic
     values = exp(log(1e-3)+values*log(1e6));
 end
 points = array2table(values,'VariableNames',{vars.Name});

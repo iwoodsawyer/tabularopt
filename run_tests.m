@@ -16,7 +16,7 @@ restorePath = onCleanup(@() path(originalPath));
 addpath(root);
 files = {fullfile(root,'tabularopt.m'),fullfile(root,'InContextLearningOptimization.m'), ...
     fullfile(root,'build_mex.m'),fullfile(root,'tools','verify_gpu.m'), ...
-    fullfile(root,'benchmark_tabularopt.m'),fullfile(root,'hartmann6.m')};
+    fullfile(root,'benchmark_tabularopt.m')};
 helpers = dir(fullfile(root,'+icl','*.m'));
 files = [files, arrayfun(@(f) fullfile(f.folder,f.name),helpers,'UniformOutput',false)'];
 suite = matlab.unittest.TestSuite.fromFolder(fullfile(root,'tests'));

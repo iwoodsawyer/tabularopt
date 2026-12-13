@@ -351,7 +351,7 @@ universal speed claims.
 
 ### Hartmann-6 comparison
 
-[hartmann6.m](hartmann6.m) implements the standard unscaled, noise-free function
+[example_hartmann6.m](example_hartmann6.m) implements the standard unscaled, noise-free function
 on the six-dimensional unit cube:
 
 $$
@@ -364,13 +364,13 @@ minimum is approximately -3.322368 at
 multiple local minima. See the
 [SFU benchmark definition](https://www.sfu.ca/~ssurjano/hart6.html).
 [example_hartmann6.m](example_hartmann6.m) explains the experiment and plots
-quality, runtime and convergence at undergraduate level.
+quality, runtime and convergence at undergraduate level. Its quality plots
+use a logarithmic gap to the numerically refined reference minimum
+`-3.322368011415515`; gaps and lower standard-deviation whiskers below the
+displayed positive floor are clipped.
 
-```matlab
-[runs,summary,paired,history] = benchmark_tabularopt( ...
-    'Problem','hartmann6','Seeds',1:10,'Budget',60,'NumCandidates',64, ...
-    'IncludeStudentT',true);
-```
+To include Student-t, add `'IncludeStudentT',true` to the benchmark call in
+the example.
 
 Eight uniform initial points per seed and their measured labels are shared
 by EpICL S, EpICL L, the optional Student-t surrogate, installed `bayesopt`
@@ -382,6 +382,31 @@ mislabeled results.
 Hartmann tables expose `BestObjective`, with summary fields
 `mean_BestObjective`/`std_BestObjective`; the radar interface retains `BestCVLoss`.
 Both return paired win/tie/loss comparisons and complete best-so-far histories.
+
+### Olympus analytical comparisons
+
+[example_olympus.m](example_olympus.m) runs Branin, Rastrigin, Rosenbrock,
+Ackley, Levy, Zakharov, Styblinski-Tang and Schwefel. Their noise-free
+definitions and input scaling follow the
+[Olympus surfaces](https://github.com/the-matter-lab/olympus/tree/440b6b58ebfcaa2391cff7e94b570fb4fda98d68/src/olympus/surfaces);
+`ackley` selects Olympus's AckleyPath, and Schwefel has no additive offset.
+Inputs lie in `[0,1]^D`.
+The default dimension is 2; `Dimension` may be increased except for Branin.
+Each seed uses `max(4,D+2)` shared uniform initial observations. The default
+budget is 60 total observations, with the same methods, result schemas and
+timing conventions as Hartmann-6. This is a new benchmark using Olympus
+functions, not a reproduction of Olympus optimization results.
+
+The example defines both the objective and reference minimum locally. For a
+standalone synthetic benchmark call, supply an `ObjectiveFcn` handle accepting
+a numeric input row and returning a scalar. The `Problem` selects the domain
+and initial design; the supplied handle determines the actual objective.
+
+```matlab
+rastrigin = @(x) 10*numel(x) + sum((10*x-5).^2 - 10*cos(2*pi*(10*x-5)));
+[runs,summary,paired,history] = benchmark_tabularopt( ...
+    'Problem','rastrigin','Dimension',3,'ObjectiveFcn',rastrigin);
+```
 
 Initial labels, warm-up and random proposal generation are outside search
 timers; remaining objective evaluations and optimizer work are included.
@@ -411,12 +436,9 @@ These are whole-search times, not neural-inference-only timings. GPU execution
 still uses CPU posterior algebra. Warm-up and shared initial evaluations are
 excluded; GPU was approximately 11% faster in this small, noisy timing sample.
 Both devices found the same objectives for these seeds. See the [per-run
-data](docs/assets/cpu-gpu-hartmann.csv) or reproduce with:
-
-```matlab
-benchmark_tabularopt('Problem','hartmann6','Seeds',1:3,'Budget',12, ...
-    'NumCandidates',32,'Variants',{'small'},'Devices',{'cpu','gpu'});
-```
+data](docs/assets/cpu-gpu-hartmann.csv). To reproduce, adjust the call in
+[example_hartmann6.m](example_hartmann6.m) to use seeds 1:3, budget 12,
+32 candidates, variant `small`, and both `cpu` and `gpu` devices.
 
 Paired refinement benchmarks used three seeds and eight evaluations, comparing
 baseline and refined EpICL pools against installed `bayesopt`. EpICL used 16

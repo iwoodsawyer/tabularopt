@@ -1,0 +1,6 @@
+Method,Pairs,MeanDifference,StdDifference,Wins,Ties,Losses
+"EpICL small (auto)",10,-100.331453021769,105.046290775855,8,0,2
+"EpICL large (auto)",10,-89.9098785218118,156.778594572705,8,0,2
+"Kumo-Epi small (auto)",10,-107.600723649106,107.633793693897,9,0,1
+"tabularopt (Student-t, CPU)",10,-22.8813559714656,147.67902157243,7,0,3
+"Random search",10,93.6850524886289,161.444361034959,2,0,8

@@ -1,0 +1,3601 @@
+Seed,Method,Device,Evaluation,BestObjective
+1,"EpICL small (auto)",gpu,1,38.1542364944583
+1,"EpICL small (auto)",gpu,2,29.7138687420526
+1,"EpICL small (auto)",gpu,3,29.7138687420526
+1,"EpICL small (auto)",gpu,4,26.0131090385768
+1,"EpICL small (auto)",gpu,5,21.3634879072254
+1,"EpICL small (auto)",gpu,6,21.3634879072254
+1,"EpICL small (auto)",gpu,7,21.3634879072254
+1,"EpICL small (auto)",gpu,8,21.3634879072254
+1,"EpICL small (auto)",gpu,9,21.3634879072254
+1,"EpICL small (auto)",gpu,10,20.4191206625208
+1,"EpICL small (auto)",gpu,11,20.4191206625208
+1,"EpICL small (auto)",gpu,12,20.4191206625208
+1,"EpICL small (auto)",gpu,13,20.4191206625208
+1,"EpICL small (auto)",gpu,14,20.4191206625208
+1,"EpICL small (auto)",gpu,15,20.4191206625208
+1,"EpICL small (auto)",gpu,16,20.4191206625208
+1,"EpICL small (auto)",gpu,17,20.4191206625208
+1,"EpICL small (auto)",gpu,18,20.4191206625208
+1,"EpICL small (auto)",gpu,19,20.4191206625208
+1,"EpICL small (auto)",gpu,20,20.4191206625208
+1,"EpICL small (auto)",gpu,21,20.4191206625208
+1,"EpICL small (auto)",gpu,22,20.4191206625208
+1,"EpICL small (auto)",gpu,23,20.4191206625208
+1,"EpICL small (auto)",gpu,24,20.4191206625208
+1,"EpICL small (auto)",gpu,25,19.9455549235717
+1,"EpICL small (auto)",gpu,26,19.9455549235717
+1,"EpICL small (auto)",gpu,27,16.5345971576739
+1,"EpICL small (auto)",gpu,28,10.1294307891841
+1,"EpICL small (auto)",gpu,29,7.99249225988381
+1,"EpICL small (auto)",gpu,30,7.99249225988381
+1,"EpICL small (auto)",gpu,31,7.99249225988381
+1,"EpICL small (auto)",gpu,32,7.99249225988381
+1,"EpICL small (auto)",gpu,33,7.99249225988381
+1,"EpICL small (auto)",gpu,34,7.99249225988381
+1,"EpICL small (auto)",gpu,35,7.99249225988381
+1,"EpICL small (auto)",gpu,36,7.99249225988381
+1,"EpICL small (auto)",gpu,37,7.99249225988381
+1,"EpICL small (auto)",gpu,38,7.99249225988381
+1,"EpICL small (auto)",gpu,39,7.99249225988381
+1,"EpICL small (auto)",gpu,40,7.99249225988381
+1,"EpICL small (auto)",gpu,41,7.99249225988381
+1,"EpICL small (auto)",gpu,42,7.99249225988381
+1,"EpICL small (auto)",gpu,43,7.99249225988381
+1,"EpICL small (auto)",gpu,44,7.99249225988381
+1,"EpICL small (auto)",gpu,45,7.99249225988381
+1,"EpICL small (auto)",gpu,46,7.99249225988381
+1,"EpICL small (auto)",gpu,47,7.99249225988381
+1,"EpICL small (auto)",gpu,48,7.99249225988381
+1,"EpICL small (auto)",gpu,49,7.99249225988381
+1,"EpICL small (auto)",gpu,50,7.99249225988381
+1,"EpICL small (auto)",gpu,51,4.05104629857184
+1,"EpICL small (auto)",gpu,52,4.05104629857184
+1,"EpICL small (auto)",gpu,53,4.05104629857184
+1,"EpICL small (auto)",gpu,54,4.05104629857184
+1,"EpICL small (auto)",gpu,55,4.05104629857184
+1,"EpICL small (auto)",gpu,56,4.05104629857184
+1,"EpICL small (auto)",gpu,57,4.05104629857184
+1,"EpICL small (auto)",gpu,58,4.05104629857184
+1,"EpICL small (auto)",gpu,59,4.05104629857184
+1,"EpICL small (auto)",gpu,60,4.05104629857184
+1,"EpICL large (auto)",gpu,1,38.1542364944583
+1,"EpICL large (auto)",gpu,2,29.7138687420526
+1,"EpICL large (auto)",gpu,3,29.7138687420526
+1,"EpICL large (auto)",gpu,4,26.0131090385768
+1,"EpICL large (auto)",gpu,5,21.3634879072254
+1,"EpICL large (auto)",gpu,6,21.3634879072254
+1,"EpICL large (auto)",gpu,7,21.3634879072254
+1,"EpICL large (auto)",gpu,8,21.3634879072254
+1,"EpICL large (auto)",gpu,9,21.3634879072254
+1,"EpICL large (auto)",gpu,10,21.3634879072254
+1,"EpICL large (auto)",gpu,11,21.3634879072254
+1,"EpICL large (auto)",gpu,12,21.3634879072254
+1,"EpICL large (auto)",gpu,13,21.3634879072254
+1,"EpICL large (auto)",gpu,14,21.3634879072254
+1,"EpICL large (auto)",gpu,15,20.0469149443298
+1,"EpICL large (auto)",gpu,16,20.0469149443298
+1,"EpICL large (auto)",gpu,17,20.0469149443298
+1,"EpICL large (auto)",gpu,18,20.0469149443298
+1,"EpICL large (auto)",gpu,19,15.9403597616309
+1,"EpICL large (auto)",gpu,20,15.9403597616309
+1,"EpICL large (auto)",gpu,21,15.9403597616309
+1,"EpICL large (auto)",gpu,22,13.2072365030651
+1,"EpICL large (auto)",gpu,23,13.1130041529241
+1,"EpICL large (auto)",gpu,24,13.1130041529241
+1,"EpICL large (auto)",gpu,25,13.1130041529241
+1,"EpICL large (auto)",gpu,26,13.1130041529241
+1,"EpICL large (auto)",gpu,27,13.1130041529241
+1,"EpICL large (auto)",gpu,28,13.1130041529241
+1,"EpICL large (auto)",gpu,29,13.1130041529241
+1,"EpICL large (auto)",gpu,30,13.1130041529241
+1,"EpICL large (auto)",gpu,31,13.1130041529241
+1,"EpICL large (auto)",gpu,32,13.1130041529241
+1,"EpICL large (auto)",gpu,33,13.1130041529241
+1,"EpICL large (auto)",gpu,34,13.1130041529241
+1,"EpICL large (auto)",gpu,35,13.1130041529241
+1,"EpICL large (auto)",gpu,36,13.1130041529241
+1,"EpICL large (auto)",gpu,37,13.1130041529241
+1,"EpICL large (auto)",gpu,38,13.1130041529241
+1,"EpICL large (auto)",gpu,39,13.1130041529241
+1,"EpICL large (auto)",gpu,40,13.1130041529241
+1,"EpICL large (auto)",gpu,41,13.1130041529241
+1,"EpICL large (auto)",gpu,42,13.1130041529241
+1,"EpICL large (auto)",gpu,43,13.1130041529241
+1,"EpICL large (auto)",gpu,44,13.1130041529241
+1,"EpICL large (auto)",gpu,45,13.1130041529241
+1,"EpICL large (auto)",gpu,46,11.5920674274889
+1,"EpICL large (auto)",gpu,47,11.5920674274889
+1,"EpICL large (auto)",gpu,48,9.5850732320645
+1,"EpICL large (auto)",gpu,49,9.5850732320645
+1,"EpICL large (auto)",gpu,50,6.78455021036797
+1,"EpICL large (auto)",gpu,51,6.3363286634484
+1,"EpICL large (auto)",gpu,52,2.4826082453322
+1,"EpICL large (auto)",gpu,53,1.92588710624451
+1,"EpICL large (auto)",gpu,54,1.92588710624451
+1,"EpICL large (auto)",gpu,55,1.18822060425796
+1,"EpICL large (auto)",gpu,56,1.18822060425796
+1,"EpICL large (auto)",gpu,57,1.18822060425796
+1,"EpICL large (auto)",gpu,58,1.18822060425796
+1,"EpICL large (auto)",gpu,59,1.18822060425796
+1,"EpICL large (auto)",gpu,60,1.18822060425796
+1,"Kumo-Epi small (auto)",gpu,1,38.1542364944583
+1,"Kumo-Epi small (auto)",gpu,2,29.7138687420526
+1,"Kumo-Epi small (auto)",gpu,3,29.7138687420526
+1,"Kumo-Epi small (auto)",gpu,4,26.0131090385768
+1,"Kumo-Epi small (auto)",gpu,5,26.0131090385768
+1,"Kumo-Epi small (auto)",gpu,6,26.0131090385768
+1,"Kumo-Epi small (auto)",gpu,7,26.0131090385768
+1,"Kumo-Epi small (auto)",gpu,8,26.0131090385768
+1,"Kumo-Epi small (auto)",gpu,9,26.0131090385768
+1,"Kumo-Epi small (auto)",gpu,10,16.6742858348633
+1,"Kumo-Epi small (auto)",gpu,11,16.6742858348633
+1,"Kumo-Epi small (auto)",gpu,12,16.323682502612
+1,"Kumo-Epi small (auto)",gpu,13,16.323682502612
+1,"Kumo-Epi small (auto)",gpu,14,16.323682502612
+1,"Kumo-Epi small (auto)",gpu,15,16.323682502612
+1,"Kumo-Epi small (auto)",gpu,16,13.7384676726553
+1,"Kumo-Epi small (auto)",gpu,17,13.7384676726553
+1,"Kumo-Epi small (auto)",gpu,18,13.7384676726553
+1,"Kumo-Epi small (auto)",gpu,19,13.7384676726553
+1,"Kumo-Epi small (auto)",gpu,20,13.7384676726553
+1,"Kumo-Epi small (auto)",gpu,21,13.7384676726553
+1,"Kumo-Epi small (auto)",gpu,22,13.5566260812407
+1,"Kumo-Epi small (auto)",gpu,23,13.5566260812407
+1,"Kumo-Epi small (auto)",gpu,24,13.5566260812407
+1,"Kumo-Epi small (auto)",gpu,25,13.5566260812407
+1,"Kumo-Epi small (auto)",gpu,26,13.5566260812407
+1,"Kumo-Epi small (auto)",gpu,27,13.5566260812407
+1,"Kumo-Epi small (auto)",gpu,28,13.5566260812407
+1,"Kumo-Epi small (auto)",gpu,29,13.4912041862508
+1,"Kumo-Epi small (auto)",gpu,30,13.4912041862508
+1,"Kumo-Epi small (auto)",gpu,31,13.2799493613264
+1,"Kumo-Epi small (auto)",gpu,32,13.2799493613264
+1,"Kumo-Epi small (auto)",gpu,33,13.2799493613264
+1,"Kumo-Epi small (auto)",gpu,34,13.2799493613264
+1,"Kumo-Epi small (auto)",gpu,35,13.2799493613264
+1,"Kumo-Epi small (auto)",gpu,36,13.2799493613264
+1,"Kumo-Epi small (auto)",gpu,37,13.2799493613264
+1,"Kumo-Epi small (auto)",gpu,38,13.2799493613264
+1,"Kumo-Epi small (auto)",gpu,39,13.2799493613264
+1,"Kumo-Epi small (auto)",gpu,40,13.2799493613264
+1,"Kumo-Epi small (auto)",gpu,41,13.2588770828503
+1,"Kumo-Epi small (auto)",gpu,42,13.0665566508498
+1,"Kumo-Epi small (auto)",gpu,43,13.0665566508498
+1,"Kumo-Epi small (auto)",gpu,44,13.0665566508498
+1,"Kumo-Epi small (auto)",gpu,45,11.0328196842699
+1,"Kumo-Epi small (auto)",gpu,46,10.3408574565875
+1,"Kumo-Epi small (auto)",gpu,47,10.3408574565875
+1,"Kumo-Epi small (auto)",gpu,48,10.3408574565875
+1,"Kumo-Epi small (auto)",gpu,49,10.3408574565875
+1,"Kumo-Epi small (auto)",gpu,50,10.2931399489437
+1,"Kumo-Epi small (auto)",gpu,51,10.2931399489437
+1,"Kumo-Epi small (auto)",gpu,52,10.2931399489437
+1,"Kumo-Epi small (auto)",gpu,53,10.2931399489437
+1,"Kumo-Epi small (auto)",gpu,54,10.2931399489437
+1,"Kumo-Epi small (auto)",gpu,55,10.2931399489437
+1,"Kumo-Epi small (auto)",gpu,56,9.60671367238182
+1,"Kumo-Epi small (auto)",gpu,57,9.60671367238182
+1,"Kumo-Epi small (auto)",gpu,58,9.60671367238182
+1,"Kumo-Epi small (auto)",gpu,59,6.01082297393956
+1,"Kumo-Epi small (auto)",gpu,60,6.01082297393956
+1,"tabularopt (Student-t, CPU)",cpu,1,38.1542364944583
+1,"tabularopt (Student-t, CPU)",cpu,2,29.7138687420526
+1,"tabularopt (Student-t, CPU)",cpu,3,29.7138687420526
+1,"tabularopt (Student-t, CPU)",cpu,4,26.0131090385768
+1,"tabularopt (Student-t, CPU)",cpu,5,26.0131090385768
+1,"tabularopt (Student-t, CPU)",cpu,6,26.0131090385768
+1,"tabularopt (Student-t, CPU)",cpu,7,25.2686123170134
+1,"tabularopt (Student-t, CPU)",cpu,8,23.1816487084477
+1,"tabularopt (Student-t, CPU)",cpu,9,23.1816487084477
+1,"tabularopt (Student-t, CPU)",cpu,10,21.7457694875163
+1,"tabularopt (Student-t, CPU)",cpu,11,14.7814991319876
+1,"tabularopt (Student-t, CPU)",cpu,12,12.9944512549425
+1,"tabularopt (Student-t, CPU)",cpu,13,9.27359134778886
+1,"tabularopt (Student-t, CPU)",cpu,14,9.27359134778886
+1,"tabularopt (Student-t, CPU)",cpu,15,9.27359134778886
+1,"tabularopt (Student-t, CPU)",cpu,16,9.27359134778886
+1,"tabularopt (Student-t, CPU)",cpu,17,9.27359134778886
+1,"tabularopt (Student-t, CPU)",cpu,18,9.27359134778886
+1,"tabularopt (Student-t, CPU)",cpu,19,9.27359134778886
+1,"tabularopt (Student-t, CPU)",cpu,20,9.27359134778886
+1,"tabularopt (Student-t, CPU)",cpu,21,9.27359134778886
+1,"tabularopt (Student-t, CPU)",cpu,22,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,23,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,24,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,25,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,26,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,27,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,28,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,29,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,30,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,31,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,32,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,33,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,34,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,35,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,36,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,37,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,38,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,39,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,40,7.98463534091334
+1,"tabularopt (Student-t, CPU)",cpu,41,6.85308040147104
+1,"tabularopt (Student-t, CPU)",cpu,42,6.85308040147104
+1,"tabularopt (Student-t, CPU)",cpu,43,6.85308040147104
+1,"tabularopt (Student-t, CPU)",cpu,44,6.85308040147104
+1,"tabularopt (Student-t, CPU)",cpu,45,6.85308040147104
+1,"tabularopt (Student-t, CPU)",cpu,46,6.85308040147104
+1,"tabularopt (Student-t, CPU)",cpu,47,6.85308040147104
+1,"tabularopt (Student-t, CPU)",cpu,48,6.85308040147104
+1,"tabularopt (Student-t, CPU)",cpu,49,6.71049547151351
+1,"tabularopt (Student-t, CPU)",cpu,50,6.71049547151351
+1,"tabularopt (Student-t, CPU)",cpu,51,6.71049547151351
+1,"tabularopt (Student-t, CPU)",cpu,52,6.71049547151351
+1,"tabularopt (Student-t, CPU)",cpu,53,6.71049547151351
+1,"tabularopt (Student-t, CPU)",cpu,54,6.71049547151351
+1,"tabularopt (Student-t, CPU)",cpu,55,6.71049547151351
+1,"tabularopt (Student-t, CPU)",cpu,56,6.71049547151351
+1,"tabularopt (Student-t, CPU)",cpu,57,6.71049547151351
+1,"tabularopt (Student-t, CPU)",cpu,58,6.71049547151351
+1,"tabularopt (Student-t, CPU)",cpu,59,6.71049547151351
+1,"tabularopt (Student-t, CPU)",cpu,60,6.71049547151351
+1,"bayesopt",cpu,1,38.1542364944583
+1,"bayesopt",cpu,2,29.7138687420526
+1,"bayesopt",cpu,3,29.7138687420526
+1,"bayesopt",cpu,4,26.0131090385768
+1,"bayesopt",cpu,5,21.6195004022519
+1,"bayesopt",cpu,6,21.6195004022519
+1,"bayesopt",cpu,7,21.6195004022519
+1,"bayesopt",cpu,8,21.6195004022519
+1,"bayesopt",cpu,9,21.6195004022519
+1,"bayesopt",cpu,10,21.6195004022519
+1,"bayesopt",cpu,11,21.6195004022519
+1,"bayesopt",cpu,12,21.6195004022519
+1,"bayesopt",cpu,13,20.6870551356698
+1,"bayesopt",cpu,14,20.6870551356698
+1,"bayesopt",cpu,15,20.6870551356698
+1,"bayesopt",cpu,16,20.6870551356698
+1,"bayesopt",cpu,17,20.6870551356698
+1,"bayesopt",cpu,18,19.4027129555782
+1,"bayesopt",cpu,19,8.32266454455591
+1,"bayesopt",cpu,20,8.32266454455591
+1,"bayesopt",cpu,21,8.32266454455591
+1,"bayesopt",cpu,22,8.32266454455591
+1,"bayesopt",cpu,23,1.40619451452117
+1,"bayesopt",cpu,24,1.40619451452117
+1,"bayesopt",cpu,25,1.40619451452117
+1,"bayesopt",cpu,26,1.0558674112873
+1,"bayesopt",cpu,27,1.0558674112873
+1,"bayesopt",cpu,28,1.0558674112873
+1,"bayesopt",cpu,29,1.01136927277319
+1,"bayesopt",cpu,30,1.01136927277319
+1,"bayesopt",cpu,31,1.01136927277319
+1,"bayesopt",cpu,32,1.01136927277319
+1,"bayesopt",cpu,33,1.01136927277319
+1,"bayesopt",cpu,34,1.01136927277319
+1,"bayesopt",cpu,35,1.01136927277319
+1,"bayesopt",cpu,36,1.00355871103768
+1,"bayesopt",cpu,37,1.00355871103768
+1,"bayesopt",cpu,38,1.00355871103768
+1,"bayesopt",cpu,39,1.00355871103768
+1,"bayesopt",cpu,40,1.00355871103768
+1,"bayesopt",cpu,41,1.00355871103768
+1,"bayesopt",cpu,42,1.00355871103768
+1,"bayesopt",cpu,43,1.00355871103768
+1,"bayesopt",cpu,44,1.00355871103768
+1,"bayesopt",cpu,45,1.00355871103768
+1,"bayesopt",cpu,46,1.00355871103768
+1,"bayesopt",cpu,47,1.00355871103768
+1,"bayesopt",cpu,48,1.00355871103768
+1,"bayesopt",cpu,49,1.00355871103768
+1,"bayesopt",cpu,50,1.00355871103768
+1,"bayesopt",cpu,51,1.00355871103768
+1,"bayesopt",cpu,52,1.00355871103768
+1,"bayesopt",cpu,53,1.00355871103768
+1,"bayesopt",cpu,54,1.00355871103768
+1,"bayesopt",cpu,55,1.00355871103768
+1,"bayesopt",cpu,56,1.00355871103768
+1,"bayesopt",cpu,57,1.00355871103768
+1,"bayesopt",cpu,58,1.00355871103768
+1,"bayesopt",cpu,59,1.00355871103768
+1,"bayesopt",cpu,60,1.00355871103768
+1,"Random search",cpu,1,38.1542364944583
+1,"Random search",cpu,2,29.7138687420526
+1,"Random search",cpu,3,29.7138687420526
+1,"Random search",cpu,4,26.0131090385768
+1,"Random search",cpu,5,26.0131090385768
+1,"Random search",cpu,6,26.0131090385768
+1,"Random search",cpu,7,26.0131090385768
+1,"Random search",cpu,8,11.5298523883655
+1,"Random search",cpu,9,11.5298523883655
+1,"Random search",cpu,10,11.5298523883655
+1,"Random search",cpu,11,11.5298523883655
+1,"Random search",cpu,12,11.5298523883655
+1,"Random search",cpu,13,11.5298523883655
+1,"Random search",cpu,14,11.5298523883655
+1,"Random search",cpu,15,11.5298523883655
+1,"Random search",cpu,16,11.5298523883655
+1,"Random search",cpu,17,11.5298523883655
+1,"Random search",cpu,18,11.5298523883655
+1,"Random search",cpu,19,11.5298523883655
+1,"Random search",cpu,20,11.5298523883655
+1,"Random search",cpu,21,11.5298523883655
+1,"Random search",cpu,22,11.5298523883655
+1,"Random search",cpu,23,11.5298523883655
+1,"Random search",cpu,24,11.5298523883655
+1,"Random search",cpu,25,11.5298523883655
+1,"Random search",cpu,26,11.5298523883655
+1,"Random search",cpu,27,11.5298523883655
+1,"Random search",cpu,28,11.5298523883655
+1,"Random search",cpu,29,11.5298523883655
+1,"Random search",cpu,30,11.5298523883655
+1,"Random search",cpu,31,11.5298523883655
+1,"Random search",cpu,32,11.5298523883655
+1,"Random search",cpu,33,11.5298523883655
+1,"Random search",cpu,34,11.5298523883655
+1,"Random search",cpu,35,11.5298523883655
+1,"Random search",cpu,36,11.5298523883655
+1,"Random search",cpu,37,11.5298523883655
+1,"Random search",cpu,38,11.5298523883655
+1,"Random search",cpu,39,11.5298523883655
+1,"Random search",cpu,40,11.5298523883655
+1,"Random search",cpu,41,11.5298523883655
+1,"Random search",cpu,42,11.5298523883655
+1,"Random search",cpu,43,11.5298523883655
+1,"Random search",cpu,44,11.5298523883655
+1,"Random search",cpu,45,11.5298523883655
+1,"Random search",cpu,46,11.5298523883655
+1,"Random search",cpu,47,11.5298523883655
+1,"Random search",cpu,48,11.5298523883655
+1,"Random search",cpu,49,11.5298523883655
+1,"Random search",cpu,50,11.5298523883655
+1,"Random search",cpu,51,11.5298523883655
+1,"Random search",cpu,52,11.5298523883655
+1,"Random search",cpu,53,11.5298523883655
+1,"Random search",cpu,54,11.5298523883655
+1,"Random search",cpu,55,11.5298523883655
+1,"Random search",cpu,56,11.5298523883655
+1,"Random search",cpu,57,11.5298523883655
+1,"Random search",cpu,58,11.5298523883655
+1,"Random search",cpu,59,11.37522769738
+1,"Random search",cpu,60,11.37522769738
+2,"EpICL small (auto)",gpu,1,24.5459873084682
+2,"EpICL small (auto)",gpu,2,24.5459873084682
+2,"EpICL small (auto)",gpu,3,24.5459873084682
+2,"EpICL small (auto)",gpu,4,24.3589675439871
+2,"EpICL small (auto)",gpu,5,24.3589675439871
+2,"EpICL small (auto)",gpu,6,24.3589675439871
+2,"EpICL small (auto)",gpu,7,24.3589675439871
+2,"EpICL small (auto)",gpu,8,24.3589675439871
+2,"EpICL small (auto)",gpu,9,10.0828490142422
+2,"EpICL small (auto)",gpu,10,3.32379639613102
+2,"EpICL small (auto)",gpu,11,3.3094274214649
+2,"EpICL small (auto)",gpu,12,3.3094274214649
+2,"EpICL small (auto)",gpu,13,3.3094274214649
+2,"EpICL small (auto)",gpu,14,1.00662404428334
+2,"EpICL small (auto)",gpu,15,1.00662404428334
+2,"EpICL small (auto)",gpu,16,1.00662404428334
+2,"EpICL small (auto)",gpu,17,1.00662404428334
+2,"EpICL small (auto)",gpu,18,1.00662404428334
+2,"EpICL small (auto)",gpu,19,1.00662404428334
+2,"EpICL small (auto)",gpu,20,1.00662404428334
+2,"EpICL small (auto)",gpu,21,1.00662404428334
+2,"EpICL small (auto)",gpu,22,1.00662404428334
+2,"EpICL small (auto)",gpu,23,1.00662404428334
+2,"EpICL small (auto)",gpu,24,1.00662404428334
+2,"EpICL small (auto)",gpu,25,1.00662404428334
+2,"EpICL small (auto)",gpu,26,1.00662404428334
+2,"EpICL small (auto)",gpu,27,1.00662404428334
+2,"EpICL small (auto)",gpu,28,1.00662404428334
+2,"EpICL small (auto)",gpu,29,1.00662404428334
+2,"EpICL small (auto)",gpu,30,1.00662404428334
+2,"EpICL small (auto)",gpu,31,1.0018377775272
+2,"EpICL small (auto)",gpu,32,1.0018377775272
+2,"EpICL small (auto)",gpu,33,1.0018377775272
+2,"EpICL small (auto)",gpu,34,1.0018377775272
+2,"EpICL small (auto)",gpu,35,1.0018377775272
+2,"EpICL small (auto)",gpu,36,1.0018377775272
+2,"EpICL small (auto)",gpu,37,1.0018377775272
+2,"EpICL small (auto)",gpu,38,1.0018377775272
+2,"EpICL small (auto)",gpu,39,1.0018377775272
+2,"EpICL small (auto)",gpu,40,1.0018377775272
+2,"EpICL small (auto)",gpu,41,1.0018377775272
+2,"EpICL small (auto)",gpu,42,1.0018377775272
+2,"EpICL small (auto)",gpu,43,1.0018377775272
+2,"EpICL small (auto)",gpu,44,1.0018377775272
+2,"EpICL small (auto)",gpu,45,1.0018377775272
+2,"EpICL small (auto)",gpu,46,1.0018377775272
+2,"EpICL small (auto)",gpu,47,1.0018377775272
+2,"EpICL small (auto)",gpu,48,1.0018377775272
+2,"EpICL small (auto)",gpu,49,1.0018377775272
+2,"EpICL small (auto)",gpu,50,0.361414825493632
+2,"EpICL small (auto)",gpu,51,0.123762568249422
+2,"EpICL small (auto)",gpu,52,0.123762568249422
+2,"EpICL small (auto)",gpu,53,0.123762568249422
+2,"EpICL small (auto)",gpu,54,0.123762568249422
+2,"EpICL small (auto)",gpu,55,0.123762568249422
+2,"EpICL small (auto)",gpu,56,0.123762568249422
+2,"EpICL small (auto)",gpu,57,0.123762568249422
+2,"EpICL small (auto)",gpu,58,0.123762568249422
+2,"EpICL small (auto)",gpu,59,0.123762568249422
+2,"EpICL small (auto)",gpu,60,0.123762568249422
+2,"EpICL large (auto)",gpu,1,24.5459873084682
+2,"EpICL large (auto)",gpu,2,24.5459873084682
+2,"EpICL large (auto)",gpu,3,24.5459873084682
+2,"EpICL large (auto)",gpu,4,24.3589675439871
+2,"EpICL large (auto)",gpu,5,24.3589675439871
+2,"EpICL large (auto)",gpu,6,24.3589675439871
+2,"EpICL large (auto)",gpu,7,24.3589675439871
+2,"EpICL large (auto)",gpu,8,24.3589675439871
+2,"EpICL large (auto)",gpu,9,17.2358586894424
+2,"EpICL large (auto)",gpu,10,17.2358586894424
+2,"EpICL large (auto)",gpu,11,17.2358586894424
+2,"EpICL large (auto)",gpu,12,17.2358586894424
+2,"EpICL large (auto)",gpu,13,15.341663759454
+2,"EpICL large (auto)",gpu,14,15.341663759454
+2,"EpICL large (auto)",gpu,15,12.3556781612423
+2,"EpICL large (auto)",gpu,16,8.56850994343776
+2,"EpICL large (auto)",gpu,17,8.56850994343776
+2,"EpICL large (auto)",gpu,18,5.1044770998685
+2,"EpICL large (auto)",gpu,19,5.1044770998685
+2,"EpICL large (auto)",gpu,20,5.1044770998685
+2,"EpICL large (auto)",gpu,21,4.099688256907
+2,"EpICL large (auto)",gpu,22,4.099688256907
+2,"EpICL large (auto)",gpu,23,2.2549369463328
+2,"EpICL large (auto)",gpu,24,1.79154219264454
+2,"EpICL large (auto)",gpu,25,1.1148181225896
+2,"EpICL large (auto)",gpu,26,1.1148181225896
+2,"EpICL large (auto)",gpu,27,1.1148181225896
+2,"EpICL large (auto)",gpu,28,1.09629520901395
+2,"EpICL large (auto)",gpu,29,1.09629520901395
+2,"EpICL large (auto)",gpu,30,1.09629520901395
+2,"EpICL large (auto)",gpu,31,1.09629520901395
+2,"EpICL large (auto)",gpu,32,1.09629520901395
+2,"EpICL large (auto)",gpu,33,1.09629520901395
+2,"EpICL large (auto)",gpu,34,1.09629520901395
+2,"EpICL large (auto)",gpu,35,1.09629520901395
+2,"EpICL large (auto)",gpu,36,1.09629520901395
+2,"EpICL large (auto)",gpu,37,1.09629520901395
+2,"EpICL large (auto)",gpu,38,1.09629520901395
+2,"EpICL large (auto)",gpu,39,1.09629520901395
+2,"EpICL large (auto)",gpu,40,1.09629520901395
+2,"EpICL large (auto)",gpu,41,1.09629520901395
+2,"EpICL large (auto)",gpu,42,1.09629520901395
+2,"EpICL large (auto)",gpu,43,1.09629520901395
+2,"EpICL large (auto)",gpu,44,1.09629520901395
+2,"EpICL large (auto)",gpu,45,1.09629520901395
+2,"EpICL large (auto)",gpu,46,1.09629520901395
+2,"EpICL large (auto)",gpu,47,1.09629520901395
+2,"EpICL large (auto)",gpu,48,1.09629520901395
+2,"EpICL large (auto)",gpu,49,1.09629520901395
+2,"EpICL large (auto)",gpu,50,0.108774947843408
+2,"EpICL large (auto)",gpu,51,0.108774947843408
+2,"EpICL large (auto)",gpu,52,0.108774947843408
+2,"EpICL large (auto)",gpu,53,0.108774947843408
+2,"EpICL large (auto)",gpu,54,0.108774947843408
+2,"EpICL large (auto)",gpu,55,0.108774947843408
+2,"EpICL large (auto)",gpu,56,0.108774947843408
+2,"EpICL large (auto)",gpu,57,0.108774947843408
+2,"EpICL large (auto)",gpu,58,0.108774947843408
+2,"EpICL large (auto)",gpu,59,0.108774947843408
+2,"EpICL large (auto)",gpu,60,0.108774947843408
+2,"Kumo-Epi small (auto)",gpu,1,24.5459873084682
+2,"Kumo-Epi small (auto)",gpu,2,24.5459873084682
+2,"Kumo-Epi small (auto)",gpu,3,24.5459873084682
+2,"Kumo-Epi small (auto)",gpu,4,24.3589675439871
+2,"Kumo-Epi small (auto)",gpu,5,24.3589675439871
+2,"Kumo-Epi small (auto)",gpu,6,24.3589675439871
+2,"Kumo-Epi small (auto)",gpu,7,24.3589675439871
+2,"Kumo-Epi small (auto)",gpu,8,0.812410824530193
+2,"Kumo-Epi small (auto)",gpu,9,0.812410824530193
+2,"Kumo-Epi small (auto)",gpu,10,0.812410824530193
+2,"Kumo-Epi small (auto)",gpu,11,0.812410824530193
+2,"Kumo-Epi small (auto)",gpu,12,0.812410824530193
+2,"Kumo-Epi small (auto)",gpu,13,0.812410824530193
+2,"Kumo-Epi small (auto)",gpu,14,0.812410824530193
+2,"Kumo-Epi small (auto)",gpu,15,0.812410824530193
+2,"Kumo-Epi small (auto)",gpu,16,0.812410824530193
+2,"Kumo-Epi small (auto)",gpu,17,0.812410824530193
+2,"Kumo-Epi small (auto)",gpu,18,0.812410824530193
+2,"Kumo-Epi small (auto)",gpu,19,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,20,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,21,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,22,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,23,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,24,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,25,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,26,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,27,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,28,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,29,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,30,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,31,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,32,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,33,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,34,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,35,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,36,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,37,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,38,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,39,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,40,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,41,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,42,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,43,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,44,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,45,0.141729651507546
+2,"Kumo-Epi small (auto)",gpu,46,0.0240571671092908
+2,"Kumo-Epi small (auto)",gpu,47,0.0240571671092908
+2,"Kumo-Epi small (auto)",gpu,48,0.0240571671092908
+2,"Kumo-Epi small (auto)",gpu,49,0.0240571671092908
+2,"Kumo-Epi small (auto)",gpu,50,0.0240571671092908
+2,"Kumo-Epi small (auto)",gpu,51,0.0240571671092908
+2,"Kumo-Epi small (auto)",gpu,52,0.0240571671092908
+2,"Kumo-Epi small (auto)",gpu,53,0.0240571671092908
+2,"Kumo-Epi small (auto)",gpu,54,0.0240571671092908
+2,"Kumo-Epi small (auto)",gpu,55,0.0240571671092908
+2,"Kumo-Epi small (auto)",gpu,56,0.0240571671092908
+2,"Kumo-Epi small (auto)",gpu,57,0.0240571671092908
+2,"Kumo-Epi small (auto)",gpu,58,0.0240571671092908
+2,"Kumo-Epi small (auto)",gpu,59,0.0240571671092908
+2,"Kumo-Epi small (auto)",gpu,60,0.0240571671092908
+2,"tabularopt (Student-t, CPU)",cpu,1,24.5459873084682
+2,"tabularopt (Student-t, CPU)",cpu,2,24.5459873084682
+2,"tabularopt (Student-t, CPU)",cpu,3,24.5459873084682
+2,"tabularopt (Student-t, CPU)",cpu,4,24.3589675439871
+2,"tabularopt (Student-t, CPU)",cpu,5,24.1415667695544
+2,"tabularopt (Student-t, CPU)",cpu,6,24.1415667695544
+2,"tabularopt (Student-t, CPU)",cpu,7,24.1415667695544
+2,"tabularopt (Student-t, CPU)",cpu,8,24.1415667695544
+2,"tabularopt (Student-t, CPU)",cpu,9,24.1415667695544
+2,"tabularopt (Student-t, CPU)",cpu,10,24.1415667695544
+2,"tabularopt (Student-t, CPU)",cpu,11,24.1415667695544
+2,"tabularopt (Student-t, CPU)",cpu,12,2.30728410910129
+2,"tabularopt (Student-t, CPU)",cpu,13,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,14,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,15,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,16,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,17,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,18,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,19,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,20,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,21,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,22,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,23,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,24,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,25,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,26,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,27,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,28,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,29,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,30,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,31,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,32,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,33,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,34,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,35,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,36,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,37,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,38,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,39,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,40,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,41,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,42,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,43,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,44,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,45,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,46,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,47,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,48,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,49,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,50,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,51,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,52,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,53,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,54,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,55,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,56,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,57,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,58,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,59,1.01101185761505
+2,"tabularopt (Student-t, CPU)",cpu,60,1.01101185761505
+2,"bayesopt",cpu,1,24.5459873084682
+2,"bayesopt",cpu,2,24.5459873084682
+2,"bayesopt",cpu,3,24.5459873084682
+2,"bayesopt",cpu,4,24.3589675439871
+2,"bayesopt",cpu,5,24.3589675439871
+2,"bayesopt",cpu,6,24.3589675439871
+2,"bayesopt",cpu,7,24.3589675439871
+2,"bayesopt",cpu,8,24.3589675439871
+2,"bayesopt",cpu,9,22.1317346075795
+2,"bayesopt",cpu,10,20.0341923086145
+2,"bayesopt",cpu,11,20.0341923086145
+2,"bayesopt",cpu,12,19.3470938652462
+2,"bayesopt",cpu,13,19.3470938652462
+2,"bayesopt",cpu,14,19.3470938652462
+2,"bayesopt",cpu,15,19.3470938652462
+2,"bayesopt",cpu,16,19.3470938652462
+2,"bayesopt",cpu,17,19.3470938652462
+2,"bayesopt",cpu,18,19.3470938652462
+2,"bayesopt",cpu,19,19.3470938652462
+2,"bayesopt",cpu,20,19.3470938652462
+2,"bayesopt",cpu,21,19.3470938652462
+2,"bayesopt",cpu,22,19.3470938652462
+2,"bayesopt",cpu,23,19.3470938652462
+2,"bayesopt",cpu,24,19.3470938652462
+2,"bayesopt",cpu,25,19.3470938652462
+2,"bayesopt",cpu,26,19.3470938652462
+2,"bayesopt",cpu,27,9.36471386972056
+2,"bayesopt",cpu,28,7.97179441481418
+2,"bayesopt",cpu,29,7.97179441481418
+2,"bayesopt",cpu,30,7.97179441481418
+2,"bayesopt",cpu,31,3.06513082127314
+2,"bayesopt",cpu,32,2.85035429504438
+2,"bayesopt",cpu,33,2.85035429504438
+2,"bayesopt",cpu,34,1.17154433673001
+2,"bayesopt",cpu,35,1.17154433673001
+2,"bayesopt",cpu,36,1.17154433673001
+2,"bayesopt",cpu,37,1.17154433673001
+2,"bayesopt",cpu,38,1.17154433673001
+2,"bayesopt",cpu,39,1.17154433673001
+2,"bayesopt",cpu,40,1.17154433673001
+2,"bayesopt",cpu,41,1.01515520637441
+2,"bayesopt",cpu,42,1.01515520637441
+2,"bayesopt",cpu,43,1.01515520637441
+2,"bayesopt",cpu,44,1.01515520637441
+2,"bayesopt",cpu,45,1.01515520637441
+2,"bayesopt",cpu,46,1.01515520637441
+2,"bayesopt",cpu,47,1.01515520637441
+2,"bayesopt",cpu,48,1.01515520637441
+2,"bayesopt",cpu,49,1.01515520637441
+2,"bayesopt",cpu,50,1.01515520637441
+2,"bayesopt",cpu,51,1.01515520637441
+2,"bayesopt",cpu,52,1.01515520637441
+2,"bayesopt",cpu,53,1.01515520637441
+2,"bayesopt",cpu,54,1.01515520637441
+2,"bayesopt",cpu,55,1.01515520637441
+2,"bayesopt",cpu,56,1.01515520637441
+2,"bayesopt",cpu,57,1.01515520637441
+2,"bayesopt",cpu,58,1.01515520637441
+2,"bayesopt",cpu,59,1.01515520637441
+2,"bayesopt",cpu,60,1.01515520637441
+2,"Random search",cpu,1,24.5459873084682
+2,"Random search",cpu,2,24.5459873084682
+2,"Random search",cpu,3,24.5459873084682
+2,"Random search",cpu,4,24.3589675439871
+2,"Random search",cpu,5,9.24564107261886
+2,"Random search",cpu,6,9.24564107261886
+2,"Random search",cpu,7,9.24564107261886
+2,"Random search",cpu,8,9.24564107261886
+2,"Random search",cpu,9,9.24564107261886
+2,"Random search",cpu,10,9.24564107261886
+2,"Random search",cpu,11,9.24564107261886
+2,"Random search",cpu,12,9.24564107261886
+2,"Random search",cpu,13,9.24564107261886
+2,"Random search",cpu,14,5.13632504766093
+2,"Random search",cpu,15,5.13632504766093
+2,"Random search",cpu,16,5.13632504766093
+2,"Random search",cpu,17,5.13632504766093
+2,"Random search",cpu,18,5.13632504766093
+2,"Random search",cpu,19,5.13632504766093
+2,"Random search",cpu,20,5.13632504766093
+2,"Random search",cpu,21,5.13632504766093
+2,"Random search",cpu,22,5.13632504766093
+2,"Random search",cpu,23,5.13632504766093
+2,"Random search",cpu,24,5.13632504766093
+2,"Random search",cpu,25,5.13632504766093
+2,"Random search",cpu,26,5.13632504766093
+2,"Random search",cpu,27,5.13632504766093
+2,"Random search",cpu,28,5.13632504766093
+2,"Random search",cpu,29,5.13632504766093
+2,"Random search",cpu,30,5.13632504766093
+2,"Random search",cpu,31,5.13632504766093
+2,"Random search",cpu,32,5.13632504766093
+2,"Random search",cpu,33,5.13632504766093
+2,"Random search",cpu,34,5.13632504766093
+2,"Random search",cpu,35,5.13632504766093
+2,"Random search",cpu,36,5.13632504766093
+2,"Random search",cpu,37,5.13632504766093
+2,"Random search",cpu,38,5.13632504766093
+2,"Random search",cpu,39,5.13632504766093
+2,"Random search",cpu,40,5.13632504766093
+2,"Random search",cpu,41,5.13632504766093
+2,"Random search",cpu,42,5.13632504766093
+2,"Random search",cpu,43,5.13632504766093
+2,"Random search",cpu,44,5.13632504766093
+2,"Random search",cpu,45,5.13632504766093
+2,"Random search",cpu,46,5.13632504766093
+2,"Random search",cpu,47,5.13632504766093
+2,"Random search",cpu,48,5.13632504766093
+2,"Random search",cpu,49,5.13632504766093
+2,"Random search",cpu,50,5.13632504766093
+2,"Random search",cpu,51,5.13632504766093
+2,"Random search",cpu,52,5.13632504766093
+2,"Random search",cpu,53,5.13632504766093
+2,"Random search",cpu,54,5.13632504766093
+2,"Random search",cpu,55,5.13632504766093
+2,"Random search",cpu,56,5.13632504766093
+2,"Random search",cpu,57,5.13632504766093
+2,"Random search",cpu,58,5.13632504766093
+2,"Random search",cpu,59,5.13632504766093
+2,"Random search",cpu,60,5.13632504766093
+3,"EpICL small (auto)",gpu,1,36.6521800225522
+3,"EpICL small (auto)",gpu,2,21.5894447435911
+3,"EpICL small (auto)",gpu,3,21.5894447435911
+3,"EpICL small (auto)",gpu,4,11.8264293519678
+3,"EpICL small (auto)",gpu,5,11.8264293519678
+3,"EpICL small (auto)",gpu,6,11.8264293519678
+3,"EpICL small (auto)",gpu,7,11.8264293519678
+3,"EpICL small (auto)",gpu,8,11.8264293519678
+3,"EpICL small (auto)",gpu,9,11.8264293519678
+3,"EpICL small (auto)",gpu,10,11.8264293519678
+3,"EpICL small (auto)",gpu,11,11.8264293519678
+3,"EpICL small (auto)",gpu,12,11.8264293519678
+3,"EpICL small (auto)",gpu,13,11.8264293519678
+3,"EpICL small (auto)",gpu,14,11.8264293519678
+3,"EpICL small (auto)",gpu,15,11.8264293519678
+3,"EpICL small (auto)",gpu,16,11.8264293519678
+3,"EpICL small (auto)",gpu,17,11.8264293519678
+3,"EpICL small (auto)",gpu,18,11.8264293519678
+3,"EpICL small (auto)",gpu,19,11.8264293519678
+3,"EpICL small (auto)",gpu,20,11.8264293519678
+3,"EpICL small (auto)",gpu,21,11.8264293519678
+3,"EpICL small (auto)",gpu,22,7.17441388407136
+3,"EpICL small (auto)",gpu,23,7.17441388407136
+3,"EpICL small (auto)",gpu,24,7.17441388407136
+3,"EpICL small (auto)",gpu,25,7.17441388407136
+3,"EpICL small (auto)",gpu,26,7.17441388407136
+3,"EpICL small (auto)",gpu,27,7.17441388407136
+3,"EpICL small (auto)",gpu,28,3.10982552689371
+3,"EpICL small (auto)",gpu,29,3.10982552689371
+3,"EpICL small (auto)",gpu,30,1.94108546516987
+3,"EpICL small (auto)",gpu,31,1.94108546516987
+3,"EpICL small (auto)",gpu,32,1.94108546516987
+3,"EpICL small (auto)",gpu,33,1.94108546516987
+3,"EpICL small (auto)",gpu,34,1.94108546516987
+3,"EpICL small (auto)",gpu,35,1.94108546516987
+3,"EpICL small (auto)",gpu,36,1.94108546516987
+3,"EpICL small (auto)",gpu,37,1.94108546516987
+3,"EpICL small (auto)",gpu,38,1.94108546516987
+3,"EpICL small (auto)",gpu,39,1.94108546516987
+3,"EpICL small (auto)",gpu,40,1.15971193451339
+3,"EpICL small (auto)",gpu,41,1.15971193451339
+3,"EpICL small (auto)",gpu,42,1.15971193451339
+3,"EpICL small (auto)",gpu,43,1.15971193451339
+3,"EpICL small (auto)",gpu,44,1.15971193451339
+3,"EpICL small (auto)",gpu,45,1.15971193451339
+3,"EpICL small (auto)",gpu,46,1.15971193451339
+3,"EpICL small (auto)",gpu,47,1.15971193451339
+3,"EpICL small (auto)",gpu,48,1.15971193451339
+3,"EpICL small (auto)",gpu,49,1.15971193451339
+3,"EpICL small (auto)",gpu,50,1.15971193451339
+3,"EpICL small (auto)",gpu,51,1.15971193451339
+3,"EpICL small (auto)",gpu,52,1.15971193451339
+3,"EpICL small (auto)",gpu,53,1.15971193451339
+3,"EpICL small (auto)",gpu,54,1.15971193451339
+3,"EpICL small (auto)",gpu,55,1.15971193451339
+3,"EpICL small (auto)",gpu,56,1.15971193451339
+3,"EpICL small (auto)",gpu,57,1.15971193451339
+3,"EpICL small (auto)",gpu,58,1.15971193451339
+3,"EpICL small (auto)",gpu,59,1.15971193451339
+3,"EpICL small (auto)",gpu,60,1.15971193451339
+3,"EpICL large (auto)",gpu,1,36.6521800225522
+3,"EpICL large (auto)",gpu,2,21.5894447435911
+3,"EpICL large (auto)",gpu,3,21.5894447435911
+3,"EpICL large (auto)",gpu,4,11.8264293519678
+3,"EpICL large (auto)",gpu,5,11.8264293519678
+3,"EpICL large (auto)",gpu,6,11.8264293519678
+3,"EpICL large (auto)",gpu,7,11.8264293519678
+3,"EpICL large (auto)",gpu,8,11.8264293519678
+3,"EpICL large (auto)",gpu,9,11.8264293519678
+3,"EpICL large (auto)",gpu,10,11.8264293519678
+3,"EpICL large (auto)",gpu,11,11.8264293519678
+3,"EpICL large (auto)",gpu,12,11.8264293519678
+3,"EpICL large (auto)",gpu,13,11.8264293519678
+3,"EpICL large (auto)",gpu,14,11.8264293519678
+3,"EpICL large (auto)",gpu,15,11.8264293519678
+3,"EpICL large (auto)",gpu,16,11.8264293519678
+3,"EpICL large (auto)",gpu,17,11.8264293519678
+3,"EpICL large (auto)",gpu,18,11.8264293519678
+3,"EpICL large (auto)",gpu,19,11.8264293519678
+3,"EpICL large (auto)",gpu,20,11.8264293519678
+3,"EpICL large (auto)",gpu,21,11.8264293519678
+3,"EpICL large (auto)",gpu,22,11.8264293519678
+3,"EpICL large (auto)",gpu,23,11.8264293519678
+3,"EpICL large (auto)",gpu,24,11.8264293519678
+3,"EpICL large (auto)",gpu,25,11.8264293519678
+3,"EpICL large (auto)",gpu,26,11.8264293519678
+3,"EpICL large (auto)",gpu,27,11.8264293519678
+3,"EpICL large (auto)",gpu,28,11.8264293519678
+3,"EpICL large (auto)",gpu,29,11.8264293519678
+3,"EpICL large (auto)",gpu,30,11.8264293519678
+3,"EpICL large (auto)",gpu,31,11.557647997274
+3,"EpICL large (auto)",gpu,32,11.557647997274
+3,"EpICL large (auto)",gpu,33,11.557647997274
+3,"EpICL large (auto)",gpu,34,11.557647997274
+3,"EpICL large (auto)",gpu,35,9.2845227008142
+3,"EpICL large (auto)",gpu,36,9.11614789765109
+3,"EpICL large (auto)",gpu,37,9.11614789765109
+3,"EpICL large (auto)",gpu,38,9.11614789765109
+3,"EpICL large (auto)",gpu,39,9.11614789765109
+3,"EpICL large (auto)",gpu,40,9.11614789765109
+3,"EpICL large (auto)",gpu,41,9.11017428216488
+3,"EpICL large (auto)",gpu,42,9.11017428216488
+3,"EpICL large (auto)",gpu,43,9.11017428216488
+3,"EpICL large (auto)",gpu,44,9.11017428216488
+3,"EpICL large (auto)",gpu,45,9.11017428216488
+3,"EpICL large (auto)",gpu,46,9.11017428216488
+3,"EpICL large (auto)",gpu,47,9.11017428216488
+3,"EpICL large (auto)",gpu,48,9.11017428216488
+3,"EpICL large (auto)",gpu,49,9.11017428216488
+3,"EpICL large (auto)",gpu,50,9.11017428216488
+3,"EpICL large (auto)",gpu,51,9.11017428216488
+3,"EpICL large (auto)",gpu,52,9.11017428216488
+3,"EpICL large (auto)",gpu,53,9.11017428216488
+3,"EpICL large (auto)",gpu,54,9.11017428216488
+3,"EpICL large (auto)",gpu,55,9.11017428216488
+3,"EpICL large (auto)",gpu,56,9.11017428216488
+3,"EpICL large (auto)",gpu,57,9.11017428216488
+3,"EpICL large (auto)",gpu,58,9.11017428216488
+3,"EpICL large (auto)",gpu,59,9.11017428216488
+3,"EpICL large (auto)",gpu,60,9.11017428216488
+3,"Kumo-Epi small (auto)",gpu,1,36.6521800225522
+3,"Kumo-Epi small (auto)",gpu,2,21.5894447435911
+3,"Kumo-Epi small (auto)",gpu,3,21.5894447435911
+3,"Kumo-Epi small (auto)",gpu,4,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,5,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,6,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,7,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,8,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,9,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,10,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,11,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,12,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,13,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,14,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,15,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,16,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,17,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,18,11.8264293519678
+3,"Kumo-Epi small (auto)",gpu,19,5.8526317679008
+3,"Kumo-Epi small (auto)",gpu,20,5.8526317679008
+3,"Kumo-Epi small (auto)",gpu,21,2.65221661056233
+3,"Kumo-Epi small (auto)",gpu,22,2.65221661056233
+3,"Kumo-Epi small (auto)",gpu,23,2.65221661056233
+3,"Kumo-Epi small (auto)",gpu,24,2.65221661056233
+3,"Kumo-Epi small (auto)",gpu,25,2.65221661056233
+3,"Kumo-Epi small (auto)",gpu,26,2.65221661056233
+3,"Kumo-Epi small (auto)",gpu,27,2.65221661056233
+3,"Kumo-Epi small (auto)",gpu,28,2.65221661056233
+3,"Kumo-Epi small (auto)",gpu,29,2.56031641913124
+3,"Kumo-Epi small (auto)",gpu,30,1.02943078384611
+3,"Kumo-Epi small (auto)",gpu,31,1.02943078384611
+3,"Kumo-Epi small (auto)",gpu,32,1.02943078384611
+3,"Kumo-Epi small (auto)",gpu,33,1.02943078384611
+3,"Kumo-Epi small (auto)",gpu,34,1.02943078384611
+3,"Kumo-Epi small (auto)",gpu,35,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,36,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,37,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,38,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,39,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,40,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,41,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,42,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,43,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,44,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,45,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,46,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,47,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,48,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,49,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,50,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,51,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,52,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,53,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,54,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,55,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,56,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,57,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,58,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,59,0.377188599013863
+3,"Kumo-Epi small (auto)",gpu,60,0.377188599013863
+3,"tabularopt (Student-t, CPU)",cpu,1,36.6521800225522
+3,"tabularopt (Student-t, CPU)",cpu,2,21.5894447435911
+3,"tabularopt (Student-t, CPU)",cpu,3,21.5894447435911
+3,"tabularopt (Student-t, CPU)",cpu,4,11.8264293519678
+3,"tabularopt (Student-t, CPU)",cpu,5,11.8264293519678
+3,"tabularopt (Student-t, CPU)",cpu,6,11.3252423396021
+3,"tabularopt (Student-t, CPU)",cpu,7,11.3252423396021
+3,"tabularopt (Student-t, CPU)",cpu,8,11.3252423396021
+3,"tabularopt (Student-t, CPU)",cpu,9,11.3252423396021
+3,"tabularopt (Student-t, CPU)",cpu,10,11.3252423396021
+3,"tabularopt (Student-t, CPU)",cpu,11,11.3252423396021
+3,"tabularopt (Student-t, CPU)",cpu,12,11.3252423396021
+3,"tabularopt (Student-t, CPU)",cpu,13,11.3252423396021
+3,"tabularopt (Student-t, CPU)",cpu,14,11.3252423396021
+3,"tabularopt (Student-t, CPU)",cpu,15,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,16,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,17,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,18,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,19,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,20,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,21,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,22,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,23,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,24,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,25,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,26,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,27,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,28,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,29,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,30,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,31,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,32,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,33,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,34,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,35,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,36,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,37,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,38,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,39,9.29247810342257
+3,"tabularopt (Student-t, CPU)",cpu,40,4.47873816874455
+3,"tabularopt (Student-t, CPU)",cpu,41,4.47873816874455
+3,"tabularopt (Student-t, CPU)",cpu,42,4.47873816874455
+3,"tabularopt (Student-t, CPU)",cpu,43,4.47873816874455
+3,"tabularopt (Student-t, CPU)",cpu,44,4.47873816874455
+3,"tabularopt (Student-t, CPU)",cpu,45,4.47873816874455
+3,"tabularopt (Student-t, CPU)",cpu,46,4.47873816874455
+3,"tabularopt (Student-t, CPU)",cpu,47,4.47873816874455
+3,"tabularopt (Student-t, CPU)",cpu,48,1.78678510744584
+3,"tabularopt (Student-t, CPU)",cpu,49,1.78678510744584
+3,"tabularopt (Student-t, CPU)",cpu,50,1.78678510744584
+3,"tabularopt (Student-t, CPU)",cpu,51,1.78678510744584
+3,"tabularopt (Student-t, CPU)",cpu,52,1.78678510744584
+3,"tabularopt (Student-t, CPU)",cpu,53,1.78678510744584
+3,"tabularopt (Student-t, CPU)",cpu,54,1.78678510744584
+3,"tabularopt (Student-t, CPU)",cpu,55,1.52379967435752
+3,"tabularopt (Student-t, CPU)",cpu,56,1.52379967435752
+3,"tabularopt (Student-t, CPU)",cpu,57,1.52379967435752
+3,"tabularopt (Student-t, CPU)",cpu,58,1.52379967435752
+3,"tabularopt (Student-t, CPU)",cpu,59,1.52379967435752
+3,"tabularopt (Student-t, CPU)",cpu,60,1.52379967435752
+3,"bayesopt",cpu,1,36.6521800225522
+3,"bayesopt",cpu,2,21.5894447435911
+3,"bayesopt",cpu,3,21.5894447435911
+3,"bayesopt",cpu,4,11.8264293519678
+3,"bayesopt",cpu,5,11.8264293519678
+3,"bayesopt",cpu,6,10.8626067094313
+3,"bayesopt",cpu,7,9.79853543018109
+3,"bayesopt",cpu,8,9.79853543018109
+3,"bayesopt",cpu,9,9.79853543018109
+3,"bayesopt",cpu,10,9.00560414963321
+3,"bayesopt",cpu,11,9.00560414963321
+3,"bayesopt",cpu,12,9.00560414963321
+3,"bayesopt",cpu,13,9.00560414963321
+3,"bayesopt",cpu,14,9.00560414963321
+3,"bayesopt",cpu,15,9.00560414963321
+3,"bayesopt",cpu,16,9.00560414963321
+3,"bayesopt",cpu,17,9.00560414963321
+3,"bayesopt",cpu,18,9.00560414963321
+3,"bayesopt",cpu,19,9.00560414963321
+3,"bayesopt",cpu,20,9.00560414963321
+3,"bayesopt",cpu,21,9.00560414963321
+3,"bayesopt",cpu,22,9.00560414963321
+3,"bayesopt",cpu,23,9.00560414963321
+3,"bayesopt",cpu,24,9.00560414963321
+3,"bayesopt",cpu,25,9.00422861092474
+3,"bayesopt",cpu,26,9.00422861092474
+3,"bayesopt",cpu,27,9.00422861092474
+3,"bayesopt",cpu,28,9.00422861092474
+3,"bayesopt",cpu,29,9.00422861092474
+3,"bayesopt",cpu,30,8.0078569028584
+3,"bayesopt",cpu,31,4.39699420678481
+3,"bayesopt",cpu,32,4.39699420678481
+3,"bayesopt",cpu,33,4.13790715108046
+3,"bayesopt",cpu,34,3.99537622442763
+3,"bayesopt",cpu,35,3.99537622442763
+3,"bayesopt",cpu,36,3.99537622442763
+3,"bayesopt",cpu,37,3.99537622442763
+3,"bayesopt",cpu,38,3.99537622442763
+3,"bayesopt",cpu,39,3.99537622442763
+3,"bayesopt",cpu,40,3.99537622442763
+3,"bayesopt",cpu,41,3.99537622442763
+3,"bayesopt",cpu,42,3.99537622442763
+3,"bayesopt",cpu,43,3.99537622442763
+3,"bayesopt",cpu,44,3.99537622442763
+3,"bayesopt",cpu,45,3.99537622442763
+3,"bayesopt",cpu,46,3.99537622442763
+3,"bayesopt",cpu,47,3.99537622442763
+3,"bayesopt",cpu,48,3.99537622442763
+3,"bayesopt",cpu,49,3.99537622442763
+3,"bayesopt",cpu,50,3.99537622442763
+3,"bayesopt",cpu,51,3.99537622442763
+3,"bayesopt",cpu,52,3.99537622442763
+3,"bayesopt",cpu,53,3.99537622442763
+3,"bayesopt",cpu,54,3.99537622442763
+3,"bayesopt",cpu,55,3.99537622442763
+3,"bayesopt",cpu,56,3.99537622442763
+3,"bayesopt",cpu,57,3.99537622442763
+3,"bayesopt",cpu,58,2.01572265931039
+3,"bayesopt",cpu,59,2.01572265931039
+3,"bayesopt",cpu,60,2.01572265931039
+3,"Random search",cpu,1,36.6521800225522
+3,"Random search",cpu,2,21.5894447435911
+3,"Random search",cpu,3,21.5894447435911
+3,"Random search",cpu,4,11.8264293519678
+3,"Random search",cpu,5,11.8264293519678
+3,"Random search",cpu,6,11.8264293519678
+3,"Random search",cpu,7,11.8264293519678
+3,"Random search",cpu,8,11.8264293519678
+3,"Random search",cpu,9,11.8264293519678
+3,"Random search",cpu,10,11.8264293519678
+3,"Random search",cpu,11,11.8264293519678
+3,"Random search",cpu,12,11.8264293519678
+3,"Random search",cpu,13,11.8264293519678
+3,"Random search",cpu,14,11.8264293519678
+3,"Random search",cpu,15,11.8264293519678
+3,"Random search",cpu,16,11.8264293519678
+3,"Random search",cpu,17,11.8264293519678
+3,"Random search",cpu,18,11.8264293519678
+3,"Random search",cpu,19,11.8264293519678
+3,"Random search",cpu,20,11.8264293519678
+3,"Random search",cpu,21,11.8264293519678
+3,"Random search",cpu,22,11.8264293519678
+3,"Random search",cpu,23,11.8264293519678
+3,"Random search",cpu,24,11.8264293519678
+3,"Random search",cpu,25,11.8264293519678
+3,"Random search",cpu,26,11.8264293519678
+3,"Random search",cpu,27,11.8264293519678
+3,"Random search",cpu,28,11.8264293519678
+3,"Random search",cpu,29,11.8264293519678
+3,"Random search",cpu,30,11.8264293519678
+3,"Random search",cpu,31,11.8264293519678
+3,"Random search",cpu,32,11.8264293519678
+3,"Random search",cpu,33,11.8264293519678
+3,"Random search",cpu,34,11.8264293519678
+3,"Random search",cpu,35,11.8264293519678
+3,"Random search",cpu,36,11.8264293519678
+3,"Random search",cpu,37,11.8264293519678
+3,"Random search",cpu,38,11.8264293519678
+3,"Random search",cpu,39,11.8264293519678
+3,"Random search",cpu,40,11.8264293519678
+3,"Random search",cpu,41,11.8264293519678
+3,"Random search",cpu,42,11.8264293519678
+3,"Random search",cpu,43,11.8264293519678
+3,"Random search",cpu,44,11.8264293519678
+3,"Random search",cpu,45,11.8264293519678
+3,"Random search",cpu,46,11.8264293519678
+3,"Random search",cpu,47,11.8264293519678
+3,"Random search",cpu,48,11.3132231966478
+3,"Random search",cpu,49,11.3132231966478
+3,"Random search",cpu,50,11.3132231966478
+3,"Random search",cpu,51,8.98691738506731
+3,"Random search",cpu,52,8.98691738506731
+3,"Random search",cpu,53,8.98691738506731
+3,"Random search",cpu,54,8.98691738506731
+3,"Random search",cpu,55,8.98691738506731
+3,"Random search",cpu,56,8.98691738506731
+3,"Random search",cpu,57,8.98691738506731
+3,"Random search",cpu,58,8.98691738506731
+3,"Random search",cpu,59,8.98691738506731
+3,"Random search",cpu,60,8.98691738506731
+4,"EpICL small (auto)",gpu,1,40.6241016530941
+4,"EpICL small (auto)",gpu,2,32.8220701037616
+4,"EpICL small (auto)",gpu,3,32.8220701037616
+4,"EpICL small (auto)",gpu,4,32.8220701037616
+4,"EpICL small (auto)",gpu,5,32.8220701037616
+4,"EpICL small (auto)",gpu,6,32.8220701037616
+4,"EpICL small (auto)",gpu,7,32.8220701037616
+4,"EpICL small (auto)",gpu,8,32.8220701037616
+4,"EpICL small (auto)",gpu,9,18.0769351459259
+4,"EpICL small (auto)",gpu,10,8.5174933834129
+4,"EpICL small (auto)",gpu,11,0.431098909926213
+4,"EpICL small (auto)",gpu,12,0.431098909926213
+4,"EpICL small (auto)",gpu,13,0.431098909926213
+4,"EpICL small (auto)",gpu,14,0.431098909926213
+4,"EpICL small (auto)",gpu,15,0.209448676946089
+4,"EpICL small (auto)",gpu,16,0.209448676946089
+4,"EpICL small (auto)",gpu,17,0.209448676946089
+4,"EpICL small (auto)",gpu,18,0.0578755948632477
+4,"EpICL small (auto)",gpu,19,0.0578755948632477
+4,"EpICL small (auto)",gpu,20,0.0578755948632477
+4,"EpICL small (auto)",gpu,21,0.0578755948632477
+4,"EpICL small (auto)",gpu,22,0.0578755948632477
+4,"EpICL small (auto)",gpu,23,0.0578755948632477
+4,"EpICL small (auto)",gpu,24,0.0578755948632477
+4,"EpICL small (auto)",gpu,25,0.0578755948632477
+4,"EpICL small (auto)",gpu,26,0.0152338348372822
+4,"EpICL small (auto)",gpu,27,0.0152338348372822
+4,"EpICL small (auto)",gpu,28,0.0152338348372822
+4,"EpICL small (auto)",gpu,29,0.0152338348372822
+4,"EpICL small (auto)",gpu,30,0.0152338348372822
+4,"EpICL small (auto)",gpu,31,0.0152338348372822
+4,"EpICL small (auto)",gpu,32,0.0152338348372822
+4,"EpICL small (auto)",gpu,33,0.0152338348372822
+4,"EpICL small (auto)",gpu,34,0.0152338348372822
+4,"EpICL small (auto)",gpu,35,0.0152338348372822
+4,"EpICL small (auto)",gpu,36,0.0152338348372822
+4,"EpICL small (auto)",gpu,37,0.0152338348372822
+4,"EpICL small (auto)",gpu,38,0.0152338348372822
+4,"EpICL small (auto)",gpu,39,0.0152338348372822
+4,"EpICL small (auto)",gpu,40,0.0152338348372822
+4,"EpICL small (auto)",gpu,41,0.0152338348372822
+4,"EpICL small (auto)",gpu,42,0.0152338348372822
+4,"EpICL small (auto)",gpu,43,0.0152338348372822
+4,"EpICL small (auto)",gpu,44,0.0093716704524951
+4,"EpICL small (auto)",gpu,45,0.0093716704524951
+4,"EpICL small (auto)",gpu,46,0.0093716704524951
+4,"EpICL small (auto)",gpu,47,0.0093716704524951
+4,"EpICL small (auto)",gpu,48,0.0093716704524951
+4,"EpICL small (auto)",gpu,49,0.0093716704524951
+4,"EpICL small (auto)",gpu,50,0.0093716704524951
+4,"EpICL small (auto)",gpu,51,0.0093716704524951
+4,"EpICL small (auto)",gpu,52,0.0093716704524951
+4,"EpICL small (auto)",gpu,53,0.0093716704524951
+4,"EpICL small (auto)",gpu,54,0.0093716704524951
+4,"EpICL small (auto)",gpu,55,0.0093716704524951
+4,"EpICL small (auto)",gpu,56,0.0093716704524951
+4,"EpICL small (auto)",gpu,57,0.0093716704524951
+4,"EpICL small (auto)",gpu,58,0.0093716704524951
+4,"EpICL small (auto)",gpu,59,0.0093716704524951
+4,"EpICL small (auto)",gpu,60,0.0093716704524951
+4,"EpICL large (auto)",gpu,1,40.6241016530941
+4,"EpICL large (auto)",gpu,2,32.8220701037616
+4,"EpICL large (auto)",gpu,3,32.8220701037616
+4,"EpICL large (auto)",gpu,4,32.8220701037616
+4,"EpICL large (auto)",gpu,5,26.1182042675036
+4,"EpICL large (auto)",gpu,6,26.1182042675036
+4,"EpICL large (auto)",gpu,7,26.1182042675036
+4,"EpICL large (auto)",gpu,8,24.4391953954375
+4,"EpICL large (auto)",gpu,9,18.088813418451
+4,"EpICL large (auto)",gpu,10,18.088813418451
+4,"EpICL large (auto)",gpu,11,18.088813418451
+4,"EpICL large (auto)",gpu,12,18.088813418451
+4,"EpICL large (auto)",gpu,13,18.088813418451
+4,"EpICL large (auto)",gpu,14,18.088813418451
+4,"EpICL large (auto)",gpu,15,18.088813418451
+4,"EpICL large (auto)",gpu,16,18.088813418451
+4,"EpICL large (auto)",gpu,17,17.2979016134815
+4,"EpICL large (auto)",gpu,18,17.1296941956749
+4,"EpICL large (auto)",gpu,19,17.1296941956749
+4,"EpICL large (auto)",gpu,20,17.1296941956749
+4,"EpICL large (auto)",gpu,21,17.1296941956749
+4,"EpICL large (auto)",gpu,22,17.1296941956749
+4,"EpICL large (auto)",gpu,23,17.1296941956749
+4,"EpICL large (auto)",gpu,24,17.1296941956749
+4,"EpICL large (auto)",gpu,25,17.1296941956749
+4,"EpICL large (auto)",gpu,26,17.1296941956749
+4,"EpICL large (auto)",gpu,27,17.1296941956749
+4,"EpICL large (auto)",gpu,28,17.1296941956749
+4,"EpICL large (auto)",gpu,29,17.1296941956749
+4,"EpICL large (auto)",gpu,30,17.1296941956749
+4,"EpICL large (auto)",gpu,31,17.1296941956749
+4,"EpICL large (auto)",gpu,32,17.1296941956749
+4,"EpICL large (auto)",gpu,33,17.1296941956749
+4,"EpICL large (auto)",gpu,34,17.0726231197749
+4,"EpICL large (auto)",gpu,35,16.9370294308639
+4,"EpICL large (auto)",gpu,36,16.9370294308639
+4,"EpICL large (auto)",gpu,37,12.3414597038892
+4,"EpICL large (auto)",gpu,38,12.3414597038892
+4,"EpICL large (auto)",gpu,39,8.40595555673961
+4,"EpICL large (auto)",gpu,40,5.51415788643009
+4,"EpICL large (auto)",gpu,41,4.66492701994646
+4,"EpICL large (auto)",gpu,42,4.66492701994646
+4,"EpICL large (auto)",gpu,43,2.2002282135517
+4,"EpICL large (auto)",gpu,44,2.2002282135517
+4,"EpICL large (auto)",gpu,45,2.2002282135517
+4,"EpICL large (auto)",gpu,46,2.2002282135517
+4,"EpICL large (auto)",gpu,47,2.2002282135517
+4,"EpICL large (auto)",gpu,48,2.2002282135517
+4,"EpICL large (auto)",gpu,49,2.2002282135517
+4,"EpICL large (auto)",gpu,50,2.2002282135517
+4,"EpICL large (auto)",gpu,51,2.2002282135517
+4,"EpICL large (auto)",gpu,52,2.2002282135517
+4,"EpICL large (auto)",gpu,53,2.2002282135517
+4,"EpICL large (auto)",gpu,54,2.2002282135517
+4,"EpICL large (auto)",gpu,55,2.2002282135517
+4,"EpICL large (auto)",gpu,56,2.2002282135517
+4,"EpICL large (auto)",gpu,57,2.2002282135517
+4,"EpICL large (auto)",gpu,58,2.2002282135517
+4,"EpICL large (auto)",gpu,59,2.2002282135517
+4,"EpICL large (auto)",gpu,60,2.2002282135517
+4,"Kumo-Epi small (auto)",gpu,1,40.6241016530941
+4,"Kumo-Epi small (auto)",gpu,2,32.8220701037616
+4,"Kumo-Epi small (auto)",gpu,3,32.8220701037616
+4,"Kumo-Epi small (auto)",gpu,4,32.8220701037616
+4,"Kumo-Epi small (auto)",gpu,5,32.8220701037616
+4,"Kumo-Epi small (auto)",gpu,6,32.8220701037616
+4,"Kumo-Epi small (auto)",gpu,7,32.8220701037616
+4,"Kumo-Epi small (auto)",gpu,8,32.8220701037616
+4,"Kumo-Epi small (auto)",gpu,9,32.8220701037616
+4,"Kumo-Epi small (auto)",gpu,10,32.8220701037616
+4,"Kumo-Epi small (auto)",gpu,11,23.4406345013669
+4,"Kumo-Epi small (auto)",gpu,12,10.96052273097
+4,"Kumo-Epi small (auto)",gpu,13,10.96052273097
+4,"Kumo-Epi small (auto)",gpu,14,10.96052273097
+4,"Kumo-Epi small (auto)",gpu,15,10.96052273097
+4,"Kumo-Epi small (auto)",gpu,16,10.96052273097
+4,"Kumo-Epi small (auto)",gpu,17,5.42526446197061
+4,"Kumo-Epi small (auto)",gpu,18,5.42526446197061
+4,"Kumo-Epi small (auto)",gpu,19,5.42526446197061
+4,"Kumo-Epi small (auto)",gpu,20,5.42526446197061
+4,"Kumo-Epi small (auto)",gpu,21,5.42526446197061
+4,"Kumo-Epi small (auto)",gpu,22,5.42526446197061
+4,"Kumo-Epi small (auto)",gpu,23,5.42526446197061
+4,"Kumo-Epi small (auto)",gpu,24,5.42526446197061
+4,"Kumo-Epi small (auto)",gpu,25,5.42526446197061
+4,"Kumo-Epi small (auto)",gpu,26,4.20046628808035
+4,"Kumo-Epi small (auto)",gpu,27,2.84675575544292
+4,"Kumo-Epi small (auto)",gpu,28,2.84675575544292
+4,"Kumo-Epi small (auto)",gpu,29,2.84675575544292
+4,"Kumo-Epi small (auto)",gpu,30,2.84675575544292
+4,"Kumo-Epi small (auto)",gpu,31,2.30206076894389
+4,"Kumo-Epi small (auto)",gpu,32,1.7171386289394
+4,"Kumo-Epi small (auto)",gpu,33,1.66747887073568
+4,"Kumo-Epi small (auto)",gpu,34,1.66747887073568
+4,"Kumo-Epi small (auto)",gpu,35,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,36,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,37,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,38,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,39,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,40,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,41,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,42,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,43,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,44,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,45,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,46,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,47,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,48,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,49,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,50,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,51,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,52,1.02030061583976
+4,"Kumo-Epi small (auto)",gpu,53,1.00232871912965
+4,"Kumo-Epi small (auto)",gpu,54,1.00232871912965
+4,"Kumo-Epi small (auto)",gpu,55,1.00232871912965
+4,"Kumo-Epi small (auto)",gpu,56,1.00232871912965
+4,"Kumo-Epi small (auto)",gpu,57,1.00232871912965
+4,"Kumo-Epi small (auto)",gpu,58,1.00232871912965
+4,"Kumo-Epi small (auto)",gpu,59,1.00232871912965
+4,"Kumo-Epi small (auto)",gpu,60,1.00232871912965
+4,"tabularopt (Student-t, CPU)",cpu,1,40.6241016530941
+4,"tabularopt (Student-t, CPU)",cpu,2,32.8220701037616
+4,"tabularopt (Student-t, CPU)",cpu,3,32.8220701037616
+4,"tabularopt (Student-t, CPU)",cpu,4,32.8220701037616
+4,"tabularopt (Student-t, CPU)",cpu,5,32.8220701037616
+4,"tabularopt (Student-t, CPU)",cpu,6,32.8220701037616
+4,"tabularopt (Student-t, CPU)",cpu,7,32.8220701037616
+4,"tabularopt (Student-t, CPU)",cpu,8,32.8220701037616
+4,"tabularopt (Student-t, CPU)",cpu,9,18.0769351459259
+4,"tabularopt (Student-t, CPU)",cpu,10,15.2242570546976
+4,"tabularopt (Student-t, CPU)",cpu,11,9.72891163452559
+4,"tabularopt (Student-t, CPU)",cpu,12,9.72891163452559
+4,"tabularopt (Student-t, CPU)",cpu,13,9.72891163452559
+4,"tabularopt (Student-t, CPU)",cpu,14,9.72891163452559
+4,"tabularopt (Student-t, CPU)",cpu,15,9.72891163452559
+4,"tabularopt (Student-t, CPU)",cpu,16,1.51758239621301
+4,"tabularopt (Student-t, CPU)",cpu,17,1.51758239621301
+4,"tabularopt (Student-t, CPU)",cpu,18,1.51758239621301
+4,"tabularopt (Student-t, CPU)",cpu,19,1.51758239621301
+4,"tabularopt (Student-t, CPU)",cpu,20,1.51758239621301
+4,"tabularopt (Student-t, CPU)",cpu,21,1.51758239621301
+4,"tabularopt (Student-t, CPU)",cpu,22,1.51758239621301
+4,"tabularopt (Student-t, CPU)",cpu,23,1.51758239621301
+4,"tabularopt (Student-t, CPU)",cpu,24,1.51758239621301
+4,"tabularopt (Student-t, CPU)",cpu,25,1.51758239621301
+4,"tabularopt (Student-t, CPU)",cpu,26,1.51758239621301
+4,"tabularopt (Student-t, CPU)",cpu,27,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,28,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,29,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,30,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,31,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,32,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,33,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,34,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,35,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,36,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,37,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,38,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,39,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,40,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,41,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,42,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,43,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,44,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,45,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,46,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,47,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,48,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,49,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,50,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,51,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,52,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,53,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,54,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,55,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,56,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,57,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,58,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,59,1.26315740537641
+4,"tabularopt (Student-t, CPU)",cpu,60,1.03134945014066
+4,"bayesopt",cpu,1,40.6241016530941
+4,"bayesopt",cpu,2,32.8220701037616
+4,"bayesopt",cpu,3,32.8220701037616
+4,"bayesopt",cpu,4,32.8220701037616
+4,"bayesopt",cpu,5,32.8220701037616
+4,"bayesopt",cpu,6,32.8220701037616
+4,"bayesopt",cpu,7,32.8220701037616
+4,"bayesopt",cpu,8,19.2157054971831
+4,"bayesopt",cpu,9,11.3438566688438
+4,"bayesopt",cpu,10,11.3438566688438
+4,"bayesopt",cpu,11,11.3438566688438
+4,"bayesopt",cpu,12,9.15209837269905
+4,"bayesopt",cpu,13,9.15209837269905
+4,"bayesopt",cpu,14,9.15209837269905
+4,"bayesopt",cpu,15,9.15209837269905
+4,"bayesopt",cpu,16,9.05074577099039
+4,"bayesopt",cpu,17,9.05074577099039
+4,"bayesopt",cpu,18,9.05074577099039
+4,"bayesopt",cpu,19,9.05074577099039
+4,"bayesopt",cpu,20,9.02896990192627
+4,"bayesopt",cpu,21,9.02896990192627
+4,"bayesopt",cpu,22,9.02896990192627
+4,"bayesopt",cpu,23,9.02896990192627
+4,"bayesopt",cpu,24,9.02896990192627
+4,"bayesopt",cpu,25,9.02896990192627
+4,"bayesopt",cpu,26,9.02896990192627
+4,"bayesopt",cpu,27,9.02896990192627
+4,"bayesopt",cpu,28,9.02896990192627
+4,"bayesopt",cpu,29,9.02896990192627
+4,"bayesopt",cpu,30,9.02896990192627
+4,"bayesopt",cpu,31,9.02896990192627
+4,"bayesopt",cpu,32,9.02896990192627
+4,"bayesopt",cpu,33,9.02896990192627
+4,"bayesopt",cpu,34,9.02896990192627
+4,"bayesopt",cpu,35,9.02896990192627
+4,"bayesopt",cpu,36,9.02896990192627
+4,"bayesopt",cpu,37,9.02896990192627
+4,"bayesopt",cpu,38,9.02896990192627
+4,"bayesopt",cpu,39,9.02896990192627
+4,"bayesopt",cpu,40,3.97369340187391
+4,"bayesopt",cpu,41,2.21489849616603
+4,"bayesopt",cpu,42,2.21489849616603
+4,"bayesopt",cpu,43,2.21489849616603
+4,"bayesopt",cpu,44,2.21489849616603
+4,"bayesopt",cpu,45,1.08027747098063
+4,"bayesopt",cpu,46,1.01787702179507
+4,"bayesopt",cpu,47,1.01787702179507
+4,"bayesopt",cpu,48,1.01787702179507
+4,"bayesopt",cpu,49,1.01787702179507
+4,"bayesopt",cpu,50,1.01787702179507
+4,"bayesopt",cpu,51,1.01787702179507
+4,"bayesopt",cpu,52,1.01787702179507
+4,"bayesopt",cpu,53,1.01787702179507
+4,"bayesopt",cpu,54,1.01787702179507
+4,"bayesopt",cpu,55,1.01787702179507
+4,"bayesopt",cpu,56,1.01787702179507
+4,"bayesopt",cpu,57,1.01787702179507
+4,"bayesopt",cpu,58,1.01787702179507
+4,"bayesopt",cpu,59,1.01787702179507
+4,"bayesopt",cpu,60,1.01787702179507
+4,"Random search",cpu,1,40.6241016530941
+4,"Random search",cpu,2,32.8220701037616
+4,"Random search",cpu,3,32.8220701037616
+4,"Random search",cpu,4,32.8220701037616
+4,"Random search",cpu,5,32.8220701037616
+4,"Random search",cpu,6,32.8220701037616
+4,"Random search",cpu,7,16.3666672418135
+4,"Random search",cpu,8,16.3666672418135
+4,"Random search",cpu,9,16.3666672418135
+4,"Random search",cpu,10,16.3666672418135
+4,"Random search",cpu,11,16.3666672418135
+4,"Random search",cpu,12,16.3666672418135
+4,"Random search",cpu,13,16.3666672418135
+4,"Random search",cpu,14,5.9621141267031
+4,"Random search",cpu,15,5.9621141267031
+4,"Random search",cpu,16,5.9621141267031
+4,"Random search",cpu,17,5.9621141267031
+4,"Random search",cpu,18,5.9621141267031
+4,"Random search",cpu,19,5.9621141267031
+4,"Random search",cpu,20,5.9621141267031
+4,"Random search",cpu,21,5.9621141267031
+4,"Random search",cpu,22,5.9621141267031
+4,"Random search",cpu,23,5.9621141267031
+4,"Random search",cpu,24,5.9621141267031
+4,"Random search",cpu,25,5.9621141267031
+4,"Random search",cpu,26,5.9621141267031
+4,"Random search",cpu,27,5.9621141267031
+4,"Random search",cpu,28,5.9621141267031
+4,"Random search",cpu,29,5.9621141267031
+4,"Random search",cpu,30,5.9621141267031
+4,"Random search",cpu,31,5.9621141267031
+4,"Random search",cpu,32,5.9621141267031
+4,"Random search",cpu,33,5.9621141267031
+4,"Random search",cpu,34,5.9621141267031
+4,"Random search",cpu,35,5.9621141267031
+4,"Random search",cpu,36,5.9621141267031
+4,"Random search",cpu,37,5.9621141267031
+4,"Random search",cpu,38,5.9621141267031
+4,"Random search",cpu,39,5.9621141267031
+4,"Random search",cpu,40,5.9621141267031
+4,"Random search",cpu,41,5.9621141267031
+4,"Random search",cpu,42,3.80973727454049
+4,"Random search",cpu,43,3.80973727454049
+4,"Random search",cpu,44,3.80973727454049
+4,"Random search",cpu,45,3.80973727454049
+4,"Random search",cpu,46,3.80973727454049
+4,"Random search",cpu,47,3.80973727454049
+4,"Random search",cpu,48,3.80973727454049
+4,"Random search",cpu,49,3.80973727454049
+4,"Random search",cpu,50,3.80973727454049
+4,"Random search",cpu,51,3.80973727454049
+4,"Random search",cpu,52,3.80973727454049
+4,"Random search",cpu,53,3.80973727454049
+4,"Random search",cpu,54,3.80973727454049
+4,"Random search",cpu,55,3.80973727454049
+4,"Random search",cpu,56,3.80973727454049
+4,"Random search",cpu,57,3.80973727454049
+4,"Random search",cpu,58,3.80973727454049
+4,"Random search",cpu,59,3.80973727454049
+4,"Random search",cpu,60,3.80973727454049
+5,"EpICL small (auto)",gpu,1,18.4000902844956
+5,"EpICL small (auto)",gpu,2,18.4000902844956
+5,"EpICL small (auto)",gpu,3,18.4000902844956
+5,"EpICL small (auto)",gpu,4,18.4000902844956
+5,"EpICL small (auto)",gpu,5,18.4000902844956
+5,"EpICL small (auto)",gpu,6,18.4000902844956
+5,"EpICL small (auto)",gpu,7,18.4000902844956
+5,"EpICL small (auto)",gpu,8,18.4000902844956
+5,"EpICL small (auto)",gpu,9,18.4000902844956
+5,"EpICL small (auto)",gpu,10,18.4000902844956
+5,"EpICL small (auto)",gpu,11,12.0226839209163
+5,"EpICL small (auto)",gpu,12,12.0226839209163
+5,"EpICL small (auto)",gpu,13,12.0226839209163
+5,"EpICL small (auto)",gpu,14,11.9663707127338
+5,"EpICL small (auto)",gpu,15,10.4865917653977
+5,"EpICL small (auto)",gpu,16,10.4865917653977
+5,"EpICL small (auto)",gpu,17,10.4865917653977
+5,"EpICL small (auto)",gpu,18,9.91776691055981
+5,"EpICL small (auto)",gpu,19,9.91776691055981
+5,"EpICL small (auto)",gpu,20,9.91776691055981
+5,"EpICL small (auto)",gpu,21,9.91776691055981
+5,"EpICL small (auto)",gpu,22,9.91776691055981
+5,"EpICL small (auto)",gpu,23,9.91776691055981
+5,"EpICL small (auto)",gpu,24,9.91776691055981
+5,"EpICL small (auto)",gpu,25,9.91776691055981
+5,"EpICL small (auto)",gpu,26,9.53836361773897
+5,"EpICL small (auto)",gpu,27,9.53836361773897
+5,"EpICL small (auto)",gpu,28,9.53836361773897
+5,"EpICL small (auto)",gpu,29,9.17069984717154
+5,"EpICL small (auto)",gpu,30,5.89230713675417
+5,"EpICL small (auto)",gpu,31,5.89230713675417
+5,"EpICL small (auto)",gpu,32,4.96061460082838
+5,"EpICL small (auto)",gpu,33,4.96061460082838
+5,"EpICL small (auto)",gpu,34,4.96061460082838
+5,"EpICL small (auto)",gpu,35,4.96061460082838
+5,"EpICL small (auto)",gpu,36,4.96061460082838
+5,"EpICL small (auto)",gpu,37,4.96061460082838
+5,"EpICL small (auto)",gpu,38,4.96061460082838
+5,"EpICL small (auto)",gpu,39,4.96061460082838
+5,"EpICL small (auto)",gpu,40,3.92137242317209
+5,"EpICL small (auto)",gpu,41,3.92137242317209
+5,"EpICL small (auto)",gpu,42,3.92137242317209
+5,"EpICL small (auto)",gpu,43,3.92137242317209
+5,"EpICL small (auto)",gpu,44,3.92137242317209
+5,"EpICL small (auto)",gpu,45,3.92137242317209
+5,"EpICL small (auto)",gpu,46,3.92137242317209
+5,"EpICL small (auto)",gpu,47,3.92137242317209
+5,"EpICL small (auto)",gpu,48,3.92137242317209
+5,"EpICL small (auto)",gpu,49,3.92137242317209
+5,"EpICL small (auto)",gpu,50,3.92137242317209
+5,"EpICL small (auto)",gpu,51,3.92137242317209
+5,"EpICL small (auto)",gpu,52,3.92137242317209
+5,"EpICL small (auto)",gpu,53,3.92137242317209
+5,"EpICL small (auto)",gpu,54,3.92137242317209
+5,"EpICL small (auto)",gpu,55,3.92137242317209
+5,"EpICL small (auto)",gpu,56,2.16542069864951
+5,"EpICL small (auto)",gpu,57,2.16542069864951
+5,"EpICL small (auto)",gpu,58,2.16542069864951
+5,"EpICL small (auto)",gpu,59,2.16542069864951
+5,"EpICL small (auto)",gpu,60,2.16542069864951
+5,"EpICL large (auto)",gpu,1,18.4000902844956
+5,"EpICL large (auto)",gpu,2,18.4000902844956
+5,"EpICL large (auto)",gpu,3,18.4000902844956
+5,"EpICL large (auto)",gpu,4,18.4000902844956
+5,"EpICL large (auto)",gpu,5,18.4000902844956
+5,"EpICL large (auto)",gpu,6,18.4000902844956
+5,"EpICL large (auto)",gpu,7,14.4298397647119
+5,"EpICL large (auto)",gpu,8,14.4298397647119
+5,"EpICL large (auto)",gpu,9,14.4298397647119
+5,"EpICL large (auto)",gpu,10,14.4298397647119
+5,"EpICL large (auto)",gpu,11,14.4298397647119
+5,"EpICL large (auto)",gpu,12,14.4298397647119
+5,"EpICL large (auto)",gpu,13,14.4298397647119
+5,"EpICL large (auto)",gpu,14,14.4298397647119
+5,"EpICL large (auto)",gpu,15,11.8990538023791
+5,"EpICL large (auto)",gpu,16,11.8990538023791
+5,"EpICL large (auto)",gpu,17,11.283242801404
+5,"EpICL large (auto)",gpu,18,11.283242801404
+5,"EpICL large (auto)",gpu,19,11.283242801404
+5,"EpICL large (auto)",gpu,20,11.283242801404
+5,"EpICL large (auto)",gpu,21,11.283242801404
+5,"EpICL large (auto)",gpu,22,11.283242801404
+5,"EpICL large (auto)",gpu,23,11.283242801404
+5,"EpICL large (auto)",gpu,24,11.283242801404
+5,"EpICL large (auto)",gpu,25,11.283242801404
+5,"EpICL large (auto)",gpu,26,11.283242801404
+5,"EpICL large (auto)",gpu,27,11.283242801404
+5,"EpICL large (auto)",gpu,28,11.283242801404
+5,"EpICL large (auto)",gpu,29,11.283242801404
+5,"EpICL large (auto)",gpu,30,11.283242801404
+5,"EpICL large (auto)",gpu,31,11.283242801404
+5,"EpICL large (auto)",gpu,32,11.283242801404
+5,"EpICL large (auto)",gpu,33,11.283242801404
+5,"EpICL large (auto)",gpu,34,11.283242801404
+5,"EpICL large (auto)",gpu,35,11.283242801404
+5,"EpICL large (auto)",gpu,36,11.283242801404
+5,"EpICL large (auto)",gpu,37,11.283242801404
+5,"EpICL large (auto)",gpu,38,11.283242801404
+5,"EpICL large (auto)",gpu,39,11.283242801404
+5,"EpICL large (auto)",gpu,40,10.3428562530871
+5,"EpICL large (auto)",gpu,41,10.3428562530871
+5,"EpICL large (auto)",gpu,42,10.3428562530871
+5,"EpICL large (auto)",gpu,43,7.41852196994305
+5,"EpICL large (auto)",gpu,44,7.41852196994305
+5,"EpICL large (auto)",gpu,45,3.27580731869339
+5,"EpICL large (auto)",gpu,46,2.22049386341593
+5,"EpICL large (auto)",gpu,47,1.46621815567642
+5,"EpICL large (auto)",gpu,48,1.46621815567642
+5,"EpICL large (auto)",gpu,49,1.46621815567642
+5,"EpICL large (auto)",gpu,50,1.46621815567642
+5,"EpICL large (auto)",gpu,51,1.46621815567642
+5,"EpICL large (auto)",gpu,52,1.46621815567642
+5,"EpICL large (auto)",gpu,53,1.46621815567642
+5,"EpICL large (auto)",gpu,54,1.46621815567642
+5,"EpICL large (auto)",gpu,55,1.30031103944587
+5,"EpICL large (auto)",gpu,56,1.30031103944587
+5,"EpICL large (auto)",gpu,57,1.30031103944587
+5,"EpICL large (auto)",gpu,58,1.30031103944587
+5,"EpICL large (auto)",gpu,59,1.30031103944587
+5,"EpICL large (auto)",gpu,60,1.30031103944587
+5,"Kumo-Epi small (auto)",gpu,1,18.4000902844956
+5,"Kumo-Epi small (auto)",gpu,2,18.4000902844956
+5,"Kumo-Epi small (auto)",gpu,3,18.4000902844956
+5,"Kumo-Epi small (auto)",gpu,4,18.4000902844956
+5,"Kumo-Epi small (auto)",gpu,5,18.4000902844956
+5,"Kumo-Epi small (auto)",gpu,6,18.4000902844956
+5,"Kumo-Epi small (auto)",gpu,7,18.4000902844956
+5,"Kumo-Epi small (auto)",gpu,8,18.4000902844956
+5,"Kumo-Epi small (auto)",gpu,9,18.4000902844956
+5,"Kumo-Epi small (auto)",gpu,10,18.4000902844956
+5,"Kumo-Epi small (auto)",gpu,11,18.4000902844956
+5,"Kumo-Epi small (auto)",gpu,12,18.4000902844956
+5,"Kumo-Epi small (auto)",gpu,13,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,14,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,15,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,16,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,17,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,18,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,19,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,20,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,21,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,22,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,23,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,24,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,25,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,26,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,27,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,28,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,29,12.0514530563013
+5,"Kumo-Epi small (auto)",gpu,30,11.1206599808634
+5,"Kumo-Epi small (auto)",gpu,31,9.85338523164873
+5,"Kumo-Epi small (auto)",gpu,32,9.85338523164873
+5,"Kumo-Epi small (auto)",gpu,33,9.85338523164873
+5,"Kumo-Epi small (auto)",gpu,34,9.85338523164873
+5,"Kumo-Epi small (auto)",gpu,35,9.85338523164873
+5,"Kumo-Epi small (auto)",gpu,36,9.66078130466595
+5,"Kumo-Epi small (auto)",gpu,37,9.66078130466595
+5,"Kumo-Epi small (auto)",gpu,38,8.98684093383803
+5,"Kumo-Epi small (auto)",gpu,39,8.98684093383803
+5,"Kumo-Epi small (auto)",gpu,40,8.98684093383803
+5,"Kumo-Epi small (auto)",gpu,41,8.98684093383803
+5,"Kumo-Epi small (auto)",gpu,42,8.98684093383803
+5,"Kumo-Epi small (auto)",gpu,43,5.7359749320551
+5,"Kumo-Epi small (auto)",gpu,44,5.7359749320551
+5,"Kumo-Epi small (auto)",gpu,45,5.7359749320551
+5,"Kumo-Epi small (auto)",gpu,46,5.7359749320551
+5,"Kumo-Epi small (auto)",gpu,47,5.7359749320551
+5,"Kumo-Epi small (auto)",gpu,48,5.7359749320551
+5,"Kumo-Epi small (auto)",gpu,49,5.7359749320551
+5,"Kumo-Epi small (auto)",gpu,50,5.7359749320551
+5,"Kumo-Epi small (auto)",gpu,51,5.7359749320551
+5,"Kumo-Epi small (auto)",gpu,52,5.7359749320551
+5,"Kumo-Epi small (auto)",gpu,53,5.7359749320551
+5,"Kumo-Epi small (auto)",gpu,54,5.51112189349458
+5,"Kumo-Epi small (auto)",gpu,55,5.27478365867691
+5,"Kumo-Epi small (auto)",gpu,56,5.27478365867691
+5,"Kumo-Epi small (auto)",gpu,57,5.27478365867691
+5,"Kumo-Epi small (auto)",gpu,58,5.27478365867691
+5,"Kumo-Epi small (auto)",gpu,59,5.27478365867691
+5,"Kumo-Epi small (auto)",gpu,60,5.27478365867691
+5,"tabularopt (Student-t, CPU)",cpu,1,18.4000902844956
+5,"tabularopt (Student-t, CPU)",cpu,2,18.4000902844956
+5,"tabularopt (Student-t, CPU)",cpu,3,18.4000902844956
+5,"tabularopt (Student-t, CPU)",cpu,4,18.4000902844956
+5,"tabularopt (Student-t, CPU)",cpu,5,18.4000902844956
+5,"tabularopt (Student-t, CPU)",cpu,6,18.4000902844956
+5,"tabularopt (Student-t, CPU)",cpu,7,14.9393149206434
+5,"tabularopt (Student-t, CPU)",cpu,8,14.9393149206434
+5,"tabularopt (Student-t, CPU)",cpu,9,14.9393149206434
+5,"tabularopt (Student-t, CPU)",cpu,10,12.561994753138
+5,"tabularopt (Student-t, CPU)",cpu,11,12.561994753138
+5,"tabularopt (Student-t, CPU)",cpu,12,12.561994753138
+5,"tabularopt (Student-t, CPU)",cpu,13,12.561994753138
+5,"tabularopt (Student-t, CPU)",cpu,14,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,15,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,16,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,17,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,18,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,19,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,20,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,21,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,22,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,23,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,24,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,25,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,26,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,27,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,28,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,29,9.11529496548653
+5,"tabularopt (Student-t, CPU)",cpu,30,5.89230713675417
+5,"tabularopt (Student-t, CPU)",cpu,31,5.89230713675417
+5,"tabularopt (Student-t, CPU)",cpu,32,5.89230713675417
+5,"tabularopt (Student-t, CPU)",cpu,33,5.89230713675417
+5,"tabularopt (Student-t, CPU)",cpu,34,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,35,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,36,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,37,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,38,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,39,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,40,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,41,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,42,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,43,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,44,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,45,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,46,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,47,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,48,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,49,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,50,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,51,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,52,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,53,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,54,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,55,4.66053872571093
+5,"tabularopt (Student-t, CPU)",cpu,56,4.47342745782054
+5,"tabularopt (Student-t, CPU)",cpu,57,4.47342745782054
+5,"tabularopt (Student-t, CPU)",cpu,58,4.47342745782054
+5,"tabularopt (Student-t, CPU)",cpu,59,4.47342745782054
+5,"tabularopt (Student-t, CPU)",cpu,60,4.47342745782054
+5,"bayesopt",cpu,1,18.4000902844956
+5,"bayesopt",cpu,2,18.4000902844956
+5,"bayesopt",cpu,3,18.4000902844956
+5,"bayesopt",cpu,4,18.4000902844956
+5,"bayesopt",cpu,5,18.4000902844956
+5,"bayesopt",cpu,6,15.7711293393192
+5,"bayesopt",cpu,7,15.7711293393192
+5,"bayesopt",cpu,8,15.7711293393192
+5,"bayesopt",cpu,9,15.7711293393192
+5,"bayesopt",cpu,10,15.7711293393192
+5,"bayesopt",cpu,11,15.7711293393192
+5,"bayesopt",cpu,12,15.7711293393192
+5,"bayesopt",cpu,13,8.91101268818711
+5,"bayesopt",cpu,14,4.60193648697856
+5,"bayesopt",cpu,15,4.60193648697856
+5,"bayesopt",cpu,16,4.08445806987258
+5,"bayesopt",cpu,17,4.08445806987258
+5,"bayesopt",cpu,18,4.08445806987258
+5,"bayesopt",cpu,19,4.08445806987258
+5,"bayesopt",cpu,20,4.08445806987258
+5,"bayesopt",cpu,21,4.08445806987258
+5,"bayesopt",cpu,22,4.08445806987258
+5,"bayesopt",cpu,23,1.14468698456867
+5,"bayesopt",cpu,24,1.14468698456867
+5,"bayesopt",cpu,25,1.14468698456867
+5,"bayesopt",cpu,26,1.14468698456867
+5,"bayesopt",cpu,27,1.14468698456867
+5,"bayesopt",cpu,28,1.14468698456867
+5,"bayesopt",cpu,29,1.14468698456867
+5,"bayesopt",cpu,30,1.14468698456867
+5,"bayesopt",cpu,31,1.14468698456867
+5,"bayesopt",cpu,32,1.14468698456867
+5,"bayesopt",cpu,33,1.14468698456867
+5,"bayesopt",cpu,34,1.14468698456867
+5,"bayesopt",cpu,35,1.14468698456867
+5,"bayesopt",cpu,36,1.14468698456867
+5,"bayesopt",cpu,37,1.14468698456867
+5,"bayesopt",cpu,38,1.14468698456867
+5,"bayesopt",cpu,39,1.14468698456867
+5,"bayesopt",cpu,40,1.14468698456867
+5,"bayesopt",cpu,41,1.14468698456867
+5,"bayesopt",cpu,42,1.14468698456867
+5,"bayesopt",cpu,43,1.14468698456867
+5,"bayesopt",cpu,44,1.14468698456867
+5,"bayesopt",cpu,45,1.14468698456867
+5,"bayesopt",cpu,46,1.14468698456867
+5,"bayesopt",cpu,47,1.14468698456867
+5,"bayesopt",cpu,48,1.14468698456867
+5,"bayesopt",cpu,49,1.14468698456867
+5,"bayesopt",cpu,50,1.14468698456867
+5,"bayesopt",cpu,51,1.14468698456867
+5,"bayesopt",cpu,52,1.14468698456867
+5,"bayesopt",cpu,53,1.14468698456867
+5,"bayesopt",cpu,54,1.14468698456867
+5,"bayesopt",cpu,55,1.14468698456867
+5,"bayesopt",cpu,56,1.14468698456867
+5,"bayesopt",cpu,57,1.14468698456867
+5,"bayesopt",cpu,58,1.14468698456867
+5,"bayesopt",cpu,59,1.14468698456867
+5,"bayesopt",cpu,60,1.14468698456867
+5,"Random search",cpu,1,18.4000902844956
+5,"Random search",cpu,2,18.4000902844956
+5,"Random search",cpu,3,18.4000902844956
+5,"Random search",cpu,4,18.4000902844956
+5,"Random search",cpu,5,18.4000902844956
+5,"Random search",cpu,6,18.4000902844956
+5,"Random search",cpu,7,18.4000902844956
+5,"Random search",cpu,8,18.4000902844956
+5,"Random search",cpu,9,18.4000902844956
+5,"Random search",cpu,10,18.4000902844956
+5,"Random search",cpu,11,18.4000902844956
+5,"Random search",cpu,12,18.4000902844956
+5,"Random search",cpu,13,18.4000902844956
+5,"Random search",cpu,14,18.4000902844956
+5,"Random search",cpu,15,18.4000902844956
+5,"Random search",cpu,16,18.4000902844956
+5,"Random search",cpu,17,18.4000902844956
+5,"Random search",cpu,18,18.4000902844956
+5,"Random search",cpu,19,14.5259173278373
+5,"Random search",cpu,20,14.5259173278373
+5,"Random search",cpu,21,14.5259173278373
+5,"Random search",cpu,22,14.5259173278373
+5,"Random search",cpu,23,14.5259173278373
+5,"Random search",cpu,24,14.5259173278373
+5,"Random search",cpu,25,14.5259173278373
+5,"Random search",cpu,26,14.5259173278373
+5,"Random search",cpu,27,14.5259173278373
+5,"Random search",cpu,28,14.5259173278373
+5,"Random search",cpu,29,14.5259173278373
+5,"Random search",cpu,30,14.5259173278373
+5,"Random search",cpu,31,14.5259173278373
+5,"Random search",cpu,32,14.5259173278373
+5,"Random search",cpu,33,14.5259173278373
+5,"Random search",cpu,34,14.5259173278373
+5,"Random search",cpu,35,14.5259173278373
+5,"Random search",cpu,36,14.5259173278373
+5,"Random search",cpu,37,14.5259173278373
+5,"Random search",cpu,38,14.5259173278373
+5,"Random search",cpu,39,14.5259173278373
+5,"Random search",cpu,40,14.5259173278373
+5,"Random search",cpu,41,14.5259173278373
+5,"Random search",cpu,42,14.5259173278373
+5,"Random search",cpu,43,14.5259173278373
+5,"Random search",cpu,44,12.3606385007005
+5,"Random search",cpu,45,12.3606385007005
+5,"Random search",cpu,46,12.3606385007005
+5,"Random search",cpu,47,12.3606385007005
+5,"Random search",cpu,48,12.3606385007005
+5,"Random search",cpu,49,12.3606385007005
+5,"Random search",cpu,50,12.3606385007005
+5,"Random search",cpu,51,12.3606385007005
+5,"Random search",cpu,52,12.3606385007005
+5,"Random search",cpu,53,12.3606385007005
+5,"Random search",cpu,54,12.3606385007005
+5,"Random search",cpu,55,12.3606385007005
+5,"Random search",cpu,56,12.3606385007005
+5,"Random search",cpu,57,12.3606385007005
+5,"Random search",cpu,58,12.3606385007005
+5,"Random search",cpu,59,12.3606385007005
+5,"Random search",cpu,60,12.3606385007005
+6,"EpICL small (auto)",gpu,1,32.9517880705054
+6,"EpICL small (auto)",gpu,2,18.4522533817913
+6,"EpICL small (auto)",gpu,3,18.4522533817913
+6,"EpICL small (auto)",gpu,4,18.4522533817913
+6,"EpICL small (auto)",gpu,5,18.4522533817913
+6,"EpICL small (auto)",gpu,6,18.4522533817913
+6,"EpICL small (auto)",gpu,7,16.956045425226
+6,"EpICL small (auto)",gpu,8,16.956045425226
+6,"EpICL small (auto)",gpu,9,16.956045425226
+6,"EpICL small (auto)",gpu,10,9.59058533559373
+6,"EpICL small (auto)",gpu,11,6.49355304842854
+6,"EpICL small (auto)",gpu,12,6.49355304842854
+6,"EpICL small (auto)",gpu,13,5.83209634740856
+6,"EpICL small (auto)",gpu,14,5.83209634740856
+6,"EpICL small (auto)",gpu,15,5.25047513091154
+6,"EpICL small (auto)",gpu,16,5.25047513091154
+6,"EpICL small (auto)",gpu,17,5.25047513091154
+6,"EpICL small (auto)",gpu,18,5.11776470619962
+6,"EpICL small (auto)",gpu,19,5.11776470619962
+6,"EpICL small (auto)",gpu,20,5.11776470619962
+6,"EpICL small (auto)",gpu,21,5.11776470619962
+6,"EpICL small (auto)",gpu,22,5.11776470619962
+6,"EpICL small (auto)",gpu,23,5.11776470619962
+6,"EpICL small (auto)",gpu,24,5.11776470619962
+6,"EpICL small (auto)",gpu,25,5.11776470619962
+6,"EpICL small (auto)",gpu,26,5.11776470619962
+6,"EpICL small (auto)",gpu,27,5.11776470619962
+6,"EpICL small (auto)",gpu,28,5.11776470619962
+6,"EpICL small (auto)",gpu,29,5.11776470619962
+6,"EpICL small (auto)",gpu,30,5.11776470619962
+6,"EpICL small (auto)",gpu,31,5.11776470619962
+6,"EpICL small (auto)",gpu,32,5.11776470619962
+6,"EpICL small (auto)",gpu,33,5.11776470619962
+6,"EpICL small (auto)",gpu,34,5.11776470619962
+6,"EpICL small (auto)",gpu,35,5.11776470619962
+6,"EpICL small (auto)",gpu,36,5.11776470619962
+6,"EpICL small (auto)",gpu,37,5.11776470619962
+6,"EpICL small (auto)",gpu,38,5.11776470619962
+6,"EpICL small (auto)",gpu,39,5.11776470619962
+6,"EpICL small (auto)",gpu,40,5.11776470619962
+6,"EpICL small (auto)",gpu,41,5.11776470619962
+6,"EpICL small (auto)",gpu,42,5.11776470619962
+6,"EpICL small (auto)",gpu,43,5.11776470619962
+6,"EpICL small (auto)",gpu,44,5.11776470619962
+6,"EpICL small (auto)",gpu,45,5.11776470619962
+6,"EpICL small (auto)",gpu,46,5.11776470619962
+6,"EpICL small (auto)",gpu,47,5.11776470619962
+6,"EpICL small (auto)",gpu,48,5.11776470619962
+6,"EpICL small (auto)",gpu,49,5.11776470619962
+6,"EpICL small (auto)",gpu,50,5.11776470619962
+6,"EpICL small (auto)",gpu,51,5.11776470619962
+6,"EpICL small (auto)",gpu,52,5.11776470619962
+6,"EpICL small (auto)",gpu,53,5.11776470619962
+6,"EpICL small (auto)",gpu,54,5.11776470619962
+6,"EpICL small (auto)",gpu,55,5.11776470619962
+6,"EpICL small (auto)",gpu,56,5.11776470619962
+6,"EpICL small (auto)",gpu,57,5.11776470619962
+6,"EpICL small (auto)",gpu,58,5.11776470619962
+6,"EpICL small (auto)",gpu,59,5.11776470619962
+6,"EpICL small (auto)",gpu,60,4.98181850069648
+6,"EpICL large (auto)",gpu,1,32.9517880705054
+6,"EpICL large (auto)",gpu,2,18.4522533817913
+6,"EpICL large (auto)",gpu,3,18.4522533817913
+6,"EpICL large (auto)",gpu,4,18.4522533817913
+6,"EpICL large (auto)",gpu,5,18.4522533817913
+6,"EpICL large (auto)",gpu,6,5.8626914972347
+6,"EpICL large (auto)",gpu,7,5.8626914972347
+6,"EpICL large (auto)",gpu,8,5.8626914972347
+6,"EpICL large (auto)",gpu,9,5.8626914972347
+6,"EpICL large (auto)",gpu,10,5.8626914972347
+6,"EpICL large (auto)",gpu,11,2.0022493431325
+6,"EpICL large (auto)",gpu,12,2.0022493431325
+6,"EpICL large (auto)",gpu,13,2.0022493431325
+6,"EpICL large (auto)",gpu,14,2.0022493431325
+6,"EpICL large (auto)",gpu,15,2.0022493431325
+6,"EpICL large (auto)",gpu,16,2.0022493431325
+6,"EpICL large (auto)",gpu,17,2.0022493431325
+6,"EpICL large (auto)",gpu,18,2.0022493431325
+6,"EpICL large (auto)",gpu,19,2.0022493431325
+6,"EpICL large (auto)",gpu,20,2.0022493431325
+6,"EpICL large (auto)",gpu,21,2.0022493431325
+6,"EpICL large (auto)",gpu,22,2.0022493431325
+6,"EpICL large (auto)",gpu,23,2.0022493431325
+6,"EpICL large (auto)",gpu,24,2.0022493431325
+6,"EpICL large (auto)",gpu,25,2.0022493431325
+6,"EpICL large (auto)",gpu,26,2.0022493431325
+6,"EpICL large (auto)",gpu,27,2.0022493431325
+6,"EpICL large (auto)",gpu,28,2.0022493431325
+6,"EpICL large (auto)",gpu,29,2.0022493431325
+6,"EpICL large (auto)",gpu,30,2.0022493431325
+6,"EpICL large (auto)",gpu,31,2.0022493431325
+6,"EpICL large (auto)",gpu,32,2.0022493431325
+6,"EpICL large (auto)",gpu,33,2.0022493431325
+6,"EpICL large (auto)",gpu,34,2.0022493431325
+6,"EpICL large (auto)",gpu,35,2.0022493431325
+6,"EpICL large (auto)",gpu,36,2.0022493431325
+6,"EpICL large (auto)",gpu,37,2.0022493431325
+6,"EpICL large (auto)",gpu,38,2.0022493431325
+6,"EpICL large (auto)",gpu,39,2.0022493431325
+6,"EpICL large (auto)",gpu,40,2.0022493431325
+6,"EpICL large (auto)",gpu,41,2.0022493431325
+6,"EpICL large (auto)",gpu,42,2.0022493431325
+6,"EpICL large (auto)",gpu,43,2.0022493431325
+6,"EpICL large (auto)",gpu,44,2.0022493431325
+6,"EpICL large (auto)",gpu,45,2.0022493431325
+6,"EpICL large (auto)",gpu,46,2.0022493431325
+6,"EpICL large (auto)",gpu,47,2.0022493431325
+6,"EpICL large (auto)",gpu,48,1.99321129675346
+6,"EpICL large (auto)",gpu,49,1.99321129675346
+6,"EpICL large (auto)",gpu,50,1.99321129675346
+6,"EpICL large (auto)",gpu,51,1.99321129675346
+6,"EpICL large (auto)",gpu,52,1.99321129675346
+6,"EpICL large (auto)",gpu,53,1.99321129675346
+6,"EpICL large (auto)",gpu,54,1.99321129675346
+6,"EpICL large (auto)",gpu,55,1.99321129675346
+6,"EpICL large (auto)",gpu,56,1.99321129675346
+6,"EpICL large (auto)",gpu,57,1.99321129675346
+6,"EpICL large (auto)",gpu,58,1.99321129675346
+6,"EpICL large (auto)",gpu,59,1.99321129675346
+6,"EpICL large (auto)",gpu,60,1.99321129675346
+6,"Kumo-Epi small (auto)",gpu,1,32.9517880705054
+6,"Kumo-Epi small (auto)",gpu,2,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,3,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,4,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,5,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,6,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,7,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,8,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,9,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,10,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,11,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,12,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,13,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,14,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,15,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,16,18.4522533817913
+6,"Kumo-Epi small (auto)",gpu,17,9.0610855509138
+6,"Kumo-Epi small (auto)",gpu,18,9.0610855509138
+6,"Kumo-Epi small (auto)",gpu,19,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,20,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,21,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,22,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,23,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,24,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,25,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,26,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,27,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,28,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,29,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,30,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,31,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,32,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,33,3.76502943863407
+6,"Kumo-Epi small (auto)",gpu,34,2.68813389833041
+6,"Kumo-Epi small (auto)",gpu,35,2.68813389833041
+6,"Kumo-Epi small (auto)",gpu,36,2.68813389833041
+6,"Kumo-Epi small (auto)",gpu,37,2.68813389833041
+6,"Kumo-Epi small (auto)",gpu,38,1.40876846297853
+6,"Kumo-Epi small (auto)",gpu,39,1.40876846297853
+6,"Kumo-Epi small (auto)",gpu,40,1.40876846297853
+6,"Kumo-Epi small (auto)",gpu,41,1.40876846297853
+6,"Kumo-Epi small (auto)",gpu,42,1.05153545147883
+6,"Kumo-Epi small (auto)",gpu,43,1.05153545147883
+6,"Kumo-Epi small (auto)",gpu,44,1.05153545147883
+6,"Kumo-Epi small (auto)",gpu,45,1.05153545147883
+6,"Kumo-Epi small (auto)",gpu,46,1.05153545147883
+6,"Kumo-Epi small (auto)",gpu,47,1.05153545147883
+6,"Kumo-Epi small (auto)",gpu,48,1.04419300440231
+6,"Kumo-Epi small (auto)",gpu,49,1.04419300440231
+6,"Kumo-Epi small (auto)",gpu,50,1.04419300440231
+6,"Kumo-Epi small (auto)",gpu,51,1.04419300440231
+6,"Kumo-Epi small (auto)",gpu,52,1.04419300440231
+6,"Kumo-Epi small (auto)",gpu,53,1.04419300440231
+6,"Kumo-Epi small (auto)",gpu,54,1.04419300440231
+6,"Kumo-Epi small (auto)",gpu,55,1.04419300440231
+6,"Kumo-Epi small (auto)",gpu,56,1.04419300440231
+6,"Kumo-Epi small (auto)",gpu,57,1.04419300440231
+6,"Kumo-Epi small (auto)",gpu,58,1.04419300440231
+6,"Kumo-Epi small (auto)",gpu,59,1.04419300440231
+6,"Kumo-Epi small (auto)",gpu,60,1.04419300440231
+6,"tabularopt (Student-t, CPU)",cpu,1,32.9517880705054
+6,"tabularopt (Student-t, CPU)",cpu,2,18.4522533817913
+6,"tabularopt (Student-t, CPU)",cpu,3,18.4522533817913
+6,"tabularopt (Student-t, CPU)",cpu,4,18.4522533817913
+6,"tabularopt (Student-t, CPU)",cpu,5,18.4522533817913
+6,"tabularopt (Student-t, CPU)",cpu,6,13.7113085219125
+6,"tabularopt (Student-t, CPU)",cpu,7,13.7113085219125
+6,"tabularopt (Student-t, CPU)",cpu,8,13.7113085219125
+6,"tabularopt (Student-t, CPU)",cpu,9,5.75828449389174
+6,"tabularopt (Student-t, CPU)",cpu,10,5.75828449389174
+6,"tabularopt (Student-t, CPU)",cpu,11,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,12,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,13,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,14,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,15,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,16,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,17,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,18,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,19,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,20,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,21,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,22,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,23,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,24,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,25,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,26,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,27,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,28,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,29,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,30,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,31,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,32,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,33,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,34,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,35,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,36,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,37,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,38,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,39,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,40,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,41,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,42,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,43,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,44,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,45,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,46,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,47,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,48,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,49,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,50,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,51,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,52,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,53,5.0414312759062
+6,"tabularopt (Student-t, CPU)",cpu,54,2.46853294832097
+6,"tabularopt (Student-t, CPU)",cpu,55,2.46853294832097
+6,"tabularopt (Student-t, CPU)",cpu,56,2.46853294832097
+6,"tabularopt (Student-t, CPU)",cpu,57,2.46853294832097
+6,"tabularopt (Student-t, CPU)",cpu,58,2.46853294832097
+6,"tabularopt (Student-t, CPU)",cpu,59,2.46853294832097
+6,"tabularopt (Student-t, CPU)",cpu,60,2.46853294832097
+6,"bayesopt",cpu,1,32.9517880705054
+6,"bayesopt",cpu,2,18.4522533817913
+6,"bayesopt",cpu,3,18.4522533817913
+6,"bayesopt",cpu,4,18.4522533817913
+6,"bayesopt",cpu,5,15.6884307929112
+6,"bayesopt",cpu,6,15.6884307929112
+6,"bayesopt",cpu,7,15.6884307929112
+6,"bayesopt",cpu,8,15.6884307929112
+6,"bayesopt",cpu,9,15.6884307929112
+6,"bayesopt",cpu,10,15.6884307929112
+6,"bayesopt",cpu,11,15.6884307929112
+6,"bayesopt",cpu,12,11.694477454749
+6,"bayesopt",cpu,13,11.694477454749
+6,"bayesopt",cpu,14,10.6228678137613
+6,"bayesopt",cpu,15,10.6228678137613
+6,"bayesopt",cpu,16,10.6228678137613
+6,"bayesopt",cpu,17,10.6228678137613
+6,"bayesopt",cpu,18,10.6228678137613
+6,"bayesopt",cpu,19,10.6228678137613
+6,"bayesopt",cpu,20,10.6228678137613
+6,"bayesopt",cpu,21,10.6228678137613
+6,"bayesopt",cpu,22,5.5320717161273
+6,"bayesopt",cpu,23,5.5320717161273
+6,"bayesopt",cpu,24,5.03326038283677
+6,"bayesopt",cpu,25,5.03326038283677
+6,"bayesopt",cpu,26,5.03326038283677
+6,"bayesopt",cpu,27,5.03326038283677
+6,"bayesopt",cpu,28,5.03326038283677
+6,"bayesopt",cpu,29,5.03326038283677
+6,"bayesopt",cpu,30,5.03326038283677
+6,"bayesopt",cpu,31,5.03326038283677
+6,"bayesopt",cpu,32,5.03326038283677
+6,"bayesopt",cpu,33,5.03326038283677
+6,"bayesopt",cpu,34,5.03326038283677
+6,"bayesopt",cpu,35,5.03326038283677
+6,"bayesopt",cpu,36,5.03326038283677
+6,"bayesopt",cpu,37,5.03326038283677
+6,"bayesopt",cpu,38,5.03326038283677
+6,"bayesopt",cpu,39,5.03326038283677
+6,"bayesopt",cpu,40,4.03339769474966
+6,"bayesopt",cpu,41,4.03339769474966
+6,"bayesopt",cpu,42,4.03339769474966
+6,"bayesopt",cpu,43,4.03339769474966
+6,"bayesopt",cpu,44,4.03339769474966
+6,"bayesopt",cpu,45,4.01291252566525
+6,"bayesopt",cpu,46,4.01291252566525
+6,"bayesopt",cpu,47,4.01291252566525
+6,"bayesopt",cpu,48,4.01291252566525
+6,"bayesopt",cpu,49,4.01291252566525
+6,"bayesopt",cpu,50,4.01291252566525
+6,"bayesopt",cpu,51,4.01291252566525
+6,"bayesopt",cpu,52,4.01291252566525
+6,"bayesopt",cpu,53,4.01291252566525
+6,"bayesopt",cpu,54,4.00520589540885
+6,"bayesopt",cpu,55,4.00520589540885
+6,"bayesopt",cpu,56,4.00520589540885
+6,"bayesopt",cpu,57,4.00520589540885
+6,"bayesopt",cpu,58,4.00520589540885
+6,"bayesopt",cpu,59,4.00520589540885
+6,"bayesopt",cpu,60,4.00520589540885
+6,"Random search",cpu,1,32.9517880705054
+6,"Random search",cpu,2,18.4522533817913
+6,"Random search",cpu,3,18.4522533817913
+6,"Random search",cpu,4,18.4522533817913
+6,"Random search",cpu,5,18.4522533817913
+6,"Random search",cpu,6,18.4522533817913
+6,"Random search",cpu,7,18.4522533817913
+6,"Random search",cpu,8,18.4522533817913
+6,"Random search",cpu,9,18.4522533817913
+6,"Random search",cpu,10,16.6348613557968
+6,"Random search",cpu,11,16.6348613557968
+6,"Random search",cpu,12,16.6348613557968
+6,"Random search",cpu,13,16.6348613557968
+6,"Random search",cpu,14,14.4891793416791
+6,"Random search",cpu,15,14.4891793416791
+6,"Random search",cpu,16,14.4891793416791
+6,"Random search",cpu,17,14.4891793416791
+6,"Random search",cpu,18,14.4891793416791
+6,"Random search",cpu,19,14.4891793416791
+6,"Random search",cpu,20,14.4891793416791
+6,"Random search",cpu,21,14.4891793416791
+6,"Random search",cpu,22,14.4891793416791
+6,"Random search",cpu,23,14.4891793416791
+6,"Random search",cpu,24,14.4891793416791
+6,"Random search",cpu,25,4.2884355396228
+6,"Random search",cpu,26,4.2884355396228
+6,"Random search",cpu,27,4.2884355396228
+6,"Random search",cpu,28,4.2884355396228
+6,"Random search",cpu,29,4.2884355396228
+6,"Random search",cpu,30,4.2884355396228
+6,"Random search",cpu,31,4.2884355396228
+6,"Random search",cpu,32,4.2884355396228
+6,"Random search",cpu,33,4.2884355396228
+6,"Random search",cpu,34,4.2884355396228
+6,"Random search",cpu,35,4.2884355396228
+6,"Random search",cpu,36,4.2884355396228
+6,"Random search",cpu,37,4.2884355396228
+6,"Random search",cpu,38,4.2884355396228
+6,"Random search",cpu,39,4.2884355396228
+6,"Random search",cpu,40,4.2884355396228
+6,"Random search",cpu,41,4.2884355396228
+6,"Random search",cpu,42,4.2884355396228
+6,"Random search",cpu,43,4.2884355396228
+6,"Random search",cpu,44,4.2884355396228
+6,"Random search",cpu,45,4.2884355396228
+6,"Random search",cpu,46,4.2884355396228
+6,"Random search",cpu,47,4.2884355396228
+6,"Random search",cpu,48,4.2884355396228
+6,"Random search",cpu,49,4.2884355396228
+6,"Random search",cpu,50,4.2884355396228
+6,"Random search",cpu,51,4.2884355396228
+6,"Random search",cpu,52,4.2884355396228
+6,"Random search",cpu,53,4.2884355396228
+6,"Random search",cpu,54,4.2884355396228
+6,"Random search",cpu,55,4.2884355396228
+6,"Random search",cpu,56,4.2884355396228
+6,"Random search",cpu,57,4.2884355396228
+6,"Random search",cpu,58,4.2884355396228
+6,"Random search",cpu,59,4.2884355396228
+6,"Random search",cpu,60,4.2884355396228
+7,"EpICL small (auto)",gpu,1,58.1104272600409
+7,"EpICL small (auto)",gpu,2,32.4414378712892
+7,"EpICL small (auto)",gpu,3,17.8675122144699
+7,"EpICL small (auto)",gpu,4,17.8675122144699
+7,"EpICL small (auto)",gpu,5,17.8675122144699
+7,"EpICL small (auto)",gpu,6,17.0459534419886
+7,"EpICL small (auto)",gpu,7,12.9949375823325
+7,"EpICL small (auto)",gpu,8,12.9949375823325
+7,"EpICL small (auto)",gpu,9,4.09302597255303
+7,"EpICL small (auto)",gpu,10,4.09302597255303
+7,"EpICL small (auto)",gpu,11,4.09302597255303
+7,"EpICL small (auto)",gpu,12,4.09302597255303
+7,"EpICL small (auto)",gpu,13,1.73648145521878
+7,"EpICL small (auto)",gpu,14,1.73648145521878
+7,"EpICL small (auto)",gpu,15,1.73648145521878
+7,"EpICL small (auto)",gpu,16,1.73648145521878
+7,"EpICL small (auto)",gpu,17,1.73648145521878
+7,"EpICL small (auto)",gpu,18,1.73648145521878
+7,"EpICL small (auto)",gpu,19,1.73648145521878
+7,"EpICL small (auto)",gpu,20,1.73648145521878
+7,"EpICL small (auto)",gpu,21,1.73648145521878
+7,"EpICL small (auto)",gpu,22,1.73648145521878
+7,"EpICL small (auto)",gpu,23,1.45315194469251
+7,"EpICL small (auto)",gpu,24,1.45315194469251
+7,"EpICL small (auto)",gpu,25,1.45315194469251
+7,"EpICL small (auto)",gpu,26,1.45315194469251
+7,"EpICL small (auto)",gpu,27,1.23786417010425
+7,"EpICL small (auto)",gpu,28,1.23786417010425
+7,"EpICL small (auto)",gpu,29,1.23786417010425
+7,"EpICL small (auto)",gpu,30,1.23786417010425
+7,"EpICL small (auto)",gpu,31,1.23786417010425
+7,"EpICL small (auto)",gpu,32,1.23786417010425
+7,"EpICL small (auto)",gpu,33,1.07245513758363
+7,"EpICL small (auto)",gpu,34,1.07245513758363
+7,"EpICL small (auto)",gpu,35,1.07245513758363
+7,"EpICL small (auto)",gpu,36,1.07245513758363
+7,"EpICL small (auto)",gpu,37,1.07245513758363
+7,"EpICL small (auto)",gpu,38,1.07245513758363
+7,"EpICL small (auto)",gpu,39,1.07245513758363
+7,"EpICL small (auto)",gpu,40,1.07245513758363
+7,"EpICL small (auto)",gpu,41,1.07245513758363
+7,"EpICL small (auto)",gpu,42,1.07245513758363
+7,"EpICL small (auto)",gpu,43,1.07245513758363
+7,"EpICL small (auto)",gpu,44,1.07245513758363
+7,"EpICL small (auto)",gpu,45,1.07245513758363
+7,"EpICL small (auto)",gpu,46,1.07245513758363
+7,"EpICL small (auto)",gpu,47,1.07245513758363
+7,"EpICL small (auto)",gpu,48,1.07245513758363
+7,"EpICL small (auto)",gpu,49,1.07245513758363
+7,"EpICL small (auto)",gpu,50,1.07245513758363
+7,"EpICL small (auto)",gpu,51,1.07245513758363
+7,"EpICL small (auto)",gpu,52,1.07245513758363
+7,"EpICL small (auto)",gpu,53,1.07245513758363
+7,"EpICL small (auto)",gpu,54,1.07245513758363
+7,"EpICL small (auto)",gpu,55,1.07245513758363
+7,"EpICL small (auto)",gpu,56,1.07245513758363
+7,"EpICL small (auto)",gpu,57,1.07245513758363
+7,"EpICL small (auto)",gpu,58,1.07245513758363
+7,"EpICL small (auto)",gpu,59,1.07245513758363
+7,"EpICL small (auto)",gpu,60,1.07245513758363
+7,"EpICL large (auto)",gpu,1,58.1104272600409
+7,"EpICL large (auto)",gpu,2,32.4414378712892
+7,"EpICL large (auto)",gpu,3,17.8675122144699
+7,"EpICL large (auto)",gpu,4,17.8675122144699
+7,"EpICL large (auto)",gpu,5,17.1709030069065
+7,"EpICL large (auto)",gpu,6,17.1709030069065
+7,"EpICL large (auto)",gpu,7,17.1709030069065
+7,"EpICL large (auto)",gpu,8,17.1709030069065
+7,"EpICL large (auto)",gpu,9,17.1709030069065
+7,"EpICL large (auto)",gpu,10,17.1709030069065
+7,"EpICL large (auto)",gpu,11,17.1709030069065
+7,"EpICL large (auto)",gpu,12,6.04094743445669
+7,"EpICL large (auto)",gpu,13,6.04094743445669
+7,"EpICL large (auto)",gpu,14,4.29740587129152
+7,"EpICL large (auto)",gpu,15,4.29740587129152
+7,"EpICL large (auto)",gpu,16,4.29740587129152
+7,"EpICL large (auto)",gpu,17,4.18752683893872
+7,"EpICL large (auto)",gpu,18,4.18752683893872
+7,"EpICL large (auto)",gpu,19,4.18752683893872
+7,"EpICL large (auto)",gpu,20,4.18752683893872
+7,"EpICL large (auto)",gpu,21,4.18752683893872
+7,"EpICL large (auto)",gpu,22,4.18752683893872
+7,"EpICL large (auto)",gpu,23,4.18752683893872
+7,"EpICL large (auto)",gpu,24,4.05482254539688
+7,"EpICL large (auto)",gpu,25,4.05482254539688
+7,"EpICL large (auto)",gpu,26,4.05482254539688
+7,"EpICL large (auto)",gpu,27,4.05482254539688
+7,"EpICL large (auto)",gpu,28,4.05482254539688
+7,"EpICL large (auto)",gpu,29,4.05482254539688
+7,"EpICL large (auto)",gpu,30,4.05482254539688
+7,"EpICL large (auto)",gpu,31,4.05482254539688
+7,"EpICL large (auto)",gpu,32,4.05482254539688
+7,"EpICL large (auto)",gpu,33,4.05482254539688
+7,"EpICL large (auto)",gpu,34,4.05482254539688
+7,"EpICL large (auto)",gpu,35,4.05482254539688
+7,"EpICL large (auto)",gpu,36,4.05482254539688
+7,"EpICL large (auto)",gpu,37,4.05482254539688
+7,"EpICL large (auto)",gpu,38,4.05482254539688
+7,"EpICL large (auto)",gpu,39,2.83855540284676
+7,"EpICL large (auto)",gpu,40,2.40697548004444
+7,"EpICL large (auto)",gpu,41,2.40697548004444
+7,"EpICL large (auto)",gpu,42,2.40697548004444
+7,"EpICL large (auto)",gpu,43,2.40697548004444
+7,"EpICL large (auto)",gpu,44,1.73659292728721
+7,"EpICL large (auto)",gpu,45,1.73659292728721
+7,"EpICL large (auto)",gpu,46,1.39478878576337
+7,"EpICL large (auto)",gpu,47,1.25453850200967
+7,"EpICL large (auto)",gpu,48,1.12102298996296
+7,"EpICL large (auto)",gpu,49,1.12102298996296
+7,"EpICL large (auto)",gpu,50,1.12102298996296
+7,"EpICL large (auto)",gpu,51,1.12102298996296
+7,"EpICL large (auto)",gpu,52,1.12102298996296
+7,"EpICL large (auto)",gpu,53,1.12102298996296
+7,"EpICL large (auto)",gpu,54,1.12102298996296
+7,"EpICL large (auto)",gpu,55,1.10143223926545
+7,"EpICL large (auto)",gpu,56,1.10143223926545
+7,"EpICL large (auto)",gpu,57,1.10143223926545
+7,"EpICL large (auto)",gpu,58,1.10143223926545
+7,"EpICL large (auto)",gpu,59,1.10143223926545
+7,"EpICL large (auto)",gpu,60,1.10143223926545
+7,"Kumo-Epi small (auto)",gpu,1,58.1104272600409
+7,"Kumo-Epi small (auto)",gpu,2,32.4414378712892
+7,"Kumo-Epi small (auto)",gpu,3,17.8675122144699
+7,"Kumo-Epi small (auto)",gpu,4,17.8675122144699
+7,"Kumo-Epi small (auto)",gpu,5,17.8675122144699
+7,"Kumo-Epi small (auto)",gpu,6,17.8675122144699
+7,"Kumo-Epi small (auto)",gpu,7,17.8675122144699
+7,"Kumo-Epi small (auto)",gpu,8,17.8675122144699
+7,"Kumo-Epi small (auto)",gpu,9,17.8675122144699
+7,"Kumo-Epi small (auto)",gpu,10,17.8675122144699
+7,"Kumo-Epi small (auto)",gpu,11,17.8675122144699
+7,"Kumo-Epi small (auto)",gpu,12,17.8675122144699
+7,"Kumo-Epi small (auto)",gpu,13,17.8675122144699
+7,"Kumo-Epi small (auto)",gpu,14,15.3798845328902
+7,"Kumo-Epi small (auto)",gpu,15,15.3798845328902
+7,"Kumo-Epi small (auto)",gpu,16,15.3798845328902
+7,"Kumo-Epi small (auto)",gpu,17,15.3798845328902
+7,"Kumo-Epi small (auto)",gpu,18,15.3798845328902
+7,"Kumo-Epi small (auto)",gpu,19,15.3798845328902
+7,"Kumo-Epi small (auto)",gpu,20,8.31977595692621
+7,"Kumo-Epi small (auto)",gpu,21,8.31977595692621
+7,"Kumo-Epi small (auto)",gpu,22,8.31977595692621
+7,"Kumo-Epi small (auto)",gpu,23,8.31977595692621
+7,"Kumo-Epi small (auto)",gpu,24,8.31977595692621
+7,"Kumo-Epi small (auto)",gpu,25,8.31977595692621
+7,"Kumo-Epi small (auto)",gpu,26,8.31977595692621
+7,"Kumo-Epi small (auto)",gpu,27,8.31977595692621
+7,"Kumo-Epi small (auto)",gpu,28,8.31977595692621
+7,"Kumo-Epi small (auto)",gpu,29,8.31977595692621
+7,"Kumo-Epi small (auto)",gpu,30,8.31977595692621
+7,"Kumo-Epi small (auto)",gpu,31,5.82608148126361
+7,"Kumo-Epi small (auto)",gpu,32,5.82608148126361
+7,"Kumo-Epi small (auto)",gpu,33,5.82608148126361
+7,"Kumo-Epi small (auto)",gpu,34,5.82608148126361
+7,"Kumo-Epi small (auto)",gpu,35,5.82608148126361
+7,"Kumo-Epi small (auto)",gpu,36,5.09619161657168
+7,"Kumo-Epi small (auto)",gpu,37,2.26147017357478
+7,"Kumo-Epi small (auto)",gpu,38,2.26147017357478
+7,"Kumo-Epi small (auto)",gpu,39,2.26147017357478
+7,"Kumo-Epi small (auto)",gpu,40,2.26147017357478
+7,"Kumo-Epi small (auto)",gpu,41,2.26147017357478
+7,"Kumo-Epi small (auto)",gpu,42,1.56664397694908
+7,"Kumo-Epi small (auto)",gpu,43,1.56664397694908
+7,"Kumo-Epi small (auto)",gpu,44,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,45,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,46,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,47,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,48,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,49,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,50,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,51,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,52,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,53,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,54,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,55,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,56,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,57,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,58,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,59,1.02634501171512
+7,"Kumo-Epi small (auto)",gpu,60,1.02634501171512
+7,"tabularopt (Student-t, CPU)",cpu,1,58.1104272600409
+7,"tabularopt (Student-t, CPU)",cpu,2,32.4414378712892
+7,"tabularopt (Student-t, CPU)",cpu,3,17.8675122144699
+7,"tabularopt (Student-t, CPU)",cpu,4,17.8675122144699
+7,"tabularopt (Student-t, CPU)",cpu,5,17.8675122144699
+7,"tabularopt (Student-t, CPU)",cpu,6,16.8797195243254
+7,"tabularopt (Student-t, CPU)",cpu,7,16.8797195243254
+7,"tabularopt (Student-t, CPU)",cpu,8,16.8797195243254
+7,"tabularopt (Student-t, CPU)",cpu,9,6.52406573288438
+7,"tabularopt (Student-t, CPU)",cpu,10,4.79351908124165
+7,"tabularopt (Student-t, CPU)",cpu,11,4.79351908124165
+7,"tabularopt (Student-t, CPU)",cpu,12,4.79351908124165
+7,"tabularopt (Student-t, CPU)",cpu,13,2.37910613351654
+7,"tabularopt (Student-t, CPU)",cpu,14,2.37910613351654
+7,"tabularopt (Student-t, CPU)",cpu,15,2.37910613351654
+7,"tabularopt (Student-t, CPU)",cpu,16,1.60769243076371
+7,"tabularopt (Student-t, CPU)",cpu,17,1.60769243076371
+7,"tabularopt (Student-t, CPU)",cpu,18,1.60769243076371
+7,"tabularopt (Student-t, CPU)",cpu,19,1.60769243076371
+7,"tabularopt (Student-t, CPU)",cpu,20,1.60769243076371
+7,"tabularopt (Student-t, CPU)",cpu,21,1.60769243076371
+7,"tabularopt (Student-t, CPU)",cpu,22,1.60769243076371
+7,"tabularopt (Student-t, CPU)",cpu,23,1.60769243076371
+7,"tabularopt (Student-t, CPU)",cpu,24,1.60769243076371
+7,"tabularopt (Student-t, CPU)",cpu,25,1.60769243076371
+7,"tabularopt (Student-t, CPU)",cpu,26,1.60769243076371
+7,"tabularopt (Student-t, CPU)",cpu,27,1.60769243076371
+7,"tabularopt (Student-t, CPU)",cpu,28,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,29,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,30,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,31,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,32,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,33,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,34,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,35,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,36,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,37,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,38,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,39,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,40,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,41,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,42,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,43,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,44,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,45,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,46,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,47,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,48,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,49,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,50,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,51,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,52,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,53,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,54,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,55,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,56,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,57,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,58,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,59,1.40745825658693
+7,"tabularopt (Student-t, CPU)",cpu,60,1.40745825658693
+7,"bayesopt",cpu,1,58.1104272600409
+7,"bayesopt",cpu,2,32.4414378712892
+7,"bayesopt",cpu,3,17.8675122144699
+7,"bayesopt",cpu,4,17.8675122144699
+7,"bayesopt",cpu,5,17.8675122144699
+7,"bayesopt",cpu,6,17.8675122144699
+7,"bayesopt",cpu,7,17.8675122144699
+7,"bayesopt",cpu,8,17.8675122144699
+7,"bayesopt",cpu,9,17.8675122144699
+7,"bayesopt",cpu,10,17.8675122144699
+7,"bayesopt",cpu,11,17.8675122144699
+7,"bayesopt",cpu,12,17.8675122144699
+7,"bayesopt",cpu,13,2.78250765400846
+7,"bayesopt",cpu,14,2.78250765400846
+7,"bayesopt",cpu,15,0.251322455630046
+7,"bayesopt",cpu,16,0.251322455630046
+7,"bayesopt",cpu,17,0.251322455630046
+7,"bayesopt",cpu,18,0.251322455630046
+7,"bayesopt",cpu,19,0.251322455630046
+7,"bayesopt",cpu,20,0.009599074499409
+7,"bayesopt",cpu,21,0.009599074499409
+7,"bayesopt",cpu,22,0.009599074499409
+7,"bayesopt",cpu,23,0.009599074499409
+7,"bayesopt",cpu,24,0.009599074499409
+7,"bayesopt",cpu,25,0.009599074499409
+7,"bayesopt",cpu,26,0.009599074499409
+7,"bayesopt",cpu,27,0.009599074499409
+7,"bayesopt",cpu,28,0.009599074499409
+7,"bayesopt",cpu,29,0.009599074499409
+7,"bayesopt",cpu,30,0.009599074499409
+7,"bayesopt",cpu,31,0.009599074499409
+7,"bayesopt",cpu,32,0.009599074499409
+7,"bayesopt",cpu,33,0.009599074499409
+7,"bayesopt",cpu,34,0.009599074499409
+7,"bayesopt",cpu,35,0.009599074499409
+7,"bayesopt",cpu,36,0.009599074499409
+7,"bayesopt",cpu,37,0.009599074499409
+7,"bayesopt",cpu,38,0.009599074499409
+7,"bayesopt",cpu,39,0.009599074499409
+7,"bayesopt",cpu,40,0.009599074499409
+7,"bayesopt",cpu,41,0.009599074499409
+7,"bayesopt",cpu,42,0.009599074499409
+7,"bayesopt",cpu,43,0.009599074499409
+7,"bayesopt",cpu,44,0.009599074499409
+7,"bayesopt",cpu,45,0.009599074499409
+7,"bayesopt",cpu,46,0.009599074499409
+7,"bayesopt",cpu,47,0.009599074499409
+7,"bayesopt",cpu,48,0.009599074499409
+7,"bayesopt",cpu,49,0.009599074499409
+7,"bayesopt",cpu,50,0.009599074499409
+7,"bayesopt",cpu,51,0.009599074499409
+7,"bayesopt",cpu,52,0.009599074499409
+7,"bayesopt",cpu,53,0.009599074499409
+7,"bayesopt",cpu,54,0.009599074499409
+7,"bayesopt",cpu,55,0.009599074499409
+7,"bayesopt",cpu,56,0.009599074499409
+7,"bayesopt",cpu,57,0.009599074499409
+7,"bayesopt",cpu,58,0.009599074499409
+7,"bayesopt",cpu,59,0.009599074499409
+7,"bayesopt",cpu,60,0.009599074499409
+7,"Random search",cpu,1,58.1104272600409
+7,"Random search",cpu,2,32.4414378712892
+7,"Random search",cpu,3,17.8675122144699
+7,"Random search",cpu,4,17.8675122144699
+7,"Random search",cpu,5,17.8675122144699
+7,"Random search",cpu,6,17.8675122144699
+7,"Random search",cpu,7,17.8675122144699
+7,"Random search",cpu,8,17.8675122144699
+7,"Random search",cpu,9,17.8675122144699
+7,"Random search",cpu,10,17.8675122144699
+7,"Random search",cpu,11,17.8675122144699
+7,"Random search",cpu,12,17.8675122144699
+7,"Random search",cpu,13,16.6743340917986
+7,"Random search",cpu,14,16.6743340917986
+7,"Random search",cpu,15,16.6743340917986
+7,"Random search",cpu,16,16.6743340917986
+7,"Random search",cpu,17,16.6743340917986
+7,"Random search",cpu,18,16.6743340917986
+7,"Random search",cpu,19,16.6743340917986
+7,"Random search",cpu,20,16.6743340917986
+7,"Random search",cpu,21,16.6743340917986
+7,"Random search",cpu,22,16.6743340917986
+7,"Random search",cpu,23,16.6743340917986
+7,"Random search",cpu,24,16.6743340917986
+7,"Random search",cpu,25,16.6743340917986
+7,"Random search",cpu,26,16.6743340917986
+7,"Random search",cpu,27,16.6743340917986
+7,"Random search",cpu,28,16.6743340917986
+7,"Random search",cpu,29,16.6743340917986
+7,"Random search",cpu,30,16.6743340917986
+7,"Random search",cpu,31,16.6743340917986
+7,"Random search",cpu,32,16.6743340917986
+7,"Random search",cpu,33,16.6743340917986
+7,"Random search",cpu,34,16.6743340917986
+7,"Random search",cpu,35,16.6743340917986
+7,"Random search",cpu,36,16.6743340917986
+7,"Random search",cpu,37,16.6743340917986
+7,"Random search",cpu,38,16.6743340917986
+7,"Random search",cpu,39,16.6743340917986
+7,"Random search",cpu,40,16.6743340917986
+7,"Random search",cpu,41,16.6743340917986
+7,"Random search",cpu,42,16.6743340917986
+7,"Random search",cpu,43,16.6743340917986
+7,"Random search",cpu,44,16.6743340917986
+7,"Random search",cpu,45,16.6743340917986
+7,"Random search",cpu,46,16.6743340917986
+7,"Random search",cpu,47,16.6743340917986
+7,"Random search",cpu,48,16.6743340917986
+7,"Random search",cpu,49,16.6743340917986
+7,"Random search",cpu,50,16.4402864537485
+7,"Random search",cpu,51,16.4402864537485
+7,"Random search",cpu,52,16.4402864537485
+7,"Random search",cpu,53,16.4402864537485
+7,"Random search",cpu,54,8.40658693362661
+7,"Random search",cpu,55,8.40658693362661
+7,"Random search",cpu,56,8.40658693362661
+7,"Random search",cpu,57,8.40658693362661
+7,"Random search",cpu,58,8.40658693362661
+7,"Random search",cpu,59,8.40658693362661
+7,"Random search",cpu,60,8.40658693362661
+8,"EpICL small (auto)",gpu,1,46.7408605877326
+8,"EpICL small (auto)",gpu,2,46.7408605877326
+8,"EpICL small (auto)",gpu,3,41.0501820889164
+8,"EpICL small (auto)",gpu,4,14.754461658186
+8,"EpICL small (auto)",gpu,5,14.754461658186
+8,"EpICL small (auto)",gpu,6,14.754461658186
+8,"EpICL small (auto)",gpu,7,14.754461658186
+8,"EpICL small (auto)",gpu,8,14.754461658186
+8,"EpICL small (auto)",gpu,9,14.091139651009
+8,"EpICL small (auto)",gpu,10,14.091139651009
+8,"EpICL small (auto)",gpu,11,2.34434250381108
+8,"EpICL small (auto)",gpu,12,2.34434250381108
+8,"EpICL small (auto)",gpu,13,2.34434250381108
+8,"EpICL small (auto)",gpu,14,2.34434250381108
+8,"EpICL small (auto)",gpu,15,2.34434250381108
+8,"EpICL small (auto)",gpu,16,2.34434250381108
+8,"EpICL small (auto)",gpu,17,2.34434250381108
+8,"EpICL small (auto)",gpu,18,2.34434250381108
+8,"EpICL small (auto)",gpu,19,2.34434250381108
+8,"EpICL small (auto)",gpu,20,2.34434250381108
+8,"EpICL small (auto)",gpu,21,1.5673080295659
+8,"EpICL small (auto)",gpu,22,1.5673080295659
+8,"EpICL small (auto)",gpu,23,1.5673080295659
+8,"EpICL small (auto)",gpu,24,1.5673080295659
+8,"EpICL small (auto)",gpu,25,1.5673080295659
+8,"EpICL small (auto)",gpu,26,1.5673080295659
+8,"EpICL small (auto)",gpu,27,1.5673080295659
+8,"EpICL small (auto)",gpu,28,1.5673080295659
+8,"EpICL small (auto)",gpu,29,1.5673080295659
+8,"EpICL small (auto)",gpu,30,1.5673080295659
+8,"EpICL small (auto)",gpu,31,1.5673080295659
+8,"EpICL small (auto)",gpu,32,1.5673080295659
+8,"EpICL small (auto)",gpu,33,1.5673080295659
+8,"EpICL small (auto)",gpu,34,1.17622155890405
+8,"EpICL small (auto)",gpu,35,1.17622155890405
+8,"EpICL small (auto)",gpu,36,1.17622155890405
+8,"EpICL small (auto)",gpu,37,1.17622155890405
+8,"EpICL small (auto)",gpu,38,1.17622155890405
+8,"EpICL small (auto)",gpu,39,1.17622155890405
+8,"EpICL small (auto)",gpu,40,1.17622155890405
+8,"EpICL small (auto)",gpu,41,1.17622155890405
+8,"EpICL small (auto)",gpu,42,1.17622155890405
+8,"EpICL small (auto)",gpu,43,1.17622155890405
+8,"EpICL small (auto)",gpu,44,1.17622155890405
+8,"EpICL small (auto)",gpu,45,1.17622155890405
+8,"EpICL small (auto)",gpu,46,1.17622155890405
+8,"EpICL small (auto)",gpu,47,1.17622155890405
+8,"EpICL small (auto)",gpu,48,1.17622155890405
+8,"EpICL small (auto)",gpu,49,1.17514802589108
+8,"EpICL small (auto)",gpu,50,1.17514802589108
+8,"EpICL small (auto)",gpu,51,1.17514802589108
+8,"EpICL small (auto)",gpu,52,1.17514802589108
+8,"EpICL small (auto)",gpu,53,1.01274805408499
+8,"EpICL small (auto)",gpu,54,1.01274805408499
+8,"EpICL small (auto)",gpu,55,1.01274805408499
+8,"EpICL small (auto)",gpu,56,1.01274805408499
+8,"EpICL small (auto)",gpu,57,1.01274805408499
+8,"EpICL small (auto)",gpu,58,1.01274805408499
+8,"EpICL small (auto)",gpu,59,1.01274805408499
+8,"EpICL small (auto)",gpu,60,1.01274805408499
+8,"EpICL large (auto)",gpu,1,46.7408605877326
+8,"EpICL large (auto)",gpu,2,46.7408605877326
+8,"EpICL large (auto)",gpu,3,41.0501820889164
+8,"EpICL large (auto)",gpu,4,14.754461658186
+8,"EpICL large (auto)",gpu,5,14.754461658186
+8,"EpICL large (auto)",gpu,6,1.44451536726941
+8,"EpICL large (auto)",gpu,7,1.44451536726941
+8,"EpICL large (auto)",gpu,8,1.44451536726941
+8,"EpICL large (auto)",gpu,9,1.44451536726941
+8,"EpICL large (auto)",gpu,10,1.44451536726941
+8,"EpICL large (auto)",gpu,11,1.44451536726941
+8,"EpICL large (auto)",gpu,12,1.44451536726941
+8,"EpICL large (auto)",gpu,13,1.44451536726941
+8,"EpICL large (auto)",gpu,14,1.44451536726941
+8,"EpICL large (auto)",gpu,15,1.44451536726941
+8,"EpICL large (auto)",gpu,16,1.2376215228137
+8,"EpICL large (auto)",gpu,17,1.2376215228137
+8,"EpICL large (auto)",gpu,18,1.2376215228137
+8,"EpICL large (auto)",gpu,19,1.2376215228137
+8,"EpICL large (auto)",gpu,20,1.2376215228137
+8,"EpICL large (auto)",gpu,21,1.2376215228137
+8,"EpICL large (auto)",gpu,22,1.2376215228137
+8,"EpICL large (auto)",gpu,23,1.15801026379255
+8,"EpICL large (auto)",gpu,24,1.15801026379255
+8,"EpICL large (auto)",gpu,25,1.15801026379255
+8,"EpICL large (auto)",gpu,26,1.15801026379255
+8,"EpICL large (auto)",gpu,27,1.15801026379255
+8,"EpICL large (auto)",gpu,28,1.15801026379255
+8,"EpICL large (auto)",gpu,29,1.15801026379255
+8,"EpICL large (auto)",gpu,30,1.15801026379255
+8,"EpICL large (auto)",gpu,31,1.15801026379255
+8,"EpICL large (auto)",gpu,32,1.15801026379255
+8,"EpICL large (auto)",gpu,33,1.15801026379255
+8,"EpICL large (auto)",gpu,34,1.15801026379255
+8,"EpICL large (auto)",gpu,35,1.15801026379255
+8,"EpICL large (auto)",gpu,36,1.15801026379255
+8,"EpICL large (auto)",gpu,37,1.15801026379255
+8,"EpICL large (auto)",gpu,38,1.15801026379255
+8,"EpICL large (auto)",gpu,39,1.15801026379255
+8,"EpICL large (auto)",gpu,40,1.15801026379255
+8,"EpICL large (auto)",gpu,41,1.15801026379255
+8,"EpICL large (auto)",gpu,42,1.15801026379255
+8,"EpICL large (auto)",gpu,43,1.15801026379255
+8,"EpICL large (auto)",gpu,44,1.15801026379255
+8,"EpICL large (auto)",gpu,45,1.15801026379255
+8,"EpICL large (auto)",gpu,46,1.15801026379255
+8,"EpICL large (auto)",gpu,47,1.15801026379255
+8,"EpICL large (auto)",gpu,48,1.15801026379255
+8,"EpICL large (auto)",gpu,49,1.15801026379255
+8,"EpICL large (auto)",gpu,50,1.06687320387467
+8,"EpICL large (auto)",gpu,51,1.06687320387467
+8,"EpICL large (auto)",gpu,52,1.06687320387467
+8,"EpICL large (auto)",gpu,53,1.06687320387467
+8,"EpICL large (auto)",gpu,54,1.06687320387467
+8,"EpICL large (auto)",gpu,55,1.06687320387467
+8,"EpICL large (auto)",gpu,56,1.06687320387467
+8,"EpICL large (auto)",gpu,57,1.06687320387467
+8,"EpICL large (auto)",gpu,58,0.546007000704748
+8,"EpICL large (auto)",gpu,59,0.164936174737917
+8,"EpICL large (auto)",gpu,60,0.164936174737917
+8,"Kumo-Epi small (auto)",gpu,1,46.7408605877326
+8,"Kumo-Epi small (auto)",gpu,2,46.7408605877326
+8,"Kumo-Epi small (auto)",gpu,3,41.0501820889164
+8,"Kumo-Epi small (auto)",gpu,4,14.754461658186
+8,"Kumo-Epi small (auto)",gpu,5,14.754461658186
+8,"Kumo-Epi small (auto)",gpu,6,14.754461658186
+8,"Kumo-Epi small (auto)",gpu,7,10.6746884814028
+8,"Kumo-Epi small (auto)",gpu,8,10.6746884814028
+8,"Kumo-Epi small (auto)",gpu,9,10.6746884814028
+8,"Kumo-Epi small (auto)",gpu,10,10.6746884814028
+8,"Kumo-Epi small (auto)",gpu,11,10.6746884814028
+8,"Kumo-Epi small (auto)",gpu,12,10.6746884814028
+8,"Kumo-Epi small (auto)",gpu,13,10.6746884814028
+8,"Kumo-Epi small (auto)",gpu,14,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,15,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,16,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,17,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,18,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,19,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,20,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,21,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,22,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,23,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,24,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,25,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,26,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,27,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,28,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,29,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,30,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,31,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,32,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,33,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,34,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,35,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,36,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,37,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,38,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,39,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,40,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,41,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,42,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,43,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,44,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,45,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,46,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,47,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,48,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,49,4.65410822330384
+8,"Kumo-Epi small (auto)",gpu,50,4.53535834338427
+8,"Kumo-Epi small (auto)",gpu,51,4.48874243223754
+8,"Kumo-Epi small (auto)",gpu,52,4.48874243223754
+8,"Kumo-Epi small (auto)",gpu,53,4.48874243223754
+8,"Kumo-Epi small (auto)",gpu,54,4.48874243223754
+8,"Kumo-Epi small (auto)",gpu,55,4.21862328964545
+8,"Kumo-Epi small (auto)",gpu,56,4.21862328964545
+8,"Kumo-Epi small (auto)",gpu,57,4.08773222545353
+8,"Kumo-Epi small (auto)",gpu,58,4.08773222545353
+8,"Kumo-Epi small (auto)",gpu,59,3.99074209336418
+8,"Kumo-Epi small (auto)",gpu,60,3.98729672535024
+8,"tabularopt (Student-t, CPU)",cpu,1,46.7408605877326
+8,"tabularopt (Student-t, CPU)",cpu,2,46.7408605877326
+8,"tabularopt (Student-t, CPU)",cpu,3,41.0501820889164
+8,"tabularopt (Student-t, CPU)",cpu,4,14.754461658186
+8,"tabularopt (Student-t, CPU)",cpu,5,14.754461658186
+8,"tabularopt (Student-t, CPU)",cpu,6,14.754461658186
+8,"tabularopt (Student-t, CPU)",cpu,7,14.754461658186
+8,"tabularopt (Student-t, CPU)",cpu,8,14.754461658186
+8,"tabularopt (Student-t, CPU)",cpu,9,14.754461658186
+8,"tabularopt (Student-t, CPU)",cpu,10,14.754461658186
+8,"tabularopt (Student-t, CPU)",cpu,11,14.754461658186
+8,"tabularopt (Student-t, CPU)",cpu,12,14.754461658186
+8,"tabularopt (Student-t, CPU)",cpu,13,14.754461658186
+8,"tabularopt (Student-t, CPU)",cpu,14,14.754461658186
+8,"tabularopt (Student-t, CPU)",cpu,15,14.754461658186
+8,"tabularopt (Student-t, CPU)",cpu,16,14.754461658186
+8,"tabularopt (Student-t, CPU)",cpu,17,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,18,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,19,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,20,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,21,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,22,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,23,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,24,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,25,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,26,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,27,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,28,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,29,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,30,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,31,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,32,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,33,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,34,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,35,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,36,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,37,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,38,4.4369043501334
+8,"tabularopt (Student-t, CPU)",cpu,39,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,40,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,41,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,42,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,43,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,44,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,45,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,46,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,47,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,48,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,49,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,50,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,51,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,52,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,53,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,54,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,55,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,56,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,57,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,58,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,59,1.30694124873749
+8,"tabularopt (Student-t, CPU)",cpu,60,1.30694124873749
+8,"bayesopt",cpu,1,46.7408605877326
+8,"bayesopt",cpu,2,46.7408605877326
+8,"bayesopt",cpu,3,41.0501820889164
+8,"bayesopt",cpu,4,14.754461658186
+8,"bayesopt",cpu,5,14.754461658186
+8,"bayesopt",cpu,6,14.754461658186
+8,"bayesopt",cpu,7,14.754461658186
+8,"bayesopt",cpu,8,14.754461658186
+8,"bayesopt",cpu,9,6.59018001006007
+8,"bayesopt",cpu,10,6.59018001006007
+8,"bayesopt",cpu,11,6.59018001006007
+8,"bayesopt",cpu,12,6.59018001006007
+8,"bayesopt",cpu,13,6.59018001006007
+8,"bayesopt",cpu,14,6.59018001006007
+8,"bayesopt",cpu,15,6.59018001006007
+8,"bayesopt",cpu,16,6.59018001006007
+8,"bayesopt",cpu,17,6.59018001006007
+8,"bayesopt",cpu,18,6.59018001006007
+8,"bayesopt",cpu,19,6.59018001006007
+8,"bayesopt",cpu,20,6.59018001006007
+8,"bayesopt",cpu,21,6.59018001006007
+8,"bayesopt",cpu,22,6.59018001006007
+8,"bayesopt",cpu,23,6.59018001006007
+8,"bayesopt",cpu,24,6.59018001006007
+8,"bayesopt",cpu,25,6.59018001006007
+8,"bayesopt",cpu,26,6.59018001006007
+8,"bayesopt",cpu,27,6.59018001006007
+8,"bayesopt",cpu,28,6.59018001006007
+8,"bayesopt",cpu,29,6.59018001006007
+8,"bayesopt",cpu,30,6.59018001006007
+8,"bayesopt",cpu,31,5.61610815415649
+8,"bayesopt",cpu,32,5.61610815415649
+8,"bayesopt",cpu,33,5.61610815415649
+8,"bayesopt",cpu,34,5.61610815415649
+8,"bayesopt",cpu,35,5.61610815415649
+8,"bayesopt",cpu,36,5.61610815415649
+8,"bayesopt",cpu,37,5.61610815415649
+8,"bayesopt",cpu,38,5.61610815415649
+8,"bayesopt",cpu,39,0.166986077768968
+8,"bayesopt",cpu,40,0.166986077768968
+8,"bayesopt",cpu,41,0.166986077768968
+8,"bayesopt",cpu,42,0.166986077768968
+8,"bayesopt",cpu,43,0.166986077768968
+8,"bayesopt",cpu,44,0.166986077768968
+8,"bayesopt",cpu,45,0.166986077768968
+8,"bayesopt",cpu,46,0.166986077768968
+8,"bayesopt",cpu,47,0.166986077768968
+8,"bayesopt",cpu,48,0.166986077768968
+8,"bayesopt",cpu,49,0.166986077768968
+8,"bayesopt",cpu,50,0.166986077768968
+8,"bayesopt",cpu,51,0.166986077768968
+8,"bayesopt",cpu,52,0.166986077768968
+8,"bayesopt",cpu,53,0.166986077768968
+8,"bayesopt",cpu,54,0.166986077768968
+8,"bayesopt",cpu,55,0.166986077768968
+8,"bayesopt",cpu,56,0.166986077768968
+8,"bayesopt",cpu,57,0.166986077768968
+8,"bayesopt",cpu,58,0.166986077768968
+8,"bayesopt",cpu,59,0.166986077768968
+8,"bayesopt",cpu,60,0.166986077768968
+8,"Random search",cpu,1,46.7408605877326
+8,"Random search",cpu,2,46.7408605877326
+8,"Random search",cpu,3,41.0501820889164
+8,"Random search",cpu,4,14.754461658186
+8,"Random search",cpu,5,14.754461658186
+8,"Random search",cpu,6,14.754461658186
+8,"Random search",cpu,7,14.754461658186
+8,"Random search",cpu,8,14.754461658186
+8,"Random search",cpu,9,14.754461658186
+8,"Random search",cpu,10,14.754461658186
+8,"Random search",cpu,11,9.15115579760885
+8,"Random search",cpu,12,9.15115579760885
+8,"Random search",cpu,13,9.15115579760885
+8,"Random search",cpu,14,9.15115579760885
+8,"Random search",cpu,15,9.15115579760885
+8,"Random search",cpu,16,9.15115579760885
+8,"Random search",cpu,17,9.15115579760885
+8,"Random search",cpu,18,9.15115579760885
+8,"Random search",cpu,19,9.15115579760885
+8,"Random search",cpu,20,9.15115579760885
+8,"Random search",cpu,21,9.15115579760885
+8,"Random search",cpu,22,9.15115579760885
+8,"Random search",cpu,23,6.02163505144554
+8,"Random search",cpu,24,6.02163505144554
+8,"Random search",cpu,25,6.02163505144554
+8,"Random search",cpu,26,6.02163505144554
+8,"Random search",cpu,27,6.02163505144554
+8,"Random search",cpu,28,6.02163505144554
+8,"Random search",cpu,29,6.02163505144554
+8,"Random search",cpu,30,6.02163505144554
+8,"Random search",cpu,31,6.02163505144554
+8,"Random search",cpu,32,6.02163505144554
+8,"Random search",cpu,33,6.02163505144554
+8,"Random search",cpu,34,6.02163505144554
+8,"Random search",cpu,35,6.02163505144554
+8,"Random search",cpu,36,6.02163505144554
+8,"Random search",cpu,37,6.02163505144554
+8,"Random search",cpu,38,6.02163505144554
+8,"Random search",cpu,39,6.02163505144554
+8,"Random search",cpu,40,6.02163505144554
+8,"Random search",cpu,41,6.02163505144554
+8,"Random search",cpu,42,6.02163505144554
+8,"Random search",cpu,43,6.02163505144554
+8,"Random search",cpu,44,6.02163505144554
+8,"Random search",cpu,45,6.02163505144554
+8,"Random search",cpu,46,6.02163505144554
+8,"Random search",cpu,47,6.02163505144554
+8,"Random search",cpu,48,6.02163505144554
+8,"Random search",cpu,49,6.02163505144554
+8,"Random search",cpu,50,6.02163505144554
+8,"Random search",cpu,51,6.02163505144554
+8,"Random search",cpu,52,6.02163505144554
+8,"Random search",cpu,53,6.02163505144554
+8,"Random search",cpu,54,6.02163505144554
+8,"Random search",cpu,55,6.02163505144554
+8,"Random search",cpu,56,6.02163505144554
+8,"Random search",cpu,57,6.02163505144554
+8,"Random search",cpu,58,6.02163505144554
+8,"Random search",cpu,59,6.02163505144554
+8,"Random search",cpu,60,6.02163505144554
+9,"EpICL small (auto)",gpu,1,57.6285064423709
+9,"EpICL small (auto)",gpu,2,14.0529414806009
+9,"EpICL small (auto)",gpu,3,7.04969124641149
+9,"EpICL small (auto)",gpu,4,7.04969124641149
+9,"EpICL small (auto)",gpu,5,7.04969124641149
+9,"EpICL small (auto)",gpu,6,7.04969124641149
+9,"EpICL small (auto)",gpu,7,7.04969124641149
+9,"EpICL small (auto)",gpu,8,7.04969124641149
+9,"EpICL small (auto)",gpu,9,7.04969124641149
+9,"EpICL small (auto)",gpu,10,7.04969124641149
+9,"EpICL small (auto)",gpu,11,7.04969124641149
+9,"EpICL small (auto)",gpu,12,7.04969124641149
+9,"EpICL small (auto)",gpu,13,7.04969124641149
+9,"EpICL small (auto)",gpu,14,7.04969124641149
+9,"EpICL small (auto)",gpu,15,7.04969124641149
+9,"EpICL small (auto)",gpu,16,4.09410209554067
+9,"EpICL small (auto)",gpu,17,4.09410209554067
+9,"EpICL small (auto)",gpu,18,4.09410209554067
+9,"EpICL small (auto)",gpu,19,4.09410209554067
+9,"EpICL small (auto)",gpu,20,4.09410209554067
+9,"EpICL small (auto)",gpu,21,4.09410209554067
+9,"EpICL small (auto)",gpu,22,4.09410209554067
+9,"EpICL small (auto)",gpu,23,4.09410209554067
+9,"EpICL small (auto)",gpu,24,4.09410209554067
+9,"EpICL small (auto)",gpu,25,4.09410209554067
+9,"EpICL small (auto)",gpu,26,4.09410209554067
+9,"EpICL small (auto)",gpu,27,4.09410209554067
+9,"EpICL small (auto)",gpu,28,4.07163033069654
+9,"EpICL small (auto)",gpu,29,4.07163033069654
+9,"EpICL small (auto)",gpu,30,4.07163033069654
+9,"EpICL small (auto)",gpu,31,4.07163033069654
+9,"EpICL small (auto)",gpu,32,4.04187455148721
+9,"EpICL small (auto)",gpu,33,4.04187455148721
+9,"EpICL small (auto)",gpu,34,4.04187455148721
+9,"EpICL small (auto)",gpu,35,4.04187455148721
+9,"EpICL small (auto)",gpu,36,4.04187455148721
+9,"EpICL small (auto)",gpu,37,4.04187455148721
+9,"EpICL small (auto)",gpu,38,4.04187455148721
+9,"EpICL small (auto)",gpu,39,4.04187455148721
+9,"EpICL small (auto)",gpu,40,4.04187455148721
+9,"EpICL small (auto)",gpu,41,4.04187455148721
+9,"EpICL small (auto)",gpu,42,4.04187455148721
+9,"EpICL small (auto)",gpu,43,4.04187455148721
+9,"EpICL small (auto)",gpu,44,4.04187455148721
+9,"EpICL small (auto)",gpu,45,4.04187455148721
+9,"EpICL small (auto)",gpu,46,4.04187455148721
+9,"EpICL small (auto)",gpu,47,4.04187455148721
+9,"EpICL small (auto)",gpu,48,4.04187455148721
+9,"EpICL small (auto)",gpu,49,4.04187455148721
+9,"EpICL small (auto)",gpu,50,4.04187455148721
+9,"EpICL small (auto)",gpu,51,4.04187455148721
+9,"EpICL small (auto)",gpu,52,4.04187455148721
+9,"EpICL small (auto)",gpu,53,4.04187455148721
+9,"EpICL small (auto)",gpu,54,4.04187455148721
+9,"EpICL small (auto)",gpu,55,4.04187455148721
+9,"EpICL small (auto)",gpu,56,4.04187455148721
+9,"EpICL small (auto)",gpu,57,4.04187455148721
+9,"EpICL small (auto)",gpu,58,4.04187455148721
+9,"EpICL small (auto)",gpu,59,4.04187455148721
+9,"EpICL small (auto)",gpu,60,4.04187455148721
+9,"EpICL large (auto)",gpu,1,57.6285064423709
+9,"EpICL large (auto)",gpu,2,14.0529414806009
+9,"EpICL large (auto)",gpu,3,7.04969124641149
+9,"EpICL large (auto)",gpu,4,7.04969124641149
+9,"EpICL large (auto)",gpu,5,7.04969124641149
+9,"EpICL large (auto)",gpu,6,7.04969124641149
+9,"EpICL large (auto)",gpu,7,7.04969124641149
+9,"EpICL large (auto)",gpu,8,2.64961465476797
+9,"EpICL large (auto)",gpu,9,2.64961465476797
+9,"EpICL large (auto)",gpu,10,2.64961465476797
+9,"EpICL large (auto)",gpu,11,2.64961465476797
+9,"EpICL large (auto)",gpu,12,2.64961465476797
+9,"EpICL large (auto)",gpu,13,2.64961465476797
+9,"EpICL large (auto)",gpu,14,2.64961465476797
+9,"EpICL large (auto)",gpu,15,2.64961465476797
+9,"EpICL large (auto)",gpu,16,2.64961465476797
+9,"EpICL large (auto)",gpu,17,1.53068966570411
+9,"EpICL large (auto)",gpu,18,1.53068966570411
+9,"EpICL large (auto)",gpu,19,1.53068966570411
+9,"EpICL large (auto)",gpu,20,1.53068966570411
+9,"EpICL large (auto)",gpu,21,1.53068966570411
+9,"EpICL large (auto)",gpu,22,1.53068966570411
+9,"EpICL large (auto)",gpu,23,1.53068966570411
+9,"EpICL large (auto)",gpu,24,1.53068966570411
+9,"EpICL large (auto)",gpu,25,1.53068966570411
+9,"EpICL large (auto)",gpu,26,1.37722761247906
+9,"EpICL large (auto)",gpu,27,1.37722761247906
+9,"EpICL large (auto)",gpu,28,1.34523883734999
+9,"EpICL large (auto)",gpu,29,1.34523883734999
+9,"EpICL large (auto)",gpu,30,1.34523883734999
+9,"EpICL large (auto)",gpu,31,1.34523883734999
+9,"EpICL large (auto)",gpu,32,1.13635707421503
+9,"EpICL large (auto)",gpu,33,1.13635707421503
+9,"EpICL large (auto)",gpu,34,1.13635707421503
+9,"EpICL large (auto)",gpu,35,1.13635707421503
+9,"EpICL large (auto)",gpu,36,1.13635707421503
+9,"EpICL large (auto)",gpu,37,1.13635707421503
+9,"EpICL large (auto)",gpu,38,0.639688186893689
+9,"EpICL large (auto)",gpu,39,0.639688186893689
+9,"EpICL large (auto)",gpu,40,0.639688186893689
+9,"EpICL large (auto)",gpu,41,0.639688186893689
+9,"EpICL large (auto)",gpu,42,0.615006399768461
+9,"EpICL large (auto)",gpu,43,0.615006399768461
+9,"EpICL large (auto)",gpu,44,0.615006399768461
+9,"EpICL large (auto)",gpu,45,0.172515527011861
+9,"EpICL large (auto)",gpu,46,0.172515527011861
+9,"EpICL large (auto)",gpu,47,0.172515527011861
+9,"EpICL large (auto)",gpu,48,0.172515527011861
+9,"EpICL large (auto)",gpu,49,0.119261497459476
+9,"EpICL large (auto)",gpu,50,0.119261497459476
+9,"EpICL large (auto)",gpu,51,0.119261497459476
+9,"EpICL large (auto)",gpu,52,0.119261497459476
+9,"EpICL large (auto)",gpu,53,0.119261497459476
+9,"EpICL large (auto)",gpu,54,0.119261497459476
+9,"EpICL large (auto)",gpu,55,0.119261497459476
+9,"EpICL large (auto)",gpu,56,0.119261497459476
+9,"EpICL large (auto)",gpu,57,0.119261497459476
+9,"EpICL large (auto)",gpu,58,0.119261497459476
+9,"EpICL large (auto)",gpu,59,0.119261497459476
+9,"EpICL large (auto)",gpu,60,0.119261497459476
+9,"Kumo-Epi small (auto)",gpu,1,57.6285064423709
+9,"Kumo-Epi small (auto)",gpu,2,14.0529414806009
+9,"Kumo-Epi small (auto)",gpu,3,7.04969124641149
+9,"Kumo-Epi small (auto)",gpu,4,7.04969124641149
+9,"Kumo-Epi small (auto)",gpu,5,7.04969124641149
+9,"Kumo-Epi small (auto)",gpu,6,7.04969124641149
+9,"Kumo-Epi small (auto)",gpu,7,7.04969124641149
+9,"Kumo-Epi small (auto)",gpu,8,7.04969124641149
+9,"Kumo-Epi small (auto)",gpu,9,7.04969124641149
+9,"Kumo-Epi small (auto)",gpu,10,7.04969124641149
+9,"Kumo-Epi small (auto)",gpu,11,7.04969124641149
+9,"Kumo-Epi small (auto)",gpu,12,7.04969124641149
+9,"Kumo-Epi small (auto)",gpu,13,7.04969124641149
+9,"Kumo-Epi small (auto)",gpu,14,7.04969124641149
+9,"Kumo-Epi small (auto)",gpu,15,7.04969124641149
+9,"Kumo-Epi small (auto)",gpu,16,7.04969124641149
+9,"Kumo-Epi small (auto)",gpu,17,3.15100120146628
+9,"Kumo-Epi small (auto)",gpu,18,3.15100120146628
+9,"Kumo-Epi small (auto)",gpu,19,2.25480661768781
+9,"Kumo-Epi small (auto)",gpu,20,2.25480661768781
+9,"Kumo-Epi small (auto)",gpu,21,1.28970596773155
+9,"Kumo-Epi small (auto)",gpu,22,1.28970596773155
+9,"Kumo-Epi small (auto)",gpu,23,1.28970596773155
+9,"Kumo-Epi small (auto)",gpu,24,1.28970596773155
+9,"Kumo-Epi small (auto)",gpu,25,1.28970596773155
+9,"Kumo-Epi small (auto)",gpu,26,1.28970596773155
+9,"Kumo-Epi small (auto)",gpu,27,1.28970596773155
+9,"Kumo-Epi small (auto)",gpu,28,1.15199082488389
+9,"Kumo-Epi small (auto)",gpu,29,1.15199082488389
+9,"Kumo-Epi small (auto)",gpu,30,1.15199082488389
+9,"Kumo-Epi small (auto)",gpu,31,1.15199082488389
+9,"Kumo-Epi small (auto)",gpu,32,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,33,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,34,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,35,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,36,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,37,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,38,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,39,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,40,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,41,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,42,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,43,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,44,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,45,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,46,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,47,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,48,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,49,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,50,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,51,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,52,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,53,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,54,1.03405388896472
+9,"Kumo-Epi small (auto)",gpu,55,1.02080959121597
+9,"Kumo-Epi small (auto)",gpu,56,1.02080959121597
+9,"Kumo-Epi small (auto)",gpu,57,1.02080959121597
+9,"Kumo-Epi small (auto)",gpu,58,1.02080959121597
+9,"Kumo-Epi small (auto)",gpu,59,1.02080959121597
+9,"Kumo-Epi small (auto)",gpu,60,1.02080959121597
+9,"tabularopt (Student-t, CPU)",cpu,1,57.6285064423709
+9,"tabularopt (Student-t, CPU)",cpu,2,14.0529414806009
+9,"tabularopt (Student-t, CPU)",cpu,3,7.04969124641149
+9,"tabularopt (Student-t, CPU)",cpu,4,7.04969124641149
+9,"tabularopt (Student-t, CPU)",cpu,5,7.04969124641149
+9,"tabularopt (Student-t, CPU)",cpu,6,7.04969124641149
+9,"tabularopt (Student-t, CPU)",cpu,7,7.04969124641149
+9,"tabularopt (Student-t, CPU)",cpu,8,2.64961465476797
+9,"tabularopt (Student-t, CPU)",cpu,9,2.64961465476797
+9,"tabularopt (Student-t, CPU)",cpu,10,2.64961465476797
+9,"tabularopt (Student-t, CPU)",cpu,11,2.64961465476797
+9,"tabularopt (Student-t, CPU)",cpu,12,2.64961465476797
+9,"tabularopt (Student-t, CPU)",cpu,13,2.64961465476797
+9,"tabularopt (Student-t, CPU)",cpu,14,2.64961465476797
+9,"tabularopt (Student-t, CPU)",cpu,15,2.64961465476797
+9,"tabularopt (Student-t, CPU)",cpu,16,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,17,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,18,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,19,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,20,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,21,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,22,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,23,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,24,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,25,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,26,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,27,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,28,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,29,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,30,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,31,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,32,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,33,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,34,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,35,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,36,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,37,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,38,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,39,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,40,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,41,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,42,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,43,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,44,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,45,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,46,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,47,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,48,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,49,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,50,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,51,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,52,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,53,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,54,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,55,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,56,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,57,1.29940349190196
+9,"tabularopt (Student-t, CPU)",cpu,58,1.29650329713572
+9,"tabularopt (Student-t, CPU)",cpu,59,1.29650329713572
+9,"tabularopt (Student-t, CPU)",cpu,60,1.29650329713572
+9,"bayesopt",cpu,1,57.6285064423709
+9,"bayesopt",cpu,2,14.0529414806009
+9,"bayesopt",cpu,3,7.04969124641149
+9,"bayesopt",cpu,4,7.04969124641149
+9,"bayesopt",cpu,5,7.04969124641149
+9,"bayesopt",cpu,6,7.04969124641149
+9,"bayesopt",cpu,7,7.04969124641149
+9,"bayesopt",cpu,8,7.04969124641149
+9,"bayesopt",cpu,9,7.04969124641149
+9,"bayesopt",cpu,10,7.04969124641149
+9,"bayesopt",cpu,11,6.44126481877598
+9,"bayesopt",cpu,12,6.44126481877598
+9,"bayesopt",cpu,13,6.44126481877598
+9,"bayesopt",cpu,14,6.44126481877598
+9,"bayesopt",cpu,15,6.44126481877598
+9,"bayesopt",cpu,16,2.12373992656065
+9,"bayesopt",cpu,17,2.12373992656065
+9,"bayesopt",cpu,18,2.12373992656065
+9,"bayesopt",cpu,19,2.12373992656065
+9,"bayesopt",cpu,20,2.12373992656065
+9,"bayesopt",cpu,21,2.12373992656065
+9,"bayesopt",cpu,22,2.12373992656065
+9,"bayesopt",cpu,23,2.12373992656065
+9,"bayesopt",cpu,24,2.12373992656065
+9,"bayesopt",cpu,25,2.12373992656065
+9,"bayesopt",cpu,26,2.12373992656065
+9,"bayesopt",cpu,27,2.12373992656065
+9,"bayesopt",cpu,28,2.12373992656065
+9,"bayesopt",cpu,29,2.12373992656065
+9,"bayesopt",cpu,30,2.12373992656065
+9,"bayesopt",cpu,31,2.12373992656065
+9,"bayesopt",cpu,32,2.12373992656065
+9,"bayesopt",cpu,33,2.12373992656065
+9,"bayesopt",cpu,34,2.12373992656065
+9,"bayesopt",cpu,35,1.02782094506765
+9,"bayesopt",cpu,36,1.02782094506765
+9,"bayesopt",cpu,37,1.02782094506765
+9,"bayesopt",cpu,38,1.02782094506765
+9,"bayesopt",cpu,39,1.02782094506765
+9,"bayesopt",cpu,40,1.02782094506765
+9,"bayesopt",cpu,41,1.02782094506765
+9,"bayesopt",cpu,42,1.02782094506765
+9,"bayesopt",cpu,43,1.02782094506765
+9,"bayesopt",cpu,44,1.02782094506765
+9,"bayesopt",cpu,45,1.02782094506765
+9,"bayesopt",cpu,46,1.02782094506765
+9,"bayesopt",cpu,47,1.02782094506765
+9,"bayesopt",cpu,48,1.02782094506765
+9,"bayesopt",cpu,49,1.02782094506765
+9,"bayesopt",cpu,50,1.02782094506765
+9,"bayesopt",cpu,51,1.02782094506765
+9,"bayesopt",cpu,52,1.02782094506765
+9,"bayesopt",cpu,53,1.02782094506765
+9,"bayesopt",cpu,54,1.00592463213675
+9,"bayesopt",cpu,55,1.00592463213675
+9,"bayesopt",cpu,56,1.00592463213675
+9,"bayesopt",cpu,57,1.00592463213675
+9,"bayesopt",cpu,58,1.00592463213675
+9,"bayesopt",cpu,59,1.00592463213675
+9,"bayesopt",cpu,60,1.00592463213675
+9,"Random search",cpu,1,57.6285064423709
+9,"Random search",cpu,2,14.0529414806009
+9,"Random search",cpu,3,7.04969124641149
+9,"Random search",cpu,4,7.04969124641149
+9,"Random search",cpu,5,7.04969124641149
+9,"Random search",cpu,6,7.04969124641149
+9,"Random search",cpu,7,7.04969124641149
+9,"Random search",cpu,8,7.04969124641149
+9,"Random search",cpu,9,7.04969124641149
+9,"Random search",cpu,10,7.04969124641149
+9,"Random search",cpu,11,4.04868515706393
+9,"Random search",cpu,12,4.04868515706393
+9,"Random search",cpu,13,4.04868515706393
+9,"Random search",cpu,14,4.04868515706393
+9,"Random search",cpu,15,4.04868515706393
+9,"Random search",cpu,16,4.04868515706393
+9,"Random search",cpu,17,4.04868515706393
+9,"Random search",cpu,18,4.04868515706393
+9,"Random search",cpu,19,4.04868515706393
+9,"Random search",cpu,20,4.04868515706393
+9,"Random search",cpu,21,4.04868515706393
+9,"Random search",cpu,22,4.04868515706393
+9,"Random search",cpu,23,4.04868515706393
+9,"Random search",cpu,24,4.04868515706393
+9,"Random search",cpu,25,4.04868515706393
+9,"Random search",cpu,26,4.04868515706393
+9,"Random search",cpu,27,4.04868515706393
+9,"Random search",cpu,28,4.04868515706393
+9,"Random search",cpu,29,4.04868515706393
+9,"Random search",cpu,30,4.04868515706393
+9,"Random search",cpu,31,4.04868515706393
+9,"Random search",cpu,32,4.04868515706393
+9,"Random search",cpu,33,4.04868515706393
+9,"Random search",cpu,34,4.04868515706393
+9,"Random search",cpu,35,4.04868515706393
+9,"Random search",cpu,36,4.04868515706393
+9,"Random search",cpu,37,3.33509638966335
+9,"Random search",cpu,38,3.33509638966335
+9,"Random search",cpu,39,3.33509638966335
+9,"Random search",cpu,40,3.33509638966335
+9,"Random search",cpu,41,3.33509638966335
+9,"Random search",cpu,42,3.33509638966335
+9,"Random search",cpu,43,3.33509638966335
+9,"Random search",cpu,44,3.33509638966335
+9,"Random search",cpu,45,3.33509638966335
+9,"Random search",cpu,46,3.33509638966335
+9,"Random search",cpu,47,3.33509638966335
+9,"Random search",cpu,48,3.33509638966335
+9,"Random search",cpu,49,3.33509638966335
+9,"Random search",cpu,50,3.33509638966335
+9,"Random search",cpu,51,3.33509638966335
+9,"Random search",cpu,52,3.33509638966335
+9,"Random search",cpu,53,3.33509638966335
+9,"Random search",cpu,54,3.33509638966335
+9,"Random search",cpu,55,3.33509638966335
+9,"Random search",cpu,56,3.33509638966335
+9,"Random search",cpu,57,3.33509638966335
+9,"Random search",cpu,58,3.33509638966335
+9,"Random search",cpu,59,3.33509638966335
+9,"Random search",cpu,60,3.33509638966335
+10,"EpICL small (auto)",gpu,1,19.6969494426847
+10,"EpICL small (auto)",gpu,2,19.6969494426847
+10,"EpICL small (auto)",gpu,3,19.6969494426847
+10,"EpICL small (auto)",gpu,4,19.6969494426847
+10,"EpICL small (auto)",gpu,5,19.6969494426847
+10,"EpICL small (auto)",gpu,6,18.4667445551429
+10,"EpICL small (auto)",gpu,7,18.4667445551429
+10,"EpICL small (auto)",gpu,8,18.4667445551429
+10,"EpICL small (auto)",gpu,9,18.4667445551429
+10,"EpICL small (auto)",gpu,10,18.4667445551429
+10,"EpICL small (auto)",gpu,11,18.4667445551429
+10,"EpICL small (auto)",gpu,12,14.6412917611227
+10,"EpICL small (auto)",gpu,13,12.8488775522562
+10,"EpICL small (auto)",gpu,14,12.8488775522562
+10,"EpICL small (auto)",gpu,15,12.8488775522562
+10,"EpICL small (auto)",gpu,16,12.8488775522562
+10,"EpICL small (auto)",gpu,17,12.8488775522562
+10,"EpICL small (auto)",gpu,18,12.0099522993776
+10,"EpICL small (auto)",gpu,19,4.76095377975337
+10,"EpICL small (auto)",gpu,20,1.89568012106097
+10,"EpICL small (auto)",gpu,21,1.89568012106097
+10,"EpICL small (auto)",gpu,22,1.76043555412753
+10,"EpICL small (auto)",gpu,23,1.76043555412753
+10,"EpICL small (auto)",gpu,24,1.76043555412753
+10,"EpICL small (auto)",gpu,25,1.46652076926311
+10,"EpICL small (auto)",gpu,26,1.46652076926311
+10,"EpICL small (auto)",gpu,27,1.46652076926311
+10,"EpICL small (auto)",gpu,28,1.46652076926311
+10,"EpICL small (auto)",gpu,29,1.46652076926311
+10,"EpICL small (auto)",gpu,30,1.46652076926311
+10,"EpICL small (auto)",gpu,31,1.46652076926311
+10,"EpICL small (auto)",gpu,32,1.46652076926311
+10,"EpICL small (auto)",gpu,33,1.46652076926311
+10,"EpICL small (auto)",gpu,34,1.46652076926311
+10,"EpICL small (auto)",gpu,35,1.46652076926311
+10,"EpICL small (auto)",gpu,36,1.46652076926311
+10,"EpICL small (auto)",gpu,37,1.46652076926311
+10,"EpICL small (auto)",gpu,38,1.46652076926311
+10,"EpICL small (auto)",gpu,39,1.46652076926311
+10,"EpICL small (auto)",gpu,40,1.4638042322122
+10,"EpICL small (auto)",gpu,41,1.4638042322122
+10,"EpICL small (auto)",gpu,42,1.4638042322122
+10,"EpICL small (auto)",gpu,43,1.10235039274449
+10,"EpICL small (auto)",gpu,44,1.10235039274449
+10,"EpICL small (auto)",gpu,45,1.10235039274449
+10,"EpICL small (auto)",gpu,46,1.10235039274449
+10,"EpICL small (auto)",gpu,47,1.10235039274449
+10,"EpICL small (auto)",gpu,48,1.10235039274449
+10,"EpICL small (auto)",gpu,49,1.10235039274449
+10,"EpICL small (auto)",gpu,50,1.10235039274449
+10,"EpICL small (auto)",gpu,51,1.10235039274449
+10,"EpICL small (auto)",gpu,52,1.10235039274449
+10,"EpICL small (auto)",gpu,53,1.10235039274449
+10,"EpICL small (auto)",gpu,54,1.10235039274449
+10,"EpICL small (auto)",gpu,55,1.10235039274449
+10,"EpICL small (auto)",gpu,56,1.10235039274449
+10,"EpICL small (auto)",gpu,57,1.10235039274449
+10,"EpICL small (auto)",gpu,58,1.10235039274449
+10,"EpICL small (auto)",gpu,59,1.10235039274449
+10,"EpICL small (auto)",gpu,60,1.10235039274449
+10,"EpICL large (auto)",gpu,1,19.6969494426847
+10,"EpICL large (auto)",gpu,2,19.6969494426847
+10,"EpICL large (auto)",gpu,3,19.6969494426847
+10,"EpICL large (auto)",gpu,4,19.6969494426847
+10,"EpICL large (auto)",gpu,5,19.6969494426847
+10,"EpICL large (auto)",gpu,6,19.6969494426847
+10,"EpICL large (auto)",gpu,7,19.6969494426847
+10,"EpICL large (auto)",gpu,8,19.6969494426847
+10,"EpICL large (auto)",gpu,9,18.1432430561255
+10,"EpICL large (auto)",gpu,10,18.1432430561255
+10,"EpICL large (auto)",gpu,11,14.89178034664
+10,"EpICL large (auto)",gpu,12,14.89178034664
+10,"EpICL large (auto)",gpu,13,14.89178034664
+10,"EpICL large (auto)",gpu,14,14.89178034664
+10,"EpICL large (auto)",gpu,15,12.6451020235168
+10,"EpICL large (auto)",gpu,16,11.4289578050359
+10,"EpICL large (auto)",gpu,17,11.4289578050359
+10,"EpICL large (auto)",gpu,18,11.4289578050359
+10,"EpICL large (auto)",gpu,19,11.4289578050359
+10,"EpICL large (auto)",gpu,20,11.4289578050359
+10,"EpICL large (auto)",gpu,21,11.4289578050359
+10,"EpICL large (auto)",gpu,22,6.41562564195794
+10,"EpICL large (auto)",gpu,23,6.3786643939601
+10,"EpICL large (auto)",gpu,24,6.3786643939601
+10,"EpICL large (auto)",gpu,25,6.3786643939601
+10,"EpICL large (auto)",gpu,26,6.3786643939601
+10,"EpICL large (auto)",gpu,27,4.76196482361736
+10,"EpICL large (auto)",gpu,28,4.76196482361736
+10,"EpICL large (auto)",gpu,29,1.93227740896807
+10,"EpICL large (auto)",gpu,30,1.93227740896807
+10,"EpICL large (auto)",gpu,31,1.93227740896807
+10,"EpICL large (auto)",gpu,32,1.93227740896807
+10,"EpICL large (auto)",gpu,33,1.93227740896807
+10,"EpICL large (auto)",gpu,34,1.93227740896807
+10,"EpICL large (auto)",gpu,35,1.35029375707158
+10,"EpICL large (auto)",gpu,36,1.35029375707158
+10,"EpICL large (auto)",gpu,37,1.35029375707158
+10,"EpICL large (auto)",gpu,38,1.35029375707158
+10,"EpICL large (auto)",gpu,39,1.35029375707158
+10,"EpICL large (auto)",gpu,40,1.35029375707158
+10,"EpICL large (auto)",gpu,41,1.35029375707158
+10,"EpICL large (auto)",gpu,42,1.35029375707158
+10,"EpICL large (auto)",gpu,43,1.35029375707158
+10,"EpICL large (auto)",gpu,44,1.35029375707158
+10,"EpICL large (auto)",gpu,45,1.35029375707158
+10,"EpICL large (auto)",gpu,46,1.14584491456247
+10,"EpICL large (auto)",gpu,47,1.14584491456247
+10,"EpICL large (auto)",gpu,48,1.14584491456247
+10,"EpICL large (auto)",gpu,49,1.14584491456247
+10,"EpICL large (auto)",gpu,50,1.14584491456247
+10,"EpICL large (auto)",gpu,51,1.14584491456247
+10,"EpICL large (auto)",gpu,52,1.14584491456247
+10,"EpICL large (auto)",gpu,53,1.14584491456247
+10,"EpICL large (auto)",gpu,54,1.14584491456247
+10,"EpICL large (auto)",gpu,55,1.14584491456247
+10,"EpICL large (auto)",gpu,56,1.14584491456247
+10,"EpICL large (auto)",gpu,57,1.14584491456247
+10,"EpICL large (auto)",gpu,58,1.14584491456247
+10,"EpICL large (auto)",gpu,59,1.14584491456247
+10,"EpICL large (auto)",gpu,60,1.14584491456247
+10,"Kumo-Epi small (auto)",gpu,1,19.6969494426847
+10,"Kumo-Epi small (auto)",gpu,2,19.6969494426847
+10,"Kumo-Epi small (auto)",gpu,3,19.6969494426847
+10,"Kumo-Epi small (auto)",gpu,4,19.6969494426847
+10,"Kumo-Epi small (auto)",gpu,5,19.6969494426847
+10,"Kumo-Epi small (auto)",gpu,6,19.6969494426847
+10,"Kumo-Epi small (auto)",gpu,7,19.6969494426847
+10,"Kumo-Epi small (auto)",gpu,8,9.16484779147475
+10,"Kumo-Epi small (auto)",gpu,9,9.16484779147475
+10,"Kumo-Epi small (auto)",gpu,10,5.68242405918618
+10,"Kumo-Epi small (auto)",gpu,11,5.68242405918618
+10,"Kumo-Epi small (auto)",gpu,12,5.68242405918618
+10,"Kumo-Epi small (auto)",gpu,13,5.68242405918618
+10,"Kumo-Epi small (auto)",gpu,14,5.68242405918618
+10,"Kumo-Epi small (auto)",gpu,15,5.68242405918618
+10,"Kumo-Epi small (auto)",gpu,16,5.68242405918618
+10,"Kumo-Epi small (auto)",gpu,17,5.68242405918618
+10,"Kumo-Epi small (auto)",gpu,18,5.68242405918618
+10,"Kumo-Epi small (auto)",gpu,19,5.68242405918618
+10,"Kumo-Epi small (auto)",gpu,20,5.68242405918618
+10,"Kumo-Epi small (auto)",gpu,21,5.68242405918618
+10,"Kumo-Epi small (auto)",gpu,22,5.68242405918618
+10,"Kumo-Epi small (auto)",gpu,23,4.66075064714811
+10,"Kumo-Epi small (auto)",gpu,24,4.66075064714811
+10,"Kumo-Epi small (auto)",gpu,25,4.66075064714811
+10,"Kumo-Epi small (auto)",gpu,26,4.59074616141349
+10,"Kumo-Epi small (auto)",gpu,27,4.59074616141349
+10,"Kumo-Epi small (auto)",gpu,28,4.59074616141349
+10,"Kumo-Epi small (auto)",gpu,29,4.59074616141349
+10,"Kumo-Epi small (auto)",gpu,30,4.59074616141349
+10,"Kumo-Epi small (auto)",gpu,31,4.59074616141349
+10,"Kumo-Epi small (auto)",gpu,32,4.59074616141349
+10,"Kumo-Epi small (auto)",gpu,33,3.51199197513628
+10,"Kumo-Epi small (auto)",gpu,34,3.51199197513628
+10,"Kumo-Epi small (auto)",gpu,35,2.18108552893798
+10,"Kumo-Epi small (auto)",gpu,36,2.18108552893798
+10,"Kumo-Epi small (auto)",gpu,37,1.77640746761169
+10,"Kumo-Epi small (auto)",gpu,38,1.77640746761169
+10,"Kumo-Epi small (auto)",gpu,39,1.77640746761169
+10,"Kumo-Epi small (auto)",gpu,40,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,41,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,42,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,43,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,44,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,45,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,46,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,47,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,48,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,49,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,50,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,51,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,52,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,53,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,54,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,55,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,56,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,57,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,58,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,59,0.0425398325837065
+10,"Kumo-Epi small (auto)",gpu,60,0.0425398325837065
+10,"tabularopt (Student-t, CPU)",cpu,1,19.6969494426847
+10,"tabularopt (Student-t, CPU)",cpu,2,19.6969494426847
+10,"tabularopt (Student-t, CPU)",cpu,3,19.6969494426847
+10,"tabularopt (Student-t, CPU)",cpu,4,19.6969494426847
+10,"tabularopt (Student-t, CPU)",cpu,5,19.6969494426847
+10,"tabularopt (Student-t, CPU)",cpu,6,19.6969494426847
+10,"tabularopt (Student-t, CPU)",cpu,7,16.5344660128638
+10,"tabularopt (Student-t, CPU)",cpu,8,16.5344660128638
+10,"tabularopt (Student-t, CPU)",cpu,9,16.5344660128638
+10,"tabularopt (Student-t, CPU)",cpu,10,10.6705290134246
+10,"tabularopt (Student-t, CPU)",cpu,11,10.6705290134246
+10,"tabularopt (Student-t, CPU)",cpu,12,10.6705290134246
+10,"tabularopt (Student-t, CPU)",cpu,13,10.6705290134246
+10,"tabularopt (Student-t, CPU)",cpu,14,10.6705290134246
+10,"tabularopt (Student-t, CPU)",cpu,15,10.6705290134246
+10,"tabularopt (Student-t, CPU)",cpu,16,10.6705290134246
+10,"tabularopt (Student-t, CPU)",cpu,17,10.6705290134246
+10,"tabularopt (Student-t, CPU)",cpu,18,10.6705290134246
+10,"tabularopt (Student-t, CPU)",cpu,19,10.6705290134246
+10,"tabularopt (Student-t, CPU)",cpu,20,9.0864570984765
+10,"tabularopt (Student-t, CPU)",cpu,21,9.0864570984765
+10,"tabularopt (Student-t, CPU)",cpu,22,9.0864570984765
+10,"tabularopt (Student-t, CPU)",cpu,23,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,24,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,25,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,26,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,27,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,28,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,29,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,30,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,31,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,32,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,33,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,34,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,35,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,36,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,37,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,38,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,39,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,40,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,41,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,42,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,43,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,44,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,45,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,46,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,47,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,48,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,49,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,50,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,51,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,52,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,53,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,54,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,55,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,56,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,57,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,58,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,59,2.72917490650714
+10,"tabularopt (Student-t, CPU)",cpu,60,2.72917490650714
+10,"bayesopt",cpu,1,19.6969494426847
+10,"bayesopt",cpu,2,19.6969494426847
+10,"bayesopt",cpu,3,19.6969494426847
+10,"bayesopt",cpu,4,19.6969494426847
+10,"bayesopt",cpu,5,19.6969494426847
+10,"bayesopt",cpu,6,15.7047199927065
+10,"bayesopt",cpu,7,15.7047199927065
+10,"bayesopt",cpu,8,15.7047199927065
+10,"bayesopt",cpu,9,15.7047199927065
+10,"bayesopt",cpu,10,15.7047199927065
+10,"bayesopt",cpu,11,1.14162920293349
+10,"bayesopt",cpu,12,1.14162920293349
+10,"bayesopt",cpu,13,1.14162920293349
+10,"bayesopt",cpu,14,1.14162920293349
+10,"bayesopt",cpu,15,1.14162920293349
+10,"bayesopt",cpu,16,1.14162920293349
+10,"bayesopt",cpu,17,1.14162920293349
+10,"bayesopt",cpu,18,1.14162920293349
+10,"bayesopt",cpu,19,1.14162920293349
+10,"bayesopt",cpu,20,1.11531672337644
+10,"bayesopt",cpu,21,1.11531672337644
+10,"bayesopt",cpu,22,1.11531672337644
+10,"bayesopt",cpu,23,1.11531672337644
+10,"bayesopt",cpu,24,1.11531672337644
+10,"bayesopt",cpu,25,1.1093410101119
+10,"bayesopt",cpu,26,1.1093410101119
+10,"bayesopt",cpu,27,1.1093410101119
+10,"bayesopt",cpu,28,1.1093410101119
+10,"bayesopt",cpu,29,1.1093410101119
+10,"bayesopt",cpu,30,1.1093410101119
+10,"bayesopt",cpu,31,1.1093410101119
+10,"bayesopt",cpu,32,1.03315500847985
+10,"bayesopt",cpu,33,1.03315500847985
+10,"bayesopt",cpu,34,1.03315500847985
+10,"bayesopt",cpu,35,1.03315500847985
+10,"bayesopt",cpu,36,1.03315500847985
+10,"bayesopt",cpu,37,1.03315500847985
+10,"bayesopt",cpu,38,1.03315500847985
+10,"bayesopt",cpu,39,1.03315500847985
+10,"bayesopt",cpu,40,1.03315500847985
+10,"bayesopt",cpu,41,1.03315500847985
+10,"bayesopt",cpu,42,1.03315500847985
+10,"bayesopt",cpu,43,1.03315500847985
+10,"bayesopt",cpu,44,1.03315500847985
+10,"bayesopt",cpu,45,1.03315500847985
+10,"bayesopt",cpu,46,1.03315500847985
+10,"bayesopt",cpu,47,1.03315500847985
+10,"bayesopt",cpu,48,1.03315500847985
+10,"bayesopt",cpu,49,1.03315500847985
+10,"bayesopt",cpu,50,1.03315500847985
+10,"bayesopt",cpu,51,1.03315500847985
+10,"bayesopt",cpu,52,1.03315500847985
+10,"bayesopt",cpu,53,1.03315500847985
+10,"bayesopt",cpu,54,1.03315500847985
+10,"bayesopt",cpu,55,1.03315500847985
+10,"bayesopt",cpu,56,1.03315500847985
+10,"bayesopt",cpu,57,1.03315500847985
+10,"bayesopt",cpu,58,1.03315500847985
+10,"bayesopt",cpu,59,1.03315500847985
+10,"bayesopt",cpu,60,1.03315500847985
+10,"Random search",cpu,1,19.6969494426847
+10,"Random search",cpu,2,19.6969494426847
+10,"Random search",cpu,3,19.6969494426847
+10,"Random search",cpu,4,19.6969494426847
+10,"Random search",cpu,5,19.6969494426847
+10,"Random search",cpu,6,19.6969494426847
+10,"Random search",cpu,7,19.6969494426847
+10,"Random search",cpu,8,19.6969494426847
+10,"Random search",cpu,9,19.6969494426847
+10,"Random search",cpu,10,19.6969494426847
+10,"Random search",cpu,11,19.6969494426847
+10,"Random search",cpu,12,17.4890611374313
+10,"Random search",cpu,13,17.4890611374313
+10,"Random search",cpu,14,17.4890611374313
+10,"Random search",cpu,15,17.4890611374313
+10,"Random search",cpu,16,17.4890611374313
+10,"Random search",cpu,17,17.4890611374313
+10,"Random search",cpu,18,17.4890611374313
+10,"Random search",cpu,19,17.4890611374313
+10,"Random search",cpu,20,17.4890611374313
+10,"Random search",cpu,21,17.4890611374313
+10,"Random search",cpu,22,17.4890611374313
+10,"Random search",cpu,23,8.04653711284427
+10,"Random search",cpu,24,8.04653711284427
+10,"Random search",cpu,25,8.04653711284427
+10,"Random search",cpu,26,8.04653711284427
+10,"Random search",cpu,27,8.04653711284427
+10,"Random search",cpu,28,8.04653711284427
+10,"Random search",cpu,29,8.04653711284427
+10,"Random search",cpu,30,8.04653711284427
+10,"Random search",cpu,31,8.04653711284427
+10,"Random search",cpu,32,8.04653711284427
+10,"Random search",cpu,33,8.04653711284427
+10,"Random search",cpu,34,8.04653711284427
+10,"Random search",cpu,35,8.04653711284427
+10,"Random search",cpu,36,8.04653711284427
+10,"Random search",cpu,37,8.04653711284427
+10,"Random search",cpu,38,8.04653711284427
+10,"Random search",cpu,39,8.04653711284427
+10,"Random search",cpu,40,8.04653711284427
+10,"Random search",cpu,41,8.04653711284427
+10,"Random search",cpu,42,8.04653711284427
+10,"Random search",cpu,43,8.04653711284427
+10,"Random search",cpu,44,8.04653711284427
+10,"Random search",cpu,45,8.04653711284427
+10,"Random search",cpu,46,8.04653711284427
+10,"Random search",cpu,47,6.59170742632116
+10,"Random search",cpu,48,6.59170742632116
+10,"Random search",cpu,49,6.59170742632116
+10,"Random search",cpu,50,6.59170742632116
+10,"Random search",cpu,51,6.59170742632116
+10,"Random search",cpu,52,6.59170742632116
+10,"Random search",cpu,53,6.59170742632116
+10,"Random search",cpu,54,6.59170742632116
+10,"Random search",cpu,55,6.59170742632116
+10,"Random search",cpu,56,6.59170742632116
+10,"Random search",cpu,57,6.59170742632116
+10,"Random search",cpu,58,6.59170742632116
+10,"Random search",cpu,59,6.59170742632116
+10,"Random search",cpu,60,6.59170742632116
